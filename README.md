@@ -87,3 +87,7 @@ The new Lean file includes universal abstract results; continuous geometry and m
 ## Roadmap 6: Approximate sharing
 
 [v0.1-FA: metric-bounded approximation](docs/APPROXIMATION.md) / [日本語](docs/APPROXIMATION.ja.md). `lean Approximation.lean`, `python3 verify_approximation.py`.
+
+## Roadmap 7: Optimization
+
+[v0.1-FOPT: fixed-family exact optimization](docs/OPTIMIZATION.md) / [日本語](docs/OPTIMIZATION.ja.md). `lean Optimization.lean`, `python3 verify_optimization.py`.

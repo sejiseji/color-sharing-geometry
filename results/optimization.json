@@ -1,0 +1,457 @@
+{
+  "brute_cases": 480,
+  "feasible_site_subsets_checked": 767,
+  "curve": [
+    {
+      "epsilon": 0,
+      "optimized": {
+        "sites": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "centers": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mapping": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 26.0,
+        "max_error": 0.0,
+        "candidate_center_sets_checked": 15
+      },
+      "global_codebook": {
+        "sites": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "centers": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mapping": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 26.0,
+        "max_error": 0.0,
+        "candidate_center_sets_checked": 15
+      }
+    },
+    {
+      "epsilon": 1,
+      "optimized": {
+        "sites": [
+          0,
+          1,
+          3
+        ],
+        "centers": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mapping": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 26.0,
+        "max_error": 1.0,
+        "candidate_center_sets_checked": 15
+      },
+      "global_codebook": {
+        "sites": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "centers": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mapping": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 26.0,
+        "max_error": 0.0,
+        "candidate_center_sets_checked": 15
+      }
+    },
+    {
+      "epsilon": 2,
+      "optimized": {
+        "sites": [
+          0,
+          1
+        ],
+        "centers": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mapping": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 4.0,
+        "max_error": 2.0,
+        "candidate_center_sets_checked": 15
+      },
+      "global_codebook": {
+        "sites": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "centers": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mapping": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 26.0,
+        "max_error": 0.0,
+        "candidate_center_sets_checked": 15
+      }
+    },
+    {
+      "epsilon": 3,
+      "optimized": {
+        "sites": [
+          0,
+          1
+        ],
+        "centers": [
+          0,
+          2,
+          3
+        ],
+        "mapping": [
+          0,
+          0,
+          2,
+          3
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 3.169925001442312,
+        "max_error": 3.0,
+        "candidate_center_sets_checked": 13
+      },
+      "global_codebook": {
+        "sites": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "centers": [
+          0,
+          2,
+          3
+        ],
+        "mapping": [
+          0,
+          0,
+          2,
+          3
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 20.604512509375027,
+        "max_error": 3.0,
+        "candidate_center_sets_checked": 13
+      }
+    },
+    {
+      "epsilon": 4,
+      "optimized": {
+        "sites": [
+          0,
+          1
+        ],
+        "centers": [
+          0,
+          2
+        ],
+        "mapping": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 2.0,
+        "max_error": 4.0,
+        "candidate_center_sets_checked": 6
+      },
+      "global_codebook": {
+        "sites": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "centers": [
+          0,
+          2
+        ],
+        "mapping": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 13.0,
+        "max_error": 4.0,
+        "candidate_center_sets_checked": 6
+      }
+    },
+    {
+      "epsilon": 8,
+      "optimized": {
+        "sites": [
+          0,
+          1
+        ],
+        "centers": [
+          0,
+          2
+        ],
+        "mapping": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 2.0,
+        "max_error": 4.0,
+        "candidate_center_sets_checked": 6
+      },
+      "global_codebook": {
+        "sites": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "centers": [
+          0,
+          2
+        ],
+        "mapping": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 13.0,
+        "max_error": 4.0,
+        "candidate_center_sets_checked": 6
+      }
+    },
+    {
+      "epsilon": 30,
+      "optimized": {
+        "sites": [
+          1
+        ],
+        "centers": [
+          0,
+          2
+        ],
+        "mapping": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 0.0,
+        "max_error": 30.0,
+        "candidate_center_sets_checked": 6
+      },
+      "global_codebook": {
+        "sites": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "centers": [
+          0,
+          2
+        ],
+        "mapping": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 13.0,
+        "max_error": 4.0,
+        "candidate_center_sets_checked": 6
+      }
+    },
+    {
+      "epsilon": 64,
+      "optimized": {
+        "sites": [],
+        "centers": [
+          0
+        ],
+        "mapping": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 0.0,
+        "max_error": 60.0,
+        "candidate_center_sets_checked": 1
+      },
+      "global_codebook": {
+        "sites": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "centers": [
+          0
+        ],
+        "mapping": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fixed": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cost": 0.0,
+        "max_error": 64.0,
+        "candidate_center_sets_checked": 1
+      }
+    }
+  ]
+}

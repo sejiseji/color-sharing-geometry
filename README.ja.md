@@ -48,3 +48,5 @@ python3 verify_color_spaces.py
 [v0.1-FL: 演算法則](docs/LAWS.ja.md) は、互換性の関係合成・射影と成立しない法則を整理します。
 
 [v0.1-FA: 距離・近似](docs/APPROXIMATION.ja.md) は、共有範囲と状態の近似に対する最大誤差契約を定めます。
+
+[v0.1-FOPT: 最適化](docs/OPTIMIZATION.ja.md) は、固定一因子・代表ラベル型で最大誤差制約下の最小宣言費用を導出します。
