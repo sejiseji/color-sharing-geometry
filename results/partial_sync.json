@@ -107,9 +107,9 @@
     "connected_dependent": 1008
   },
   "balanced_cost": {
-    "original_8_states": 30,
-    "shared_plus_private": 14,
-    "independent_4x4_invalid": 4,
+    "original_8_states": 30.0,
+    "shared_plus_private": 14.0,
+    "independent_4x4_invalid": 8.0,
     "original_patterns": 8,
     "partial_patterns": 8,
     "independent_patterns": 16

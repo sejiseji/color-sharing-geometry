@@ -2,6 +2,7 @@ from itertools import product
 from collections import Counter
 from fractions import Fraction
 import json
+from math import log2
 def components(rows):
     edges=set(rows); rem=set(('A',a) for a,b in rows)|set(('B',b) for a,b in rows)
     out=[]
@@ -42,5 +43,8 @@ for q in range(1,6):
         counts['connected_dependent']+=len(x['components'])==1 and not x['exact_common_private_law']
         assert all(not c['conditional_independent'] or c['rectangular_support'] for c in x['components'])
 print(json.dumps({'partial':partial,'triangle':triangular,'weighted_dependent':weighted,
-                  'exhaustive':dict(counts),'balanced_cost':{'original_8_states':30,'shared_plus_private':14,
-                   'independent_4x4_invalid':4,'original_patterns':8,'partial_patterns':8,'independent_patterns':16}},indent=2))
+                  'exhaustive':dict(counts),'balanced_cost':{'original_8_states':10*log2(len(rows)),
+                   'shared_plus_private':10*log2(2)+2*log2(2)+2*log2(2),
+                   'independent_4x4_invalid':2*log2(4)+2*log2(4),
+                   'original_patterns':len(set(rows)),'partial_patterns':len(set(rows)),
+                   'independent_patterns':len(set(a for a,b in rows))*len(set(b for a,b in rows))}},indent=2))

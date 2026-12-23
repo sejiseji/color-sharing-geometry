@@ -32,7 +32,7 @@ BabelColorの例：
 ## 新規性と有用性の整理
 - [Tan et al., RGBXY-space geometry (2018)](https://cragl.cs.gmu.edu/fastlayers/) は色と位置を使って画像を混色レイヤーへ分解する。色と幾何を組み合わせること自体は新しくない。
 - [LoCoPalettes (2023)](https://cragl.cs.gmu.edu/locopalettes/) は局所パレットの分割と色制約下の編集を扱う。本稿の独立・部分同期の発想と近い用途があるが、同じ共有ラベルに由来する全状態の応答署名と幾何費用を定義する点は、比較すべき差異。
-- [Color Sharing Geometryの原典](https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026) の平均幅、既存関係代数、共通情報、標準色空間、集合被覆は借用した数学・技術。
+- [ATGの関連原典](https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026) の平均幅、既存関係代数、共通情報、標準色空間、集合被覆は借用した数学・技術。
 - 今回、色応答を保つ共有構造の位置依存費用を明示し比較できたことは達成した。一方、近似選択は既存の単純な手続きに一致し、厳しい色差上限では削減なし。新規アルゴリズム、独自の表色系、美しさ、計算優位、新規性の優先権はいずれも立証されていない。論文として主張するなら、既存法では同じ制約・費用を扱えない具体的事例、複数因子・任意配置での非自明な最適化、実際の計算または編集効果の比較が必要。
 
 ## 再現データ

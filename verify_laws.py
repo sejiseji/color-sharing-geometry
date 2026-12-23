@@ -19,6 +19,11 @@ assert comp(R&S,T)==set() and comp(R,T)&comp(S,T)=={(0,0)}
 assert proj(R&S)==set() and proj(R)&proj(S)=={0}
 A={(0,1)};B={(1,0)}
 assert comp(A,B)=={(0,0)} and comp(B,A)=={(1,1)}
+one=({(0,0)},{(0,0)})
+two=({(0,0),(0,1)},{(0,0),(1,0)})
+count_paths=lambda r,s:sum(b==x for a,b in r for x,c in s if a==0 and c==0)
+assert comp(*one)==comp(*two)=={(0,0)}
+assert count_paths(*one)==1 and count_paths(*two)==2
 print(json.dumps({'triples':n,'intersection_distribution_strict_counterexamples':failed_inter,
                   'composition_not_commutative':True,'projection_intersection_counterexample':True,
-                  'witness_counts_example':{'A_to_C_same_compatibility':True,'one_intermediate_paths':1,'two_intermediate_paths':2}},indent=2))
+                  'witness_counts_example':{'A_to_C_same_compatibility':True,'one_intermediate_paths':count_paths(*one),'two_intermediate_paths':count_paths(*two)}},indent=2))
