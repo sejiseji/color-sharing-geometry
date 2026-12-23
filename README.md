@@ -67,3 +67,7 @@ python3 verify_color_spaces.py
 ```
 
 The new Lean file includes universal abstract results; continuous geometry and metric-specific perceptual claims remain outside its scope. Both earlier tags remain unchanged.
+
+## Operations on sharing structure
+
+[v0.1-FO1: independent composition and synchronization](docs/OPERATIONS.md) / [日本語](docs/OPERATIONS.ja.md) distinguishes lossless Cartesian composition from restriction to a common label and derives a width inequality for overlapping supports. It does not assert that synchronization preserves independent color distributions. Reproduce with `lean Operations.lean` and `python3 verify_operations.py`.

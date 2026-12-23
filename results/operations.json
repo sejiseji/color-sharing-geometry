@@ -1,0 +1,38 @@
+{
+  "overlapping_pairs_checked": 3367,
+  "disjoint_pairs_checked": 602,
+  "overlap_example": {
+    "S": [
+      0,
+      4,
+      6
+    ],
+    "T": [
+      4,
+      6,
+      10
+    ],
+    "widths": [
+      6,
+      6
+    ],
+    "intersection_width": 2,
+    "union_width": 10,
+    "independent_declared_cost": 12,
+    "synchronized_declared_cost": 10,
+    "independent_patterns": 4,
+    "synchronized_patterns": 2
+  },
+  "disjoint_counterexample": {
+    "S": [
+      0,
+      1
+    ],
+    "T": [
+      10,
+      11
+    ],
+    "independent_cost": 2,
+    "synchronized_cost": 11
+  }
+}

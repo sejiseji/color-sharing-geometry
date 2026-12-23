@@ -37,3 +37,6 @@ lean Response.lean
 python3 verify_response.py
 python3 verify_color_spaces.py
 ```
+
+## 共有構造の演算
+[v0.1-FO1: 独立合成と同期結合](docs/OPERATIONS.ja.md)では、直積と対角制限を区別し、重なる支持の幅の不等式を導出します。`lean Operations.lean` と `python3 verify_operations.py` で検証を再現できます。
