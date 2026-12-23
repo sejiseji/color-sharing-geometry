@@ -71,3 +71,7 @@ The new Lean file includes universal abstract results; continuous geometry and m
 ## Operations on sharing structure
 
 [v0.1-FO1: independent composition and synchronization](docs/OPERATIONS.md) / [日本語](docs/OPERATIONS.ja.md) distinguishes lossless Cartesian composition from restriction to a common label and derives a width inequality for overlapping supports. It does not assert that synchronization preserves independent color distributions. Reproduce with `lean Operations.lean` and `python3 verify_operations.py`.
+
+## Restrictions and independent splitting
+
+[v0.1-FO2: restrictions, splitting and reconstruction](docs/RESTRICTION.md) / [日本語](docs/RESTRICTION.ja.md) gives conditions for preserving complete regional color responses and their joint law, and a geometric price bound for exact independent splitting. Reproduce with `lean Restriction.lean` and `python3 verify_restriction.py`. All prior tags are retained.

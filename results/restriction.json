@@ -1,0 +1,159 @@
+{
+  "exhaustive_tables": 5460,
+  "independent_tables": 1224,
+  "full_support_but_dependent_tables": 1080,
+  "examples": {
+    "independent_bits": {
+      "q": 4,
+      "r_joint": 4,
+      "r_regions": [
+        2,
+        2
+      ],
+      "same_support": true,
+      "same_distribution": true,
+      "new_patterns": [],
+      "original_law": {
+        "(0, 0)": "1/4",
+        "(0, 1)": "1/4",
+        "(1, 0)": "1/4",
+        "(1, 1)": "1/4"
+      },
+      "split_law": {
+        "(0, 0)": "1/4",
+        "(0, 1)": "1/4",
+        "(1, 0)": "1/4",
+        "(1, 1)": "1/4"
+      },
+      "original_cost": 20.0,
+      "split_cost": 4.0
+    },
+    "shared_bit": {
+      "q": 2,
+      "r_joint": 2,
+      "r_regions": [
+        2,
+        2
+      ],
+      "same_support": false,
+      "same_distribution": false,
+      "new_patterns": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "original_law": {
+        "(0, 0)": "1/2",
+        "(1, 1)": "1/2"
+      },
+      "split_law": {
+        "(0, 0)": "1/4",
+        "(0, 1)": "1/4",
+        "(1, 0)": "1/4",
+        "(1, 1)": "1/4"
+      },
+      "original_cost": 10.0,
+      "split_cost": 4.0
+    },
+    "full_support_but_dependent": {
+      "q": 5,
+      "r_joint": 4,
+      "r_regions": [
+        2,
+        2
+      ],
+      "same_support": true,
+      "same_distribution": false,
+      "new_patterns": [],
+      "original_law": {
+        "(0, 0)": "2/5",
+        "(0, 1)": "1/5",
+        "(1, 0)": "1/5",
+        "(1, 1)": "1/5"
+      },
+      "split_law": {
+        "(0, 0)": "9/25",
+        "(0, 1)": "6/25",
+        "(1, 0)": "6/25",
+        "(1, 1)": "4/25"
+      }
+    },
+    "nonuniform_independent": {
+      "q": 6,
+      "r_joint": 4,
+      "r_regions": [
+        2,
+        2
+      ],
+      "same_support": true,
+      "same_distribution": true,
+      "new_patterns": [],
+      "original_law": {
+        "(0, 0)": "1/3",
+        "(0, 1)": "1/3",
+        "(1, 0)": "1/6",
+        "(1, 1)": "1/6"
+      },
+      "split_law": {
+        "(0, 0)": "1/3",
+        "(0, 1)": "1/3",
+        "(1, 0)": "1/6",
+        "(1, 1)": "1/6"
+      }
+    },
+    "parity_three": {
+      "q": 4,
+      "r_joint": 4,
+      "r_regions": [
+        2,
+        2,
+        2
+      ],
+      "same_support": false,
+      "same_distribution": false,
+      "new_patterns": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "original_law": {
+        "(0, 0, 0)": "1/4",
+        "(0, 1, 1)": "1/4",
+        "(1, 0, 1)": "1/4",
+        "(1, 1, 0)": "1/4"
+      },
+      "split_law": {
+        "(0, 0, 0)": "1/8",
+        "(0, 0, 1)": "1/8",
+        "(0, 1, 0)": "1/8",
+        "(0, 1, 1)": "1/8",
+        "(1, 0, 0)": "1/8",
+        "(1, 0, 1)": "1/8",
+        "(1, 1, 0)": "1/8",
+        "(1, 1, 1)": "1/8"
+      }
+    }
+  }
+}

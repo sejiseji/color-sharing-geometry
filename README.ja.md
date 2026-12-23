@@ -40,3 +40,5 @@ python3 verify_color_spaces.py
 
 ## 共有構造の演算
 [v0.1-FO1: 独立合成と同期結合](docs/OPERATIONS.ja.md)では、直積と対角制限を区別し、重なる支持の幅の不等式を導出します。`lean Operations.lean` と `python3 verify_operations.py` で検証を再現できます。
+
+[v0.1-FO2: 制限・分割・復元条件](docs/RESTRICTION.ja.md)では、局所応答とその結合分布を厳密に保存できる独立分割の条件を定義し、正確な分割の費用上界を導出します。`lean Restriction.lean` と `python3 verify_restriction.py` で再現できます。
