@@ -7,3 +7,5 @@
 1. [有限複素状態と旧体系の回収](COMPLEX_BASE.ja.md)：v0.3-C1（独立査読・補完済み）
 
 2. [位相・強度復号・内点追加](COMPLEX_PHASE.ja.md)：v0.3-C2（独立査読・補完済み）
+
+3. [合成演算と三参照復元](COMPLEX_OPERATIONS.ja.md)：v0.3-C3（独立査読・補完済み）

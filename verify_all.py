@@ -8,6 +8,7 @@ import argparse, json, math, os, pathlib, shutil, subprocess, sys, tempfile
 from benchmark_summary import summarize_benchmark
 ROOT=pathlib.Path(__file__).resolve().parent
 JSON_TESTS={
+ "verify_complex_operations.py":"complex_operations.json",
  "verify_complex_phase.py":"complex_phase.json",
  "verify_complex_base.py":"complex_base.json",
  "verify_3d.py":"foundations_3d.json",

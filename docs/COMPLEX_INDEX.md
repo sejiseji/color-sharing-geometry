@@ -6,3 +6,6 @@ Base: consolidated [v0.2-R](https://github.com/sejiseji/color-sharing-geometry/t
 
 ## 2. PHASE
 [Japanese chapter](COMPLEX_PHASE.ja.md), v0.3-C2. A declared intensity decoder has relative-phase cross terms and common-rotation invariance. An interior site can refine three response classes to four, increasing reduced cost while declared width is unchanged.
+
+## 3. OPERATIONS
+[Japanese chapter](COMPLEX_OPERATIONS.ja.md), v0.3-C3. Magnitude equivalence is preserved by multiplication but not coherent addition. Three exact reference intensities recover real and imaginary coordinates. Future contexts can invalidate earlier display-only reductions.
