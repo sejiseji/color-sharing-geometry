@@ -1,0 +1,238 @@
+{
+  "cost_distance_bits": {
+    "shared": 3.0,
+    "same_label_inside": 3.0,
+    "independent": 0.0,
+    "two_edges": 4.0
+  },
+  "identical_histograms": true,
+  "identical_first_snapshot": true,
+  "pairs_mutual_information_bits": {
+    "shared": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "independent": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "pairwise_material_oklab_distances": [
+    [
+      0.06382345255676698,
+      0.07834494362657425,
+      0.08503117743146008
+    ],
+    [
+      0.05097931645820267,
+      0.06537104340677488,
+      0.065537126225706
+    ],
+    [
+      0.06986126887685494,
+      0.08102263848235361,
+      0.07889530866511457
+    ]
+  ],
+  "conventional_shared_lut_pixel_identical": true,
+  "matrices": [
+    {
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "smith": [
+        1,
+        1
+      ],
+      "loss_natural_log": {
+        "2": 0.0,
+        "3": 0.0,
+        "5": 0.0
+      },
+      "loss_sum": 0.0,
+      "log_frobenius": 0.5493061443340548,
+      "cases": [
+        {
+          "p": 2,
+          "k": 1,
+          "modulus": 2,
+          "distinct": 4,
+          "kernel": 1
+        },
+        {
+          "p": 2,
+          "k": 2,
+          "modulus": 4,
+          "distinct": 16,
+          "kernel": 1
+        },
+        {
+          "p": 2,
+          "k": 3,
+          "modulus": 8,
+          "distinct": 64,
+          "kernel": 1
+        },
+        {
+          "p": 3,
+          "k": 1,
+          "modulus": 3,
+          "distinct": 9,
+          "kernel": 1
+        },
+        {
+          "p": 3,
+          "k": 2,
+          "modulus": 9,
+          "distinct": 81,
+          "kernel": 1
+        },
+        {
+          "p": 3,
+          "k": 3,
+          "modulus": 27,
+          "distinct": 729,
+          "kernel": 1
+        },
+        {
+          "p": 5,
+          "k": 1,
+          "modulus": 5,
+          "distinct": 25,
+          "kernel": 1
+        },
+        {
+          "p": 5,
+          "k": 2,
+          "modulus": 25,
+          "distinct": 625,
+          "kernel": 1
+        },
+        {
+          "p": 5,
+          "k": 3,
+          "modulus": 125,
+          "distinct": 15625,
+          "kernel": 1
+        }
+      ]
+    },
+    {
+      "A": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "smith": [
+        2,
+        12
+      ],
+      "loss_natural_log": {
+        "2": 0.9808292530117262,
+        "3": 0.4054651081081644,
+        "5": 0.0
+      },
+      "loss_sum": 1.3862943611198906,
+      "log_frobenius": 1.9756218592907135,
+      "cases": [
+        {
+          "p": 2,
+          "k": 1,
+          "modulus": 2,
+          "distinct": 1,
+          "kernel": 4
+        },
+        {
+          "p": 2,
+          "k": 2,
+          "modulus": 4,
+          "distinct": 2,
+          "kernel": 8
+        },
+        {
+          "p": 2,
+          "k": 3,
+          "modulus": 8,
+          "distinct": 8,
+          "kernel": 8
+        },
+        {
+          "p": 3,
+          "k": 1,
+          "modulus": 3,
+          "distinct": 3,
+          "kernel": 3
+        },
+        {
+          "p": 3,
+          "k": 2,
+          "modulus": 9,
+          "distinct": 27,
+          "kernel": 3
+        },
+        {
+          "p": 3,
+          "k": 3,
+          "modulus": 27,
+          "distinct": 243,
+          "kernel": 3
+        },
+        {
+          "p": 5,
+          "k": 1,
+          "modulus": 5,
+          "distinct": 25,
+          "kernel": 1
+        },
+        {
+          "p": 5,
+          "k": 2,
+          "modulus": 25,
+          "distinct": 625,
+          "kernel": 1
+        },
+        {
+          "p": 5,
+          "k": 3,
+          "modulus": 125,
+          "distinct": 15625,
+          "kernel": 1
+        }
+      ]
+    }
+  ],
+  "palettes": [
+    [
+      "#328c89",
+      "#45a09d",
+      "#67b8ad",
+      "#9bcdb9"
+    ],
+    [
+      "#84775e",
+      "#96856b",
+      "#aa997d",
+      "#c0ad8e"
+    ],
+    [
+      "#598783",
+      "#719c91",
+      "#93b3a2",
+      "#b6c9b3"
+    ]
+  ]
+}
