@@ -1,0 +1,11 @@
+{
+  "triples": 4096,
+  "intersection_distribution_strict_counterexamples": 420,
+  "composition_not_commutative": true,
+  "projection_intersection_counterexample": true,
+  "witness_counts_example": {
+    "A_to_C_same_compatibility": true,
+    "one_intermediate_paths": 1,
+    "two_intermediate_paths": 2
+  }
+}

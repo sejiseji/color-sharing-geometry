@@ -44,3 +44,5 @@ python3 verify_color_spaces.py
 [v0.1-FO2: 制限・分割・復元条件](docs/RESTRICTION.ja.md)では、局所応答とその結合分布を厳密に保存できる独立分割の条件を定義し、正確な分割の費用上界を導出します。`lean Restriction.lean` と `python3 verify_restriction.py` で再現できます。
 
 [v0.1-FP: 部分同期](docs/PARTIAL_SYNC.ja.md) は、共通色調と局所色状態を分離する演算です。
+
+[v0.1-FL: 演算法則](docs/LAWS.ja.md) は、互換性の関係合成・射影と成立しない法則を整理します。

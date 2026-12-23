@@ -79,3 +79,7 @@ The new Lean file includes universal abstract results; continuous geometry and m
 ## Roadmap 4: Partial synchronization
 
 [v0.1-FP: common and local state](docs/PARTIAL_SYNC.md) / [日本語](docs/PARTIAL_SYNC.ja.md). Reproduce: `lean PartialSync.lean`, `python3 verify_partial_sync.py`.
+
+## Roadmap 5: Laws
+
+[v0.1-FL: compatibility laws](docs/LAWS.md) / [日本語](docs/LAWS.ja.md). `lean Laws.lean`, `python3 verify_laws.py`.
