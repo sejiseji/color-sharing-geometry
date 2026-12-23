@@ -1,0 +1,65 @@
+{
+  "pair_checks": 625,
+  "phases": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      -1
+    ]
+  ],
+  "two_sites_intensity_numerator_over_4": [
+    [
+      4,
+      0
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "add_interior_reference": [
+    [
+      4,
+      0,
+      2
+    ],
+    [
+      2,
+      2,
+      4
+    ],
+    [
+      0,
+      4,
+      2
+    ],
+    [
+      2,
+      2,
+      0
+    ]
+  ],
+  "declared_cost_two_and_three": 6.0,
+  "reduced_cost_two": 4.754887502163468,
+  "reduced_cost_three": 6.0,
+  "magnitude_only_classes": 1
+}

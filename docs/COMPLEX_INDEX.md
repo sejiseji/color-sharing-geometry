@@ -3,3 +3,6 @@ Base: consolidated [v0.2-R](https://github.com/sejiseji/color-sharing-geometry/t
 
 ## 1. BASE
 [Japanese chapter](COMPLEX_BASE.ja.md), v0.3-C1. Finite complex coordinates recover the original real model. Real-pair conversion preserves the law and declared price. Noninjective coordinate maps hide labels only when all downstream dependence factors through those coordinates.
+
+## 2. PHASE
+[Japanese chapter](COMPLEX_PHASE.ja.md), v0.3-C2. A declared intensity decoder has relative-phase cross terms and common-rotation invariance. An interior site can refine three response classes to four, increasing reduced cost while declared width is unchanged.
