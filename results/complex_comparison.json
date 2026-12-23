@@ -1,0 +1,28 @@
+{
+  "q_per_factor": 16,
+  "joint_label_combinations": 256,
+  "sites": 24,
+  "display_samples": 6144,
+  "maximum_complex_vs_pair_abs_difference": 3.3306690738754696e-16,
+  "independent_trigonometric_max_difference": 9.992007221626409e-16,
+  "phase_sensitive_sites": 24,
+  "min_site_diameter": 0.9968707995820262,
+  "constant_magnitude_baseline": 0.36,
+  "baseline_max_error": 0.6400000000000005,
+  "baseline_state_spread": 2.220446049250313e-16,
+  "any_constant_decoder_worst_error_at_least": 0.4984353997910131,
+  "effective_support_sizes": [
+    24,
+    24
+  ],
+  "minimum_factor_response_diameters": [
+    0.96,
+    0.96
+  ],
+  "declared_widths": [
+    8,
+    8
+  ],
+  "declared_cost_both_models": 64.0,
+  "empirical_beauty_tested": false
+}

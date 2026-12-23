@@ -15,3 +15,6 @@ Base: consolidated [v0.2-R](https://github.com/sejiseji/color-sharing-geometry/t
 
 ## 5. OPTIMIZATION
 [Japanese chapter](COMPLEX_OPTIMIZATION.ja.md), v0.3-C5. For a fixed two-factor finite phase model, direct exhaustive reconstruction under an error contract finds that moving the middle site reverses the minimum-cost choice. This is a constructed example, not phase-specific superiority.
+
+## 6. Matched representation comparison
+[Japanese chapter](COMPLEX_COMPARISON.ja.md), v0.3-C6. Across 6,144 synthetic outputs, native complex arithmetic and equivalent real pair arithmetic agree within floating-point rounding; independent trigonometric expansion agrees as well. The declared cost is identical, 64 distance-units times bits. A weaker individual-intensities-only model cannot represent relative phase, but this is not a limitation of real coordinates. No empirical color or performance advantage is established.

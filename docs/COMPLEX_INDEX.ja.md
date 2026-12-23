@@ -13,3 +13,5 @@
 4. [有限位相と誤差上界](COMPLEX_BOUNDS.ja.md)：v0.3-C4（独立査読・補完済み）
 
 5. [複数位相因子の有限最適化](COMPLEX_OPTIMIZATION.ja.md)：v0.3-C5（独立査読・補完済み）
+
+6. [複素数と実数ペアの比較](COMPLEX_COMPARISON.ja.md)：v0.3-C6（独立査読・補完済み）
