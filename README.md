@@ -75,3 +75,7 @@ The new Lean file includes universal abstract results; continuous geometry and m
 ## Restrictions and independent splitting
 
 [v0.1-FO2: restrictions, splitting and reconstruction](docs/RESTRICTION.md) / [日本語](docs/RESTRICTION.ja.md) gives conditions for preserving complete regional color responses and their joint law, and a geometric price bound for exact independent splitting. Reproduce with `lean Restriction.lean` and `python3 verify_restriction.py`. All prior tags are retained.
+
+## Roadmap 4: Partial synchronization
+
+[v0.1-FP: common and local state](docs/PARTIAL_SYNC.md) / [日本語](docs/PARTIAL_SYNC.ja.md). Reproduce: `lean PartialSync.lean`, `python3 verify_partial_sync.py`.
