@@ -27,3 +27,13 @@ ATG Color — 基礎体系案 v0.1-F
 ## 三次元・任意次元への拡張
 
 [v0.1-F3D 基礎体系案](docs/FOUNDATIONS_3D.ja.md)では、半周長を正規化平均幅へ一般化します。二次元版を包含し、三次元の合成立体の数値検査を `python3 verify_3d.py` で再現できます。[初稿のタグ](https://github.com/sejiseji/color-sharing-geometry/tree/v0.1-F)はそのままです。
+
+## 色応答による縮約と色空間別の応答幅
+
+[v0.1-FR 研究稿](docs/FOUNDATIONS_RESPONSE.ja.md)では、色が実際に変化する支持と応答の同値類を定義します。単射な色座標変換に対する不変性を一般命題としてLeanで証明し、色距離別の応答幅の曲線を提案します。新しい表色系や知覚的優位を主張するものではありません。
+
+```sh
+lean Response.lean
+python3 verify_response.py
+python3 verify_color_spaces.py
+```

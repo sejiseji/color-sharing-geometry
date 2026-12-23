@@ -1,0 +1,121 @@
+{
+  "same_display_changes": [
+    [
+      16,
+      32
+    ],
+    [
+      16,
+      32
+    ],
+    [
+      192,
+      208
+    ],
+    [
+      192,
+      208
+    ]
+  ],
+  "positions_m": [
+    0,
+    2,
+    7,
+    13
+  ],
+  "relative_threshold": 0.8,
+  "by_color_space": {
+    "sRGB": {
+      "normalized_width_integral": 13.0,
+      "profile": [
+        {
+          "from": 0.0,
+          "to": 1.0,
+          "width_m": 13
+        }
+      ],
+      "responses": [
+        0.10867769772981191,
+        0.10867769772981191,
+        0.10867769772981191,
+        0.10867769772981191
+      ],
+      "threshold": 0.08694215818384954,
+      "support_positions_m": [
+        0,
+        2,
+        7,
+        13
+      ],
+      "declared_cost": 13,
+      "approximate_cost": 13,
+      "max_omitted_error": 0.0
+    },
+    "linear-sRGB": {
+      "normalized_width_integral": 6.625579220778327,
+      "profile": [
+        {
+          "from": 0.0,
+          "to": 0.08936846011118964,
+          "width_m": 13
+        },
+        {
+          "from": 0.08936846011118964,
+          "to": 1.0,
+          "width_m": 6
+        }
+      ],
+      "responses": [
+        0.01604282077629382,
+        0.01604282077629382,
+        0.17951322822765223,
+        0.17951322822765223
+      ],
+      "threshold": 0.14361058258212178,
+      "support_positions_m": [
+        7,
+        13
+      ],
+      "declared_cost": 13,
+      "approximate_cost": 6,
+      "max_omitted_error": 0.01604282077629382
+    },
+    "OKLab": {
+      "normalized_width_integral": 9.772440763260379,
+      "profile": [
+        {
+          "from": 0.0,
+          "to": 0.7065855239327616,
+          "width_m": 13
+        },
+        {
+          "from": 0.7065855239327616,
+          "to": 1.0,
+          "width_m": 2
+        }
+      ],
+      "responses": [
+        0.07049243353232981,
+        0.07049243353232981,
+        0.04980893308073664,
+        0.04980893308073664
+      ],
+      "threshold": 0.05639394682586385,
+      "support_positions_m": [
+        0,
+        2
+      ],
+      "declared_cost": 13,
+      "approximate_cost": 2,
+      "max_omitted_error": 0.04980893308073664
+    }
+  },
+  "hue_wrap_deg": 2,
+  "neutral_hue_different_but_display_equal": true,
+  "quantization_can_merge": true,
+  "threshold_equivalence_counterexample": [
+    0,
+    1,
+    2
+  ]
+}

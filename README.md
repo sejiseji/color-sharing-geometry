@@ -55,3 +55,15 @@ This release contains only foundational definitions, synthetic examples and veri
 ## Three-dimensional extension
 
 [v0.1-F3D: 3D and arbitrary-dimensional definition](docs/FOUNDATIONS_3D.md) extends the geometric cost using normalized mean width, preserving the original planar definition. Run `python3 verify_3d.py` for synthetic 3D examples. The [original v0.1-F tag](https://github.com/sejiseji/color-sharing-geometry/tree/v0.1-F) remains unchanged.
+
+## Response reduction and color-space dependence
+
+[v0.1-FR: response structure and color-space dependence](docs/FOUNDATIONS_RESPONSE.md) / [日本語の研究稿](docs/FOUNDATIONS_RESPONSE.ja.md) develops exact effective supports and label quotients, proves coordinate-map invariance under injectivity, and proposes a color-distance-dependent response-width profile. The synthetic comparison preserves the exact shared states while changing the distance used to measure response strength.
+
+```sh
+lean Response.lean
+python3 verify_response.py
+python3 verify_color_spaces.py
+```
+
+The new Lean file includes universal abstract results; continuous geometry and metric-specific perceptual claims remain outside its scope. Both earlier tags remain unchanged.

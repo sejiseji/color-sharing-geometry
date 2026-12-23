@@ -1,0 +1,82 @@
+{
+  "walls_synthetic": {
+    "effective_support": [
+      [
+        "lower_wall",
+        "upper_wall"
+      ]
+    ],
+    "quotient_sizes": [
+      2
+    ],
+    "class_sizes": [
+      [
+        3,
+        1
+      ]
+    ],
+    "original_probability": {
+      "('#3C8993', '#D7E3DA', '#A9A298')": "3/4",
+      "('#79ABB2', '#F2E8CD', '#A9A298')": "1/4"
+    },
+    "weighted_quotient_probability": {
+      "('#3C8993', '#D7E3DA', '#A9A298')": "3/4",
+      "('#79ABB2', '#F2E8CD', '#A9A298')": "1/4"
+    },
+    "uniform_quotient_probability": {
+      "('#3C8993', '#D7E3DA', '#A9A298')": "1/2",
+      "('#79ABB2', '#F2E8CD', '#A9A298')": "1/2"
+    },
+    "state_count": 4,
+    "quotient_state_count": 2,
+    "declared_cost": 20.0,
+    "effective_cost": 4.0
+  },
+  "xor_example": {
+    "effective_support": [
+      [
+        "a",
+        "c"
+      ],
+      [
+        "b",
+        "c"
+      ]
+    ],
+    "quotient_sizes": [
+      2,
+      2
+    ],
+    "class_sizes": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "original_probability": {
+      "(0, 0, 0)": "1/4",
+      "(0, 1, 1)": "1/4",
+      "(1, 0, 1)": "1/4",
+      "(1, 1, 0)": "1/4"
+    },
+    "weighted_quotient_probability": {
+      "(0, 0, 0)": "1/4",
+      "(0, 1, 1)": "1/4",
+      "(1, 0, 1)": "1/4",
+      "(1, 1, 0)": "1/4"
+    },
+    "uniform_quotient_probability": {
+      "(0, 0, 0)": "1/4",
+      "(0, 1, 1)": "1/4",
+      "(1, 0, 1)": "1/4",
+      "(1, 1, 0)": "1/4"
+    },
+    "state_count": 4,
+    "quotient_state_count": 4
+  },
+  "exhaustive_binary_tables": 256
+}
