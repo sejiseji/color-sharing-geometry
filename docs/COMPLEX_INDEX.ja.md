@@ -11,3 +11,5 @@
 3. [合成演算と三参照復元](COMPLEX_OPERATIONS.ja.md)：v0.3-C3（独立査読・補完済み）
 
 4. [有限位相と誤差上界](COMPLEX_BOUNDS.ja.md)：v0.3-C4（独立査読・補完済み）
+
+5. [複数位相因子の有限最適化](COMPLEX_OPTIMIZATION.ja.md)：v0.3-C5（独立査読・補完済み）

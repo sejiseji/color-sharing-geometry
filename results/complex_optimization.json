@@ -1,0 +1,142 @@
+{
+  "phase_alphabet": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "colour_code_denominator": 4,
+  "bound_numerator": 6,
+  "layouts": [
+    {
+      "positions": [
+        0,
+        1,
+        11
+      ],
+      "feasible_plans_including_duplicate_flag_values": 48,
+      "rejected_including_duplicates": 208,
+      "distinct_plans": 81,
+      "distinct_feasible": 5,
+      "distinct_rejected": 76,
+      "best": {
+        "flags": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "fixed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": 1,
+        "max_error_numerator": 6,
+        "mean_middle_error_numerator": 3.0
+      },
+      "left_only": {
+        "flags": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "fixed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": 1,
+        "max_error_numerator": 6,
+        "mean_middle_error_numerator": 3.0
+      },
+      "right_only": {
+        "flags": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "fixed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": 10,
+        "max_error_numerator": 6,
+        "mean_middle_error_numerator": 3.0
+      }
+    },
+    {
+      "positions": [
+        0,
+        10,
+        11
+      ],
+      "feasible_plans_including_duplicate_flag_values": 48,
+      "rejected_including_duplicates": 208,
+      "distinct_plans": 81,
+      "distinct_feasible": 5,
+      "distinct_rejected": 76,
+      "best": {
+        "flags": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "fixed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": 1,
+        "max_error_numerator": 6,
+        "mean_middle_error_numerator": 3.0
+      },
+      "left_only": {
+        "flags": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "fixed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": 10,
+        "max_error_numerator": 6,
+        "mean_middle_error_numerator": 3.0
+      },
+      "right_only": {
+        "flags": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "fixed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": 1,
+        "max_error_numerator": 6,
+        "mean_middle_error_numerator": 3.0
+      }
+    }
+  ]
+}

@@ -12,3 +12,6 @@ Base: consolidated [v0.2-R](https://github.com/sejiseji/color-sharing-geometry/t
 
 ## 4. BOUNDS
 [Japanese chapter](COMPLEX_BOUNDS.ja.md), v0.3-C4. Bound complex amplitude perturbations and intensity decoding errors. Uniform finite phase quantization has a chord-length bound; fixed-radius reference subtraction yields a sharper specific bound. No continuous alphabet is assigned a finite label capacity.
+
+## 5. OPTIMIZATION
+[Japanese chapter](COMPLEX_OPTIMIZATION.ja.md), v0.3-C5. For a fixed two-factor finite phase model, direct exhaustive reconstruction under an error contract finds that moving the middle site reverses the minimum-cost choice. This is a constructed example, not phase-specific superiority.
