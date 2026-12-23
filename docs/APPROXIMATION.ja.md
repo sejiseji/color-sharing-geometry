@@ -23,3 +23,5 @@ Approximation.lean は自然数値距離上の一般型での選択・誤差合�
 
     lean Approximation.lean
     python3 verify_approximation.py
+
+査読補記：τ、εは非負、有限の元ラベルは非空。空支持に対して最大応答距離を0とする。数値最適化コードは非空の二次元地点集合を対象とし、一般次元の幅を数値計算するものではない。

@@ -6,3 +6,5 @@ Composition is associative, has the diagonal as identity, distributes over union
 A support relation does not record multiplicities or geometry. Counting independent matches by intermediate response uses ordinary matrix multiplication, not an arbitrary correlated joint distribution. Removing an observed intermediate response does not automatically remove generation cost. This separation is essential.
 
 Laws.lean gives general logical proofs; verify_laws.py enumerates all 4,096 triples of binary relations. The relational laws are known mathematics ([Tarski 1941](https://www.cl.cam.ac.uk/teaching/1213/Databases/Tarski_1941.pdf), [Codd 1970](https://sfu-db.github.io/dbsystems/Papers/p377-codd.pdf)); we do not claim a new algebraic ring or field.
+
+Review clarification: multiplying count matrices is not multiplying joint probability tables. Given consistent P_AB and P_BC and conditional independence of A and C given B, P_AC(a,c)=sum over b with P_B(b)>0 of P_AB(a,b)P_BC(b,c)/P_B(b). Without this assumption the two marginals do not determine the joint law.

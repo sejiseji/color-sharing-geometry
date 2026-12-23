@@ -6,10 +6,12 @@ The geometric width is exact as a real formula on planar point sets; the
 implementation evaluates it numerically.
 """
 from itertools import combinations
-from math import hypot, log2, dist
+from math import hypot, log2, dist, isfinite
 
 def width(points):
     p=sorted(set(tuple(x) for x in points))
+    if any(len(x)!=2 or any(not isfinite(v) for v in x) for x in p):
+        raise ValueError("width accepts finite planar points only")
     if len(p)<2:return 0.
     def cross(o,a,b):return (a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0])
     lower=[];upper=[]
@@ -52,6 +54,19 @@ def evaluate(D,points,sites,Q,mapping,fixed):
             'cost':width([points[x] for x in sites])*log2(len(Q)), 'max_error':error}
 
 def solve(D,points,eps,keep_all=False):
+    if not isfinite(eps) or eps < 0:
+        raise ValueError("epsilon must be finite and nonnegative")
+    if not points or not D or len(points)!=len(D):
+        raise ValueError("nonempty matching points and distance tables required")
+    if any(len(p)!=2 or any(not isfinite(v) for v in p) for p in points):
+        raise ValueError("finite planar points required")
+    q=len(D[0])
+    if q==0 or any(len(dx)!=q or any(len(row)!=q for row in dx) for dx in D):
+        raise ValueError("every site requires a nonempty square distance table of common size")
+    if any(not isfinite(v) or v<0 for dx in D for row in dx for v in row):
+        raise ValueError("finite nonnegative distances required")
+    if any(dx[a][a]!=0 for dx in D for a in range(q)):
+        raise ValueError("the distance from a label to itself must be zero")
     mandatory,fixed=fixed_choices(D,eps)
     sites=list(range(len(points))) if keep_all else mandatory
     Q,mapping,count=best_cover(D,sites,eps)

@@ -17,9 +17,14 @@ def source_bytes(path,name,download):
     if download and not p.exists():
         path.mkdir(parents=True,exist_ok=True)
         url=f"https://raw.githubusercontent.com/colour-science/colour/{REV}/{relative}"
-        p.write_bytes(urllib.request.urlopen(url,timeout=30).read())
+        with urllib.request.urlopen(url,timeout=30) as response:
+            downloaded=response.read()
+        if hashlib.sha256(downloaded).hexdigest()!=sha:
+            raise ValueError("downloaded upstream hash mismatch")
+        p.write_bytes(downloaded)
     data=p.read_bytes()
-    assert hashlib.sha256(data).hexdigest()==sha, "upstream hash mismatch"
+    if hashlib.sha256(data).hexdigest()!=sha:
+        raise ValueError("upstream hash mismatch")
     return data
 def literal(data,name):
     for node in ast.parse(data).body:
@@ -35,9 +40,14 @@ def lab(x,white):
     def f(t):return t**(1/3) if t>d**3 else t/(3*d*d)+4/29
     a,b,c=(f(p/q) for p,q in zip(x,white))
     return (116*b-16,500*(a-b),200*(b-c))
-def make_table(refl,spds,cmf,lights):
-    w=list(range(380,731,10))
-    assert all(n in t for t in [cmf,*refl.values(),*(spds[l] for l in lights),spds['D65']] for n in w)
+def make_table(refl,spds,cmf,lights,step=10):
+    w=list(range(380,731,step))
+    assert all(n in t for t in [cmf,*(spds[l] for l in lights),spds['D65']] for n in w)
+    def sample(r,n):
+        if n in r:return r[n]
+        lo=max(k for k in r if k<n); hi=min(k for k in r if k>n)
+        return r[lo]+(r[hi]-r[lo])*(n-lo)/(hi-lo)
+    refl={key:{n:sample(r,n) for n in w} for key,r in refl.items()}
     white=xyz({n:1 for n in w},spds['D65'],cmf,w)
     assert abs(white[1]-1)<1e-12 and max(abs(v) for v in lab(white,white)[1:])<1e-12
     return [[lab(xyz(r,spds[l],cmf,w),white) for r in refl.values()] for l in lights]
@@ -64,6 +74,7 @@ def summarize(D,plan,eps):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('--sources',type=pathlib.Path,required=True);p.add_argument('--download',action='store_true')
+    p.add_argument('--step',type=int,choices=(5,10),default=10)
     args=p.parse_args()
     checker=source_bytes(args.sources,'checker.py',args.download)
     b=literal(checker,'DATA_BABELCOLOR_AVERAGE'); o=literal(checker,'DATA_COLORCHECKER_N_OHTA')
@@ -77,7 +88,7 @@ def main():
     datasets={}
     for name,lights in [('daylight',['D50','D55','D60','D65','D75']),
                         ('mixed',['A','D50','D55','D60','D65','D75','E','FL2','FL7','FL11'])]:
-        tables={k:make_table(ref,spds,cmf,lights) for k,ref in [('BabelColor',b),('Ohta',o)]}
+        tables={k:make_table(ref,spds,cmf,lights,args.step) for k,ref in [('BabelColor',b),('Ohta',o)]}
         D={k:distances(t) for k,t in tables.items()}
         rows=[]
         for train,test in [('BabelColor','Ohta'),('Ohta','BabelColor')]:
@@ -100,7 +111,7 @@ def main():
                              'transfer_global_error':measure(D[test],B)})
         datasets[name]={'lights':lights,'rows':rows}
     print(json.dumps({'source_commit':REV,'source_sha256':{k:v[1] for k,v in SOURCES.items()},
-                      'wavelength_nm':[380,730,10],'patches':24,'grid_spacing_unit':1,
+                      'wavelength_nm':[380,730,args.step],'patches':24,'grid_spacing_unit':1,
                       'reference_white':'fixed D65, same wavelength sampling',
                       'metric':'CIELAB Euclidean deltaE76',
                       'cases':datasets},indent=2))

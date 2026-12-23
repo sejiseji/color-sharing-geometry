@@ -12,3 +12,10 @@ Source: [BabelColor measurements](https://babelcolor.com/colorchecker.htm), [Col
     python3 benchmark_colorchecker.py --sources /tmp/csg-sources --download
 
 This is an initial limited evaluation, not evidence of real-scene beauty, standardized color-space novelty, or general ATG optimization.
+
+## Review: trade-offs and spectral sensitivity
+The 36 tests are repeated conditions on shared patches, illuminants and thresholds, not independent samples. In-dataset feasibility is a sanity check: all original labels are allowed candidates. Non-increase versus the global codebook is a mathematical consequence of the optimization family. The matched no-geometry implementation is a cross-check of the same decision rule, not a competing full image-processing algorithm.
+
+All ten 10-nm cases with smaller declared cost have worse mean deltaE76 than the global codebook. Across 36, mean error worsens in ten, improves in four and is equal in 22 (1e-8 tolerance); worst error worsens in five. Global-codebook transfer passes 36/36 versus 35/36 for geometry. Transfer applies the learned support and label mapping to a second *known* response table, not predictions of unknown color values.
+
+Repeat at 5-nm spacing on the same 380–730 nm interval, linearly interpolating missing BabelColor reflectance samples only. Six of eighteen mixed-illuminant plans change; retained sites at epsilon 20 go from 23 to 20 and at epsilon 30 from 8 to 4. Transfer failures become zero. Ten cost improvements, ten higher mean errors and all 36 no-geometry matches remain. Interpolation is not new measured data. This is sensitivity to the numerical integration discretization, not evidence of robustness across physical conditions. Run the benchmark with --step 5; regenerate summaries with benchmark_summary.py.

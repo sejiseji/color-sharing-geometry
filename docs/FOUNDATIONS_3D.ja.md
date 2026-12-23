@@ -77,3 +77,5 @@ G = Σ_e G_e
 一次資料：OpenAI, [Euclidean geometry in the asymptotic spectrum of tensors (2026-11-24)](https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026)。IntroductionのEuclidean prices theoremと平均幅の定義。任意の実Hilbert空間上の有限配置を扱う。これを共有ラベルの費用に利用するが、任意の色テンソルの最小費用を計算したという主張ではない。
 
 `python3 verify_3d.py` は3Dの方向平均を数値積分し、線分・矩形・箱、剛体変換、内点追加、射影の具体例を検査する。数値検査は一般定理の形式証明ではない。原論文の定理・色の知覚・霧の実計算・実装上の高速化は未検証。
+
+査読補記：有限状態の出現数テンソル N は非負整数係数（または標数0への埋め込み）で数える。任意の体へ写して標数が正の場合は係数が剰余で衝突し得るため、そのまま出現数や確率と解釈しない。地点・ラベル集合は非空（削除後の空支持のみ W=0）、因子集合は有限。空の因子積は一つの状態、費用0とする。

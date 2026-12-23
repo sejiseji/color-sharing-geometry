@@ -19,10 +19,10 @@ def hull(points):
     def cross(o,a,b): return (a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0])
     lo=[];hi=[]
     for x in p:
-        while len(lo)>=2 and cross(lo[-2],lo[-1],x)<=1e-12:lo.pop()
+        while len(lo)>=2 and cross(lo[-2],lo[-1],x)<=0:lo.pop()
         lo.append(x)
     for x in reversed(p):
-        while len(hi)>=2 and cross(hi[-2],hi[-1],x)<=1e-12:hi.pop()
+        while len(hi)>=2 and cross(hi[-2],hi[-1],x)<=0:hi.pop()
         hi.append(x)
     return lo[:-1]+hi[:-1]
 
@@ -91,6 +91,7 @@ assert abs(mi(shared,0,1)-2)<1e-10 and abs(mi(independent,0,1))<1e-10
 # A conventional common latent-state LUT is the exact visual negative control.
 common_lut=[tuple(palettes[i][j] for i in range(3)) for j in range(4)]
 atg_lut=[tuple(palettes[i][j] for i in range(3)) for j in range(4)]
+# Construction identity, not an independent implementation comparison.
 assert common_lut==atg_lut
 result=dict(cost_distance_bits=costs,identical_histograms=True,identical_first_snapshot=True,
     pairs_mutual_information_bits={'shared':[mi(shared,i,j) for i,j in ((0,1),(1,2),(2,0))],

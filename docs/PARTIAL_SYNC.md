@@ -8,3 +8,9 @@ For arbitrary finite response laws, the connected components of the bipartite po
 PartialSync.lean proves compatibility and path invariance abstractly. verify_partial_sync.py checks 1,364 binary response tables and illustrative examples. The continuous width bound is an analytic derivation; novelty of the color/geometric combination is not established. See [Assisted Common Information](https://arxiv.org/abs/1002.1916).
 
 Erratum (v0.1-FE1): the initial FP result JSON mistakenly recorded the independent 4-by-4 cost as 4. The correct value is 2 log2 4 + 2 log2 4 = 8, now computed rather than hardcoded. The partial synchronization cost 30 to 14 is unchanged. The original tag is retained for historical traceability.
+
+Review clarification: use only positive-marginal-mass vertices in the bipartite support graph. The finest common label is determined almost surely on positive support; zero-probability labels do not have unique assigned values.
+
+Independent review additionally reconstructs the conditional product laws using exact rational arithmetic and a separate union-find implementation on 1,364 binary and 2,000 seeded ternary tables; all decisions agree (verify_partial_sync_independent.py).
+
+Accounting principle: declare all varying shared inputs affecting the colors, including common clocks, random seeds and correlated local states, or hold them fixed as comparison context. Do not treat general dependence laws or conditional samplers as free shared information.

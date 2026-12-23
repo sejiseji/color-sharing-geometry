@@ -58,3 +58,7 @@ D. 同じ三角形で全点4値共有に内部点 d=(1,1) を加える。G=12の
 参照：OpenAI, Arithmetic tensor geometry (2026-12-11), https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026 ; Simultaneous adelic comparison and arithmetic tensor geometry (2026-12-14), https://github.com/openai/math/tree/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026 。既存研究との比較は [REFERENCES.md](REFERENCES.md) を参照。
 
 検証：既存 ColorChecks.lean（初稿の周辺分布・符号化）と Foundations.lean（B,Cの有限例）。一般の幾何定理や知覚的な利点は、このLeanファイルで証明したとは扱わない。
+
+査読補記：有限状態の出現数テンソル N は非負整数係数（または標数0への埋め込み）で数える。任意の体へ写して標数が正の場合は係数が剰余で衝突し得るため、そのまま出現数や確率と解釈しない。地点・ラベル集合は非空（削除後の空支持のみ W=0）、因子集合は有限。空の因子積は一つの状態、費用0とする。
+
+共通入力の会計原則：色に効く共有時計・乱数・相関した入力状態は明示した因子か、固定された比較条件として扱う。一般の依存分布や条件付き生成器を無料の共有として扱わない。

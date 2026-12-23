@@ -1,0 +1,3766 @@
+{
+  "source_commit": "0c6f868c4b5c5ae861f868ba8015be3abf0f92f0",
+  "source_sha256": {
+    "checker.py": "fca45b3c8c3644f361755b56bce1358c4f61737c6a2073603535acdc3233d80d",
+    "illuminants.py": "19a49285551b64ea7aabec36880423a0aae7bca65e0fbd9d43a4ae041d8d48ad",
+    "cmfs.py": "a53076b9e6be4843443067986c925898d40a3c32c4eef9cb32ff08ca42e6493d"
+  },
+  "wavelength_nm": [
+    380,
+    730,
+    5
+  ],
+  "patches": 24,
+  "grid_spacing_unit": 1,
+  "reference_white": "fixed D65, same wavelength sampling",
+  "metric": "CIELAB Euclidean deltaE76",
+  "cases": {
+    "daylight": {
+      "lights": [
+        "D50",
+        "D55",
+        "D60",
+        "D65",
+        "D75"
+      ],
+      "rows": [
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 0,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 18.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 1,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 18.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 2,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 18.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 3,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 18.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 5,
+          "cs_geometry": {
+            "sites": 23,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22
+            ],
+            "centers": 4,
+            "center_indices": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "cost": 15.414213562373096,
+            "color_table_entries": 93,
+            "error": {
+              "max": 4.761997010181243,
+              "mean": 0.6949236848937848,
+              "rmse": 1.5098856960384424
+            },
+            "search_sets": 27,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 4,
+            "center_indices": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "cost": 16.0,
+            "color_table_entries": 96,
+            "error": {
+              "max": 4.761997010181243,
+              "mean": 0.6102176445590971,
+              "rmse": 1.401505663106242
+            },
+            "search_sets": 27,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 16.0,
+          "transfer_geometry_error": {
+            "max": 4.767810482777856,
+            "mean": 0.6997950009790093,
+            "rmse": 1.5211550061361583
+          },
+          "transfer_global_error": {
+            "max": 4.767810482777856,
+            "mean": 0.6133172875458266,
+            "rmse": 1.4089027061053607
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 8,
+          "cs_geometry": {
+            "sites": 12,
+            "site_indices": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              12,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              3
+            ],
+            "cost": 7.199172818834085,
+            "color_table_entries": 36,
+            "error": {
+              "max": 7.659770647109686,
+              "mean": 3.2747134955415604,
+              "rmse": 4.169736283548598
+            },
+            "search_sets": 8,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              3
+            ],
+            "cost": 8.0,
+            "color_table_entries": 48,
+            "error": {
+              "max": 7.659770647109686,
+              "mean": 2.439645188978785,
+              "rmse": 3.292250272956802
+            },
+            "search_sets": 8,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 7.618033988749895,
+          "transfer_geometry_error": {
+            "max": 7.693881843447634,
+            "mean": 3.2907895762046024,
+            "rmse": 4.192099753288681
+          },
+          "transfer_global_error": {
+            "max": 7.67625909271647,
+            "mean": 2.451865947193301,
+            "rmse": 3.309437932905804
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 12,
+          "cs_geometry": {
+            "sites": 1,
+            "site_indices": [
+              18
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              3
+            ],
+            "cost": 0.0,
+            "color_table_entries": 25,
+            "error": {
+              "max": 10.87427958399848,
+              "mean": 4.348147828641546,
+              "rmse": 5.382857921853012
+            },
+            "search_sets": 8,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              3
+            ],
+            "cost": 8.0,
+            "color_table_entries": 48,
+            "error": {
+              "max": 7.659770647109686,
+              "mean": 2.439645188978785,
+              "rmse": 3.292250272956802
+            },
+            "search_sets": 8,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 0.0,
+          "transfer_geometry_error": {
+            "max": 10.90934757143494,
+            "mean": 4.370343765490087,
+            "rmse": 5.412276677542612
+          },
+          "transfer_global_error": {
+            "max": 7.67625909271647,
+            "mean": 2.451865947193301,
+            "rmse": 3.309437932905804
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 20,
+          "cs_geometry": {
+            "sites": 0,
+            "site_indices": [],
+            "centers": 1,
+            "center_indices": [
+              0
+            ],
+            "cost": 0.0,
+            "color_table_entries": 24,
+            "error": {
+              "max": 12.416899275351057,
+              "mean": 4.480889420262667,
+              "rmse": 5.559469735484195
+            },
+            "search_sets": 1,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 1,
+            "center_indices": [
+              1
+            ],
+            "cost": 0.0,
+            "color_table_entries": 24,
+            "error": {
+              "max": 17.991373847635703,
+              "mean": 5.195705179439375,
+              "rmse": 6.6182201813510515
+            },
+            "search_sets": 2,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 0.0,
+          "transfer_geometry_error": {
+            "max": 12.43912248740372,
+            "mean": 4.503170746618404,
+            "rmse": 5.588212876131988
+          },
+          "transfer_global_error": {
+            "max": 18.015663644788226,
+            "mean": 5.221461854640478,
+            "rmse": 6.6527542867808975
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 30,
+          "cs_geometry": {
+            "sites": 0,
+            "site_indices": [],
+            "centers": 1,
+            "center_indices": [
+              0
+            ],
+            "cost": 0.0,
+            "color_table_entries": 24,
+            "error": {
+              "max": 12.416899275351057,
+              "mean": 4.480889420262667,
+              "rmse": 5.559469735484195
+            },
+            "search_sets": 1,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 1,
+            "center_indices": [
+              0
+            ],
+            "cost": 0.0,
+            "color_table_entries": 24,
+            "error": {
+              "max": 24.583762802280162,
+              "mean": 7.7348900452859555,
+              "rmse": 9.687944092943663
+            },
+            "search_sets": 1,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 0.0,
+          "transfer_geometry_error": {
+            "max": 12.43912248740372,
+            "mean": 4.503170746618404,
+            "rmse": 5.588212876131988
+          },
+          "transfer_global_error": {
+            "max": 24.603966225992107,
+            "mean": 7.772318079937489,
+            "rmse": 9.737115374978227
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 0,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 18.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 1,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 18.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 2,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 18.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 3,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 31,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 18.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 5,
+          "cs_geometry": {
+            "sites": 23,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22
+            ],
+            "centers": 4,
+            "center_indices": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "cost": 15.414213562373096,
+            "color_table_entries": 93,
+            "error": {
+              "max": 4.767810482777856,
+              "mean": 0.6997950009790093,
+              "rmse": 1.5211550061361583
+            },
+            "search_sets": 27,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 4,
+            "center_indices": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "cost": 16.0,
+            "color_table_entries": 96,
+            "error": {
+              "max": 4.767810482777856,
+              "mean": 0.6133172875458266,
+              "rmse": 1.4089027061053607
+            },
+            "search_sets": 27,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 16.0,
+          "transfer_geometry_error": {
+            "max": 4.761997010181243,
+            "mean": 0.6949236848937848,
+            "rmse": 1.5098856960384424
+          },
+          "transfer_global_error": {
+            "max": 4.761997010181243,
+            "mean": 0.6102176445590971,
+            "rmse": 1.401505663106242
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 8,
+          "cs_geometry": {
+            "sites": 12,
+            "site_indices": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              12,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              3
+            ],
+            "cost": 7.199172818834085,
+            "color_table_entries": 36,
+            "error": {
+              "max": 7.693881843447634,
+              "mean": 3.2907895762046024,
+              "rmse": 4.192099753288681
+            },
+            "search_sets": 8,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              3
+            ],
+            "cost": 8.0,
+            "color_table_entries": 48,
+            "error": {
+              "max": 7.67625909271647,
+              "mean": 2.451865947193301,
+              "rmse": 3.309437932905804
+            },
+            "search_sets": 8,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 7.618033988749895,
+          "transfer_geometry_error": {
+            "max": 7.659770647109686,
+            "mean": 3.2747134955415604,
+            "rmse": 4.169736283548598
+          },
+          "transfer_global_error": {
+            "max": 7.659770647109686,
+            "mean": 2.439645188978785,
+            "rmse": 3.292250272956802
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 12,
+          "cs_geometry": {
+            "sites": 1,
+            "site_indices": [
+              18
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              3
+            ],
+            "cost": 0.0,
+            "color_table_entries": 25,
+            "error": {
+              "max": 10.90934757143494,
+              "mean": 4.370343765490087,
+              "rmse": 5.412276677542612
+            },
+            "search_sets": 8,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              3
+            ],
+            "cost": 8.0,
+            "color_table_entries": 48,
+            "error": {
+              "max": 7.67625909271647,
+              "mean": 2.451865947193301,
+              "rmse": 3.309437932905804
+            },
+            "search_sets": 8,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 0.0,
+          "transfer_geometry_error": {
+            "max": 10.87427958399848,
+            "mean": 4.348147828641546,
+            "rmse": 5.382857921853012
+          },
+          "transfer_global_error": {
+            "max": 7.659770647109686,
+            "mean": 2.439645188978785,
+            "rmse": 3.292250272956802
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 20,
+          "cs_geometry": {
+            "sites": 0,
+            "site_indices": [],
+            "centers": 1,
+            "center_indices": [
+              0
+            ],
+            "cost": 0.0,
+            "color_table_entries": 24,
+            "error": {
+              "max": 12.43912248740372,
+              "mean": 4.503170746618404,
+              "rmse": 5.588212876131988
+            },
+            "search_sets": 1,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 1,
+            "center_indices": [
+              1
+            ],
+            "cost": 0.0,
+            "color_table_entries": 24,
+            "error": {
+              "max": 18.015663644788226,
+              "mean": 5.221461854640478,
+              "rmse": 6.6527542867808975
+            },
+            "search_sets": 2,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 0.0,
+          "transfer_geometry_error": {
+            "max": 12.416899275351057,
+            "mean": 4.480889420262667,
+            "rmse": 5.559469735484195
+          },
+          "transfer_global_error": {
+            "max": 17.991373847635703,
+            "mean": 5.195705179439375,
+            "rmse": 6.6182201813510515
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 30,
+          "cs_geometry": {
+            "sites": 0,
+            "site_indices": [],
+            "centers": 1,
+            "center_indices": [
+              0
+            ],
+            "cost": 0.0,
+            "color_table_entries": 24,
+            "error": {
+              "max": 12.43912248740372,
+              "mean": 4.503170746618404,
+              "rmse": 5.588212876131988
+            },
+            "search_sets": 1,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 1,
+            "center_indices": [
+              0
+            ],
+            "cost": 0.0,
+            "color_table_entries": 24,
+            "error": {
+              "max": 24.603966225992107,
+              "mean": 7.772318079937489,
+              "rmse": 9.737115374978227
+            },
+            "search_sets": 1,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 0.0,
+          "transfer_geometry_error": {
+            "max": 12.416899275351057,
+            "mean": 4.480889420262667,
+            "rmse": 5.559469735484195
+          },
+          "transfer_global_error": {
+            "max": 24.583762802280162,
+            "mean": 7.7348900452859555,
+            "rmse": 9.687944092943663
+          }
+        }
+      ]
+    },
+    "mixed": {
+      "lights": [
+        "A",
+        "D50",
+        "D55",
+        "D60",
+        "D65",
+        "D75",
+        "E",
+        "FL2",
+        "FL7",
+        "FL11"
+      ],
+      "rows": [
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 0,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 26.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 1,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 26.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 2,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 26.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 3,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 26.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 5,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 8,
+            "center_indices": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              9
+            ],
+            "cost": 24.0,
+            "color_table_entries": 192,
+            "error": {
+              "max": 4.761997010181243,
+              "mean": 0.5044496267502256,
+              "rmse": 1.2526944103469193
+            },
+            "search_sets": 984,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 8,
+            "center_indices": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              9
+            ],
+            "cost": 24.0,
+            "color_table_entries": 192,
+            "error": {
+              "max": 4.761997010181243,
+              "mean": 0.5044496267502256,
+              "rmse": 1.2526944103469193
+            },
+            "search_sets": 984,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 24.0,
+          "transfer_geometry_error": {
+            "max": 4.767810482777856,
+            "mean": 0.508020834730221,
+            "rmse": 1.2588278538111333
+          },
+          "transfer_global_error": {
+            "max": 4.767810482777856,
+            "mean": 0.508020834730221,
+            "rmse": 1.2588278538111333
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 8,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 6,
+            "center_indices": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9
+            ],
+            "cost": 20.67970000576925,
+            "color_table_entries": 144,
+            "error": {
+              "max": 7.852905959075794,
+              "mean": 1.5532996578697202,
+              "rmse": 2.6808024713933305
+            },
+            "search_sets": 681,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 6,
+            "center_indices": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9
+            ],
+            "cost": 20.67970000576925,
+            "color_table_entries": 144,
+            "error": {
+              "max": 7.852905959075794,
+              "mean": 1.5532996578697202,
+              "rmse": 2.6808024713933305
+            },
+            "search_sets": 681,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 20.67970000576925,
+          "transfer_geometry_error": {
+            "max": 7.789420558587582,
+            "mean": 1.5602651165139652,
+            "rmse": 2.6913363209175416
+          },
+          "transfer_global_error": {
+            "max": 7.789420558587582,
+            "mean": 1.5602651165139652,
+            "rmse": 2.6913363209175416
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 12,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              4,
+              7,
+              9
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 10.028203692903569,
+              "mean": 2.0666973393759513,
+              "rmse": 3.248817984391942
+            },
+            "search_sets": 430,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              4,
+              7,
+              9
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 10.028203692903569,
+              "mean": 2.0666973393759513,
+              "rmse": 3.248817984391942
+            },
+            "search_sets": 430,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 18.575424759098897,
+          "transfer_geometry_error": {
+            "max": 9.870898044771096,
+            "mean": 2.0749779444063035,
+            "rmse": 3.2584956777460836
+          },
+          "transfer_global_error": {
+            "max": 9.870898044771096,
+            "mean": 2.0749779444063035,
+            "rmse": 3.2584956777460836
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 20,
+          "cs_geometry": {
+            "sites": 20,
+            "site_indices": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "centers": 3,
+            "center_indices": [
+              0,
+              1,
+              2
+            ],
+            "cost": 11.610073432852959,
+            "color_table_entries": 64,
+            "error": {
+              "max": 18.732501396735206,
+              "mean": 6.416861996262235,
+              "rmse": 8.177612278732942
+            },
+            "search_sets": 56,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 3,
+            "center_indices": [
+              0,
+              1,
+              2
+            ],
+            "cost": 12.679700005769249,
+            "color_table_entries": 72,
+            "error": {
+              "max": 17.991373847635703,
+              "mean": 5.4000082308040245,
+              "rmse": 7.083538376387531
+            },
+            "search_sets": 56,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 12.679700005769249,
+          "transfer_geometry_error": {
+            "max": 18.1325512181698,
+            "mean": 6.438093557380107,
+            "rmse": 8.20412552948145
+          },
+          "transfer_global_error": {
+            "max": 18.015663644788226,
+            "mean": 5.422108210808756,
+            "rmse": 7.115878200828755
+          }
+        },
+        {
+          "train": "BabelColor",
+          "transfer": "Ohta",
+          "epsilon_DE76": 30,
+          "cs_geometry": {
+            "sites": 4,
+            "site_indices": [
+              1,
+              16,
+              18,
+              19
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              1
+            ],
+            "cost": 5.465053297900374,
+            "color_table_entries": 28,
+            "error": {
+              "max": 29.013115972464835,
+              "mean": 13.013657026926527,
+              "rmse": 15.028177269570751
+            },
+            "search_sets": 11,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              1
+            ],
+            "cost": 8.0,
+            "color_table_entries": 48,
+            "error": {
+              "max": 24.583762802280162,
+              "mean": 7.744103659457266,
+              "rmse": 9.435178875127782
+            },
+            "search_sets": 11,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 5.739354332309538,
+          "transfer_geometry_error": {
+            "max": 28.985433473189513,
+            "mean": 13.087733777062516,
+            "rmse": 15.100264598137512
+          },
+          "transfer_global_error": {
+            "max": 24.603966225992107,
+            "mean": 7.77817094537557,
+            "rmse": 9.481051158673338
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 0,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 26.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 1,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 26.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 2,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 26.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 3,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 10,
+            "center_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "cost": 26.575424759098897,
+            "color_table_entries": 240,
+            "error": {
+              "max": 0.0,
+              "mean": 0.0,
+              "rmse": 0.0
+            },
+            "search_sets": 1023,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 26.575424759098897,
+          "transfer_geometry_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          },
+          "transfer_global_error": {
+            "max": 0.0,
+            "mean": 0.0,
+            "rmse": 0.0
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 5,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 8,
+            "center_indices": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              9
+            ],
+            "cost": 24.0,
+            "color_table_entries": 192,
+            "error": {
+              "max": 4.767810482777856,
+              "mean": 0.508020834730221,
+              "rmse": 1.2588278538111333
+            },
+            "search_sets": 984,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 8,
+            "center_indices": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              9
+            ],
+            "cost": 24.0,
+            "color_table_entries": 192,
+            "error": {
+              "max": 4.767810482777856,
+              "mean": 0.508020834730221,
+              "rmse": 1.2588278538111333
+            },
+            "search_sets": 984,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 24.0,
+          "transfer_geometry_error": {
+            "max": 4.761997010181243,
+            "mean": 0.5044496267502256,
+            "rmse": 1.2526944103469193
+          },
+          "transfer_global_error": {
+            "max": 4.761997010181243,
+            "mean": 0.5044496267502256,
+            "rmse": 1.2526944103469193
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 8,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 6,
+            "center_indices": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9
+            ],
+            "cost": 20.67970000576925,
+            "color_table_entries": 144,
+            "error": {
+              "max": 7.789420558587582,
+              "mean": 1.5602651165139652,
+              "rmse": 2.6913363209175416
+            },
+            "search_sets": 681,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 6,
+            "center_indices": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9
+            ],
+            "cost": 20.67970000576925,
+            "color_table_entries": 144,
+            "error": {
+              "max": 7.789420558587582,
+              "mean": 1.5602651165139652,
+              "rmse": 2.6913363209175416
+            },
+            "search_sets": 681,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 20.67970000576925,
+          "transfer_geometry_error": {
+            "max": 7.852905959075794,
+            "mean": 1.5532996578697202,
+            "rmse": 2.6808024713933305
+          },
+          "transfer_global_error": {
+            "max": 7.852905959075794,
+            "mean": 1.5532996578697202,
+            "rmse": 2.6808024713933305
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 12,
+          "cs_geometry": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              4,
+              7,
+              9
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 9.870898044771096,
+              "mean": 2.0749779444063035,
+              "rmse": 3.2584956777460836
+            },
+            "search_sets": 430,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 5,
+            "center_indices": [
+              0,
+              1,
+              4,
+              7,
+              9
+            ],
+            "cost": 18.575424759098897,
+            "color_table_entries": 120,
+            "error": {
+              "max": 9.870898044771096,
+              "mean": 2.0749779444063035,
+              "rmse": 3.2584956777460836
+            },
+            "search_sets": 430,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 18.575424759098897,
+          "transfer_geometry_error": {
+            "max": 10.028203692903569,
+            "mean": 2.0666973393759513,
+            "rmse": 3.248817984391942
+          },
+          "transfer_global_error": {
+            "max": 10.028203692903569,
+            "mean": 2.0666973393759513,
+            "rmse": 3.248817984391942
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 20,
+          "cs_geometry": {
+            "sites": 20,
+            "site_indices": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "centers": 3,
+            "center_indices": [
+              0,
+              1,
+              2
+            ],
+            "cost": 11.610073432852959,
+            "color_table_entries": 64,
+            "error": {
+              "max": 18.1325512181698,
+              "mean": 6.438093557380107,
+              "rmse": 8.20412552948145
+            },
+            "search_sets": 56,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 3,
+            "center_indices": [
+              0,
+              1,
+              2
+            ],
+            "cost": 12.679700005769249,
+            "color_table_entries": 72,
+            "error": {
+              "max": 18.015663644788226,
+              "mean": 5.422108210808756,
+              "rmse": 7.115878200828755
+            },
+            "search_sets": 56,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 12.679700005769249,
+          "transfer_geometry_error": {
+            "max": 18.732501396735206,
+            "mean": 6.416861996262235,
+            "rmse": 8.177612278732942
+          },
+          "transfer_global_error": {
+            "max": 17.991373847635703,
+            "mean": 5.4000082308040245,
+            "rmse": 7.083538376387531
+          }
+        },
+        {
+          "train": "Ohta",
+          "transfer": "BabelColor",
+          "epsilon_DE76": 30,
+          "cs_geometry": {
+            "sites": 4,
+            "site_indices": [
+              1,
+              16,
+              18,
+              19
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              1
+            ],
+            "cost": 5.465053297900374,
+            "color_table_entries": 28,
+            "error": {
+              "max": 28.985433473189513,
+              "mean": 13.087733777062516,
+              "rmse": 15.100264598137512
+            },
+            "search_sets": 11,
+            "contract_pass": true
+          },
+          "whole_chart_codebook": {
+            "sites": 24,
+            "site_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "centers": 2,
+            "center_indices": [
+              0,
+              1
+            ],
+            "cost": 8.0,
+            "color_table_entries": 48,
+            "error": {
+              "max": 24.603966225992107,
+              "mean": 7.77817094537557,
+              "rmse": 9.481051158673338
+            },
+            "search_sets": 11,
+            "contract_pass": true
+          },
+          "ordinary_prepass_same_plan": true,
+          "permuted_layout_cost": 5.739354332309538,
+          "transfer_geometry_error": {
+            "max": 29.013115972464835,
+            "mean": 13.013657026926527,
+            "rmse": 15.028177269570751
+          },
+          "transfer_global_error": {
+            "max": 24.583762802280162,
+            "mean": 7.744103659457266,
+            "rmse": 9.435178875127782
+          }
+        }
+      ]
+    }
+  }
+}

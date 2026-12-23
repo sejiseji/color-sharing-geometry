@@ -70,3 +70,5 @@ Time-indexed positions, supports and states can describe changing sharing costs 
 ## 6. Scope and attribution
 
 The normalized mean-width construction in arbitrary finite dimension is already provided by OpenAI's [Euclidean geometry in the asymptotic spectrum of tensors (Nov 24, 2026)](https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026), which states the shared-label price in real Hilbert spaces. We use that geometry for the declared, finite color-sharing factor representation, not to claim a new geometric theorem. Novelty and empirical benefit remain unestablished.
+
+Review clarification: joint counts N are nonnegative integer coefficients (or their embedding in characteristic zero); over a positive-characteristic field counts may collapse modulo the characteristic and must not be read as occurrence counts. The site and label sets are nonempty, with W(empty)=0 for removed supports. The factor set is finite; an empty factor product has one state and zero declared cost.

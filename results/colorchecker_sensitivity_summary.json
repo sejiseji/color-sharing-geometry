@@ -1,0 +1,15 @@
+{
+  "cases": 36,
+  "all_contracts_pass_in_dataset": true,
+  "strict_cost_improvements": 10,
+  "low_error_cases": 16,
+  "low_error_improvements": 0,
+  "same_as_ordinary_prepass": 36,
+  "mean_error_worse_total": 10,
+  "mean_error_better_total": 4,
+  "max_error_worse_total": 7,
+  "cost_improvement_and_mean_error_worse": 10,
+  "global_transfer_failures": 0,
+  "layout_permutation_cost_changes": 8,
+  "transfer_failure_cases": []
+}

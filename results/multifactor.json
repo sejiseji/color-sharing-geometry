@@ -1,0 +1,75 @@
+{
+  "cases": [
+    {
+      "positions": [
+        0,
+        1,
+        11
+      ],
+      "keep_a_only": {
+        "keep_a": true,
+        "keep_b": false,
+        "fix_a": 0,
+        "fix_b": 0,
+        "cost": 1,
+        "max_color_error": 1,
+        "mean_middle_error": 0.5
+      },
+      "keep_b_only": {
+        "keep_a": false,
+        "keep_b": true,
+        "fix_a": 0,
+        "fix_b": 0,
+        "cost": 10,
+        "max_color_error": 1,
+        "mean_middle_error": 0.5
+      },
+      "best": {
+        "keep_a": true,
+        "keep_b": false,
+        "fix_a": 0,
+        "fix_b": 0,
+        "cost": 1,
+        "max_color_error": 1,
+        "mean_middle_error": 0.5
+      }
+    },
+    {
+      "positions": [
+        0,
+        10,
+        11
+      ],
+      "keep_a_only": {
+        "keep_a": true,
+        "keep_b": false,
+        "fix_a": 0,
+        "fix_b": 0,
+        "cost": 10,
+        "max_color_error": 1,
+        "mean_middle_error": 0.5
+      },
+      "keep_b_only": {
+        "keep_a": false,
+        "keep_b": true,
+        "fix_a": 0,
+        "fix_b": 0,
+        "cost": 1,
+        "max_color_error": 1,
+        "mean_middle_error": 0.5
+      },
+      "best": {
+        "keep_a": false,
+        "keep_b": true,
+        "fix_a": 0,
+        "fix_b": 0,
+        "cost": 1,
+        "max_color_error": 1,
+        "mean_middle_error": 0.5
+      }
+    }
+  ],
+  "plans_checked_per_layout": 256,
+  "no_both_frozen": true,
+  "both_outer_fixed_invalid": true
+}

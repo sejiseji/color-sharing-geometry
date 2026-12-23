@@ -30,3 +30,5 @@ The width geometry comes from [Euclidean tensor geometry](https://github.com/ope
 
     lean Operations.lean
     python3 verify_operations.py
+
+Review clarification: synchronization is diagonal restriction of the response function. Its probability law is a separate declaration. Conditioning independent nonuniform laws p and q on the diagonal yields p(z)q(z)/sum_j p(j)q(j), requiring positive normalization; it need not preserve either marginal or be uniform.

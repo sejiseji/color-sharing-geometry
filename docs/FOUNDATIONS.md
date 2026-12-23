@@ -36,3 +36,7 @@ This is a cost of a declared construction, not an intrinsic invariant of the joi
 The optional modular encoding layer applies only to explicitly chosen finite-ring color-state codes. It is not a metric of perceptual color. Arbitrary RGB arithmetic need not be modular.
 
 The proposed formulation does not claim scientific priority, an empirical advantage in color harmony, or a new CIE-style color space. The user of the representation must declare the state-sharing structure rather than assume it can be recovered from a single rendered image. See the original foundational draft and references for further discussion.
+
+Review clarification: joint counts N are nonnegative integer coefficients (or their embedding in characteristic zero); over a positive-characteristic field counts may collapse modulo the characteristic and must not be read as occurrence counts. The site and label sets are nonempty, with W(empty)=0 for removed supports. The factor set is finite; an empty factor product has one state and zero declared cost.
+
+Accounting principle: declare all varying shared inputs affecting the colors, including common clocks, random seeds and correlated local states, or hold them fixed as comparison context. Do not treat general dependence laws or conditional samplers as free shared information.

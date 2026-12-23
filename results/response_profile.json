@@ -1,0 +1,12 @@
+{
+  "normalization_counterexample": [
+    1,
+    0.5
+  ],
+  "absolute_integral": [
+    1,
+    1
+  ],
+  "ordered_response_pairs": 100,
+  "absolute_monotonicity_pass": true
+}
