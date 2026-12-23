@@ -9,3 +9,6 @@ Base: consolidated [v0.2-R](https://github.com/sejiseji/color-sharing-geometry/t
 
 ## 3. OPERATIONS
 [Japanese chapter](COMPLEX_OPERATIONS.ja.md), v0.3-C3. Magnitude equivalence is preserved by multiplication but not coherent addition. Three exact reference intensities recover real and imaginary coordinates. Future contexts can invalidate earlier display-only reductions.
+
+## 4. BOUNDS
+[Japanese chapter](COMPLEX_BOUNDS.ja.md), v0.3-C4. Bound complex amplitude perturbations and intensity decoding errors. Uniform finite phase quantization has a chord-length bound; fixed-radius reference subtraction yields a sharper specific bound. No continuous alphabet is assigned a finite label capacity.

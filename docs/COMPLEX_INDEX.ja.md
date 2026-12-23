@@ -9,3 +9,5 @@
 2. [位相・強度復号・内点追加](COMPLEX_PHASE.ja.md)：v0.3-C2（独立査読・補完済み）
 
 3. [合成演算と三参照復元](COMPLEX_OPERATIONS.ja.md)：v0.3-C3（独立査読・補完済み）
+
+4. [有限位相と誤差上界](COMPLEX_BOUNDS.ja.md)：v0.3-C4（独立査読・補完済み）

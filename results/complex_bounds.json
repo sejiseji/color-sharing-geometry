@@ -1,0 +1,53 @@
+{
+  "samples_per_q": 4096,
+  "extra_tests": 32896,
+  "bounds": [
+    {
+      "q": 4,
+      "state_bits": 2.0,
+      "amplitude_bound": 0.7653668647301796,
+      "observed_amplitude_max": 0.7653668647301798,
+      "display_bound": 0.7653668647301796,
+      "observed_display_max": 0.35355339059327384,
+      "fixed_radius_reference_bound": 0.3826834323650898
+    },
+    {
+      "q": 8,
+      "state_bits": 3.0,
+      "amplitude_bound": 0.3901806440322565,
+      "observed_amplitude_max": 0.39018064403225716,
+      "display_bound": 0.3901806440322565,
+      "observed_display_max": 0.19134171618254514,
+      "fixed_radius_reference_bound": 0.19509032201612825
+    },
+    {
+      "q": 16,
+      "state_bits": 4.0,
+      "amplitude_bound": 0.1960342806591212,
+      "observed_amplitude_max": 0.19603428065912168,
+      "display_bound": 0.1960342806591212,
+      "observed_display_max": 0.09754516100806432,
+      "fixed_radius_reference_bound": 0.0980171403295606
+    },
+    {
+      "q": 32,
+      "state_bits": 5.0,
+      "amplitude_bound": 0.09813534865483603,
+      "observed_amplitude_max": 0.0981353486548366,
+      "display_bound": 0.09813534865483603,
+      "observed_display_max": 0.049008570164780385,
+      "fixed_radius_reference_bound": 0.049067674327418015
+    },
+    {
+      "q": 64,
+      "state_bits": 6.0,
+      "amplitude_bound": 0.049082457045824576,
+      "observed_amplitude_max": 0.049082457045825305,
+      "display_bound": 0.049082457045824576,
+      "observed_display_max": 0.024533837163709105,
+      "fixed_radius_reference_bound": 0.024541228522912288
+    }
+  ],
+  "radius_phase_codes": 12,
+  "distinct_complex_values": 9
+}
