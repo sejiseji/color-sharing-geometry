@@ -1,0 +1,18 @@
+{
+  "cases": 36,
+  "all_contracts_pass_in_dataset": true,
+  "strict_cost_improvements": 10,
+  "low_error_cases": 16,
+  "low_error_improvements": 0,
+  "same_as_ordinary_prepass": 36,
+  "layout_permutation_cost_changes": 8,
+  "transfer_failure_cases": [
+    {
+      "illumination_set": "mixed",
+      "fit": "BabelColor",
+      "test": "Ohta",
+      "epsilon": 30,
+      "max": 30.226349971175786
+    }
+  ]
+}

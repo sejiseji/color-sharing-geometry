@@ -91,3 +91,7 @@ The new Lean file includes universal abstract results; continuous geometry and m
 ## Roadmap 7: Optimization
 
 [v0.1-FOPT: fixed-family exact optimization](docs/OPTIMIZATION.md) / [日本語](docs/OPTIMIZATION.ja.md). `lean Optimization.lean`, `python3 verify_optimization.py`.
+
+## Roadmap 8: Initial measured-data evaluation
+
+[v0.1-FE: ColorChecker response benchmark](docs/EVALUATION.md) / [日本語](docs/EVALUATION.ja.md). Two measured reflectance datasets, prescribed illumination, matched color-error constraints, comparison to a conventional codebook and no-geometry preprocessing. Negative results and transfer limitations are included. `python3 benchmark_colorchecker.py --sources /tmp/csg-sources --download`.

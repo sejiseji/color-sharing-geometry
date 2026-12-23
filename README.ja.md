@@ -50,3 +50,5 @@ python3 verify_color_spaces.py
 [v0.1-FA: 距離・近似](docs/APPROXIMATION.ja.md) は、共有範囲と状態の近似に対する最大誤差契約を定めます。
 
 [v0.1-FOPT: 最適化](docs/OPTIMIZATION.ja.md) は、固定一因子・代表ラベル型で最大誤差制約下の最小宣言費用を導出します。
+
+[v0.1-FE: 限定実証](docs/EVALUATION.ja.md) は、公開実測色票2系統で従来方式と同じ色差制約の比較を行い、改善がない条件や新規性の限界も記録します。
