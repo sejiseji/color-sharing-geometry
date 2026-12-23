@@ -83,3 +83,7 @@ The new Lean file includes universal abstract results; continuous geometry and m
 ## Roadmap 5: Laws
 
 [v0.1-FL: compatibility laws](docs/LAWS.md) / [日本語](docs/LAWS.ja.md). `lean Laws.lean`, `python3 verify_laws.py`.
+
+## Roadmap 6: Approximate sharing
+
+[v0.1-FA: metric-bounded approximation](docs/APPROXIMATION.md) / [日本語](docs/APPROXIMATION.ja.md). `lean Approximation.lean`, `python3 verify_approximation.py`.

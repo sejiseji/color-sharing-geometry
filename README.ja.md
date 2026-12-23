@@ -46,3 +46,5 @@ python3 verify_color_spaces.py
 [v0.1-FP: 部分同期](docs/PARTIAL_SYNC.ja.md) は、共通色調と局所色状態を分離する演算です。
 
 [v0.1-FL: 演算法則](docs/LAWS.ja.md) は、互換性の関係合成・射影と成立しない法則を整理します。
+
+[v0.1-FA: 距離・近似](docs/APPROXIMATION.ja.md) は、共有範囲と状態の近似に対する最大誤差契約を定めます。
