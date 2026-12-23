@@ -27,3 +27,6 @@ python3 verify_all.py --download
 
 ## 拡張
 [複素因子の体系・目次](docs/COMPLEX_INDEX.ja.md)。統合基礎体系の上に、複素中間値・復号・演算を順次積みます。
+
+## ゲーム実装例
+[港町の昼から日没までの色調制御（実装コード・実ゲーム動画）](examples/kamito-weather/README.ja.md)。共通状態と材質別応答をゲームに活用した例であり、追加の数学的成果ではありません。

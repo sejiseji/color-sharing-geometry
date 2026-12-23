@@ -28,3 +28,6 @@ Neither perceptual superiority nor scientific priority is established. Raw third
 
 ## Extension
 [Complex-valued factors: index and scope](docs/COMPLEX_INDEX.md) / [日本語](docs/COMPLEX_INDEX.ja.md). The consolidated finite real-valued foundation remains unchanged.
+
+## Game implementation example
+[Harbor-town weather palette, source and actual game videos](examples/kamito-weather/README.md). An applied illustration of shared states and material responses, not an additional mathematical result.

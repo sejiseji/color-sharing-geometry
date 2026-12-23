@@ -1,0 +1,3 @@
+Godot 4.8 stable, GL Compatibility, Mac M4 Pro.
+Headless preset checks: PASS.
+Graphical 60-frame startup: no reported shader or script errors.
