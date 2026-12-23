@@ -25,3 +25,6 @@ python3 verify_all.py --download
 The second command retrieves hash-pinned public spectral inputs and checks both integration step sizes. Use `--sources <dir>` for a local source copy or `--lean <path>` for the Lean executable. The first command clearly reports a skip of the measured-data benchmark. Checks run in an isolated copy and compare published JSON with specified numeric tolerances.
 
 Neither perceptual superiority nor scientific priority is established. Raw third-party spectra, game assets and private measurements are not distributed. No reusable code/content license has yet been specified.
+
+## Extension
+[Complex-valued factors: index and scope](docs/COMPLEX_INDEX.md) / [日本語](docs/COMPLEX_INDEX.ja.md). The consolidated finite real-valued foundation remains unchanged.
