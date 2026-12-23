@@ -23,3 +23,7 @@ ATG Color — 基礎体系案 v0.1-F
 本稿の範囲は色の生成構造です。色調和、知覚的優位、処理速度、新規性は未証明。実験的な定義と再現例を提示します。[参照文献](docs/REFERENCES.md)。
 
 ゲーム素材、原典PDF、私的計測データは公開対象外。再利用を許諾するライセンスは未指定です。
+
+## 三次元・任意次元への拡張
+
+[v0.1-F3D 基礎体系案](docs/FOUNDATIONS_3D.ja.md)では、半周長を正規化平均幅へ一般化します。二次元版を包含し、三次元の合成立体の数値検査を `python3 verify_3d.py` で再現できます。[初稿のタグ](https://github.com/sejiseji/color-sharing-geometry/tree/v0.1-F)はそのままです。

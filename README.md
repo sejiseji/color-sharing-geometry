@@ -51,3 +51,7 @@ This is an experimental formulation of an augmented color-generation representat
 Related work: [references and limitations](docs/REFERENCES.md).
 
 This release contains only foundational definitions, synthetic examples and verification code. No game assets, source PDFs, or private measurement data are included. A reusable code/content license has not yet been specified.
+
+## Three-dimensional extension
+
+[v0.1-F3D: 3D and arbitrary-dimensional definition](docs/FOUNDATIONS_3D.md) extends the geometric cost using normalized mean width, preserving the original planar definition. Run `python3 verify_3d.py` for synthetic 3D examples. The [original v0.1-F tag](https://github.com/sejiseji/color-sharing-geometry/tree/v0.1-F) remains unchanged.

@@ -1,0 +1,43 @@
+{
+  "vertical_pair": {
+    "exact_W": 4,
+    "sampled_W": 4.0,
+    "exact_projected_W": 0,
+    "sampled_projected_W": 0.0,
+    "G_q4": 8,
+    "projected_G_q4": 0
+  },
+  "flat_rectangle": {
+    "exact_W": 5,
+    "sampled_W": 5.000000541381106,
+    "exact_projected_W": 5,
+    "sampled_projected_W": 5.000000541381106,
+    "G_q4": 10,
+    "projected_G_q4": 10
+  },
+  "box": {
+    "exact_W": 9,
+    "sampled_W": 9.00000054138107,
+    "exact_projected_W": 5,
+    "sampled_projected_W": 5.000000541381106,
+    "G_q4": 18,
+    "projected_G_q4": 10
+  },
+  "box_plus_interior": {
+    "exact_W": 9,
+    "sampled_W": 9.00000054138107,
+    "exact_projected_W": 5,
+    "sampled_projected_W": 5.000000541381106,
+    "G_q4": 18,
+    "projected_G_q4": 10
+  },
+  "rotated_box": {
+    "sampled_W": 8.999997953051949,
+    "exact_W": 9
+  },
+  "split_box": {
+    "sampled_G": 32.00000117978715,
+    "exact_G": 32,
+    "whole_box_G": 18
+  }
+}
