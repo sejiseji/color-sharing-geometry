@@ -1,29 +1,77 @@
 # Color Sharing Geometry
 
-A finite-state representation of which sites share information used to generate their colors. It employs the ATG-inspired normalized mean width as a declared geometric cost, without replacing existing color spaces.
+The sea, sand, and foam may have different displayed colors while sharing the information that makes them change. Color Sharing Geometry is a finite-state representation of **which sites share which color-generating inputs**. It uses an ATG-inspired normalized mean width to define a geometric cost of declared sharing structures.
 
 Consolidated foundation: **v0.2-R** / Complex-factor extension: **v0.3-C6** / [日本語](README.ja.md)
 
-## Visual guide
+[Overview](#overview) | [Definitions](#definitions) | [Evidence and limits](#evidence-and-limits) | [Game example](#game-example) | [Reproduction](#reproduction)
 
-These diagrams introduce material-specific color responses from a common state, the definition map, and the scope of the numerical evidence. The swatches are illustrative; the coastal image is a previously published Godot frame.
+## Overview
 
-![Shared state and material-specific color maps](docs/media/01-shared-state-en.png)
+A local color map at each site or material converts shared states into displayed colors. The shared inputs, not necessarily the displayed colors, are common.
 
-- [Map of definitions](docs/media/02-definition-map-en.png)
-- [Cost examples, evidence and limitations](docs/media/03-evidence-limits-en.png)
-- [Sources and reproduction of the figures](docs/media/SOURCES.md)
+![Figure 1: Shared state and material-specific color maps. Illustrative swatches above an actual Godot coastal frame.](docs/media/01-shared-state-en.png)
 
-## Read
+The model explicitly declares sites, finite-label factors, their supports (receiving sites), and local color maps. The cost of shared factors uses normalized mean width and label-distinguishing capacity (bits). This geometric cost is not elapsed time or storage size.
 
-- [Foundations, operations and index](docs/TREATISE.md) — the integrated specification, prerequisites, definitions and verification boundaries.
-- [Review and corrections](docs/REVIEW.ja.md) — Japanese review log; an internal multi-agent audit, not peer review by an external journal.
-- [Measured-reflectance evaluation and limitations](docs/EVALUATION.md)
-- [References](docs/REFERENCES.md)
+[Consolidated foundation: definitions, proofs and prerequisites](docs/TREATISE.md)
 
-Earlier detailed notes and version tags are preserved.
+## Definitions
 
-## Reproduce
+![Figure 2: Map of consolidated foundation v0.2-R and complex-factor extension v0.3-C1–C6.](docs/media/02-definition-map-en.png)
+
+All detailed notes are linked directly below. The short labels are suffixes of historical versions, not new theorem numbers. Earlier notes, tags and indexes are preserved.
+
+### Foundations
+
+| Version | Topic |
+| --- | --- |
+| F | [Foundations](docs/FOUNDATIONS.md): factors, supports, local color maps and cost |
+| F3D | [Geometry in arbitrary dimension](docs/FOUNDATIONS_3D.md): normalized mean width |
+| FR | [Color-response reduction](docs/FOUNDATIONS_RESPONSE.md): effective support and response equivalence |
+| FO1 | [Independent composition and synchronization](docs/OPERATIONS.md): product and diagonal restriction |
+| FO2 | [Restriction, splitting and recovery](docs/RESTRICTION.md): conditions for restricting sites and states |
+| FP | [Partial synchronization](docs/PARTIAL_SYNC.md): shared and local states |
+| FL | [Operation laws](docs/LAWS.md): compatibility relation composition |
+| FA | [Color distance and approximation](docs/APPROXIMATION.md): tolerances and bounds |
+| FOPT | [Shared-cost optimization](docs/OPTIMIZATION.md): fixed-factor representative-label search |
+| FE | [Limited measured-reflectance evaluation](docs/EVALUATION.md): color patches and illuminants |
+| FE1 | [Review additions and sensitivity checks](docs/EVALUATION.md#review-trade-offs-and-spectral-sensitivity): cost–error trade-offs |
+
+### Complex-factor extension
+
+This extension uses complex numbers as latent coordinates while retaining finite states, local color decoding and declared geometric cost. They are not a standard color space, physical waves, or probability amplitudes. The English summaries and the full Japanese chapters are available directly below.
+
+| Version | Topic |
+| --- | --- |
+| C1 | Finite complex states and recovery of the original model — [summary](docs/COMPLEX_INDEX.md#1-base) / [full Japanese note](docs/COMPLEX_BASE.ja.md) |
+| C2 | Phase, intensity decoding and interior sites — [summary](docs/COMPLEX_INDEX.md#2-phase) / [full Japanese note](docs/COMPLEX_PHASE.ja.md) |
+| C3 | Composition and three-reference reconstruction — [summary](docs/COMPLEX_INDEX.md#3-operations) / [full Japanese note](docs/COMPLEX_OPERATIONS.ja.md) |
+| C4 | Finite phase and error bounds — [summary](docs/COMPLEX_INDEX.md#4-bounds) / [full Japanese note](docs/COMPLEX_BOUNDS.ja.md) |
+| C5 | Multiple-phase-factor finite optimization — [summary](docs/COMPLEX_INDEX.md#5-optimization) / [full Japanese note](docs/COMPLEX_OPTIMIZATION.ja.md) |
+| C6 | Comparison with equivalent real pairs — [summary](docs/COMPLEX_INDEX.md#6-matched-representation-comparison) / [full Japanese note](docs/COMPLEX_COMPARISON.ja.md) |
+
+[Original English extension index](docs/COMPLEX_INDEX.md)
+
+## Evidence and limits
+
+![Figure 3: Geometric cost counterexample, 36 reflectance-based conditions and real-pair comparison.](docs/media/03-evidence-limits-en.png)
+
+- **Geometric cost:** equivalent joint color outputs can have different declared factorization costs. Neither example claims global minimality.
+- **Illuminant calculations from measured reflectances:** 10 of 36 conditions reduced declared cost; all ten worsened mean color difference.
+- **Complex notation:** 6,144 color-channel calculations from matched real-pair and complex models agree within floating-point rounding. No advantage from complex notation alone is established.
+
+A new standard color space, perceptual superiority, scientific priority and general speedups are not established. Verification consists of internal multi-agent audits, finite formal checks and specified numerical experiments; it is not external expert peer review or a formal proof of general ATG.
+
+[Detailed verification and limits](docs/TREATISE.md#6-verification-and-limits) | [Measured-reflectance evaluation](docs/EVALUATION.md) | [Review and corrections (Japanese)](docs/REVIEW.ja.md) | [References](docs/REFERENCES.md) | [Figure sources and regeneration](docs/media/SOURCES.md)
+
+## Game example
+
+An original game prototype changes the color palette of a harbor town from day to dusk. Sun elevation and cloud cover are common inputs; sea, sand and foam respond separately. This is an application example, not an additional mathematical result or geometric-cost optimization.
+
+[Implementation notes and Godot source](examples/kamito-weather/README.md) | [Actual coast video (24s)](examples/kamito-weather/media/coast-normal.mp4) | [Actual horizon video (24s)](examples/kamito-weather/media/coast-horizon.mp4)
+
+## Reproduction
 
 Python 3.8+ (standard library, without -O); Lean 4.19.0.
 
@@ -34,10 +82,6 @@ python3 verify_all.py --download
 
 The second command retrieves hash-pinned public spectral inputs and checks both integration step sizes. Use `--sources <dir>` for a local source copy or `--lean <path>` for the Lean executable. The first command clearly reports a skip of the measured-data benchmark. Checks run in an isolated copy and compare published JSON with specified numeric tolerances.
 
-Neither perceptual superiority nor scientific priority is established. Raw third-party spectra, game assets and private measurements are not distributed. No reusable code/content license has yet been specified.
+[Verification script](verify_all.py) | [Published numerical results](results/) | [Figure generation code](docs/media/generate.swift)
 
-## Extension
-[Complex-valued factors: index and scope](docs/COMPLEX_INDEX.md) / [日本語](docs/COMPLEX_INDEX.ja.md). The consolidated finite real-valued foundation remains unchanged.
-
-## Game implementation example
-[Harbor-town weather palette, source and actual game videos](examples/kamito-weather/README.md). An applied illustration of shared states and material responses, not an additional mathematical result.
+No reusable code/content license has yet been specified. Raw third-party spectra, game assets and private measurements are not distributed.

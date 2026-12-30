@@ -2,7 +2,7 @@
 
 [日本語](README.ja.md)
 
-A game-art prototype for Kamito using the shared-state idea of Color Sharing Geometry. Cloud cover and solar elevation are shared inputs; sand, shallow and deep water, foam, sky, and conventional scene lighting have different authored color responses.
+An original game prototype using the shared-state idea of Color Sharing Geometry for color control. Cloud cover and solar elevation are shared inputs; sand, shallow and deep water, foam, sky, and conventional scene lighting have different authored color responses.
 
 ![After sunset, corrected wet sand](media/wet-sand-after.png)
 
