@@ -6,6 +6,12 @@ Consolidated foundation: **v0.2-R** / Complex-factor extension: **v0.3-C6** / [æ
 
 **[Watch videos and view diagrams in your browser](https://sejiseji.github.io/color-sharing-geometry/index.en.html)**
 
+[![Original game prototype: looping GIF from actual Godot footage](docs/media/watch/coast-normal-loop.gif)](https://sejiseji.github.io/color-sharing-geometry/index.en.html#watch)
+
+*A four-second looping GIF from actual footage of the original game prototype: sand, sea and foam change color as dusk approaches. Select the image to open the video page.*
+
+**[Watch the normal and horizon camera videos (24 s each, silent)](https://sejiseji.github.io/color-sharing-geometry/index.en.html#watch)**
+
 [Overview](#overview) | [Definitions](#definitions) | [Evidence and limits](#evidence-and-limits) | [Game example](#game-example) | [Reproduction](#reproduction)
 
 ## Overview
@@ -71,7 +77,11 @@ A new standard color space, perceptual superiority, scientific priority and gene
 
 An original game prototype changes the color palette of a harbor town from day to dusk. Sun elevation and cloud cover are common inputs; sea, sand and foam respond separately. This is an application example, not an additional mathematical result or geometric-cost optimization.
 
-[Play both videos directly](https://sejiseji.github.io/color-sharing-geometry/index.en.html#watch) | [Implementation notes and Godot source](examples/kamito-weather/README.md) | [Actual coast video (24s)](examples/kamito-weather/media/coast-normal.mp4) | [Actual horizon video (24s)](examples/kamito-weather/media/coast-horizon.mp4)
+[![Original game prototype: horizon camera still from actual Godot footage](docs/media/watch/coast-horizon-preview.jpg)](https://sejiseji.github.io/color-sharing-geometry/index.en.html#watch)
+
+*The horizon camera shows how sky and distant sea respond along the same timeline.*
+
+[Watch both videos on the viewing page](https://sejiseji.github.io/color-sharing-geometry/index.en.html#watch) | [Implementation notes and Godot source](examples/kamito-weather/README.md) | [Actual coast video (24s)](examples/kamito-weather/media/coast-normal.mp4) | [Actual horizon video (24s)](examples/kamito-weather/media/coast-horizon.mp4)
 
 ## Reproduction
 

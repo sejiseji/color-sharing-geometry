@@ -6,6 +6,12 @@
 
 **[動画・図解をブラウザで見る](https://sejiseji.github.io/color-sharing-geometry/)**
 
+[![自作ゲームの海岸：Godot実動画から作ったループGIF](docs/media/watch/coast-normal-loop.gif)](https://sejiseji.github.io/color-sharing-geometry/#watch)
+
+*自作ゲームの実動画より。夕暮れに向けて砂・海・泡の色調が変化する約4秒のループGIFです。画像をクリックすると動画視聴ページを開きます。*
+
+**[通常画角・水平線の動画を視聴（各24秒・無音）](https://sejiseji.github.io/color-sharing-geometry/#watch)**
+
 [考え方と図解](#考え方と図解) ｜ [定義体系](#定義体系) ｜ [検証と限界](#検証と限界) ｜ [ゲーム実装例](#ゲーム実装例) ｜ [再現方法](#再現方法)
 
 ## 考え方と図解
@@ -71,7 +77,11 @@
 
 自作ゲームの港町で、昼・夕暮れの色調を、太陽高度・雲量という共通入力と海・砂・泡などの材質別応答から変える実装例です。追加の数学的成果や幾何費用の最適化ではありません。
 
-[2本の動画をそのまま再生](https://sejiseji.github.io/color-sharing-geometry/#watch) ｜ [実装の説明とGodotコード](examples/kamito-weather/README.ja.md) ｜ [通常画角の実動画（24秒）](examples/kamito-weather/media/coast-normal.mp4) ｜ [水平線の実動画（24秒）](examples/kamito-weather/media/coast-horizon.mp4)
+[![自作ゲームの水平線：Godot実動画の静止画](docs/media/watch/coast-horizon-preview.jpg)](https://sejiseji.github.io/color-sharing-geometry/#watch)
+
+*水平線の画角でも、共通状態に沿った空と遠景の海の変化を確認できます。*
+
+[2本の動画を視聴ページで再生](https://sejiseji.github.io/color-sharing-geometry/#watch) ｜ [実装の説明とGodotコード](examples/kamito-weather/README.ja.md) ｜ [通常画角の実動画（24秒）](examples/kamito-weather/media/coast-normal.mp4) ｜ [水平線の実動画（24秒）](examples/kamito-weather/media/coast-horizon.mp4)
 
 ## 再現方法
 
