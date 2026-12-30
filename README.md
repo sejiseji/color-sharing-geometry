@@ -2,7 +2,17 @@
 
 A finite-state representation of which sites share information used to generate their colors. It employs the ATG-inspired normalized mean width as a declared geometric cost, without replacing existing color spaces.
 
-Current consolidated review revision: **v0.2-R** / [日本語](README.ja.md)
+Consolidated foundation: **v0.2-R** / Complex-factor extension: **v0.3-C6** / [日本語](README.ja.md)
+
+## Visual guide
+
+These diagrams introduce material-specific color responses from a common state, the definition map, and the scope of the numerical evidence. The swatches are illustrative; the coastal image is a previously published Godot frame.
+
+![Shared state and material-specific color maps](docs/media/01-shared-state-en.png)
+
+- [Map of definitions](docs/media/02-definition-map-en.png)
+- [Cost examples, evidence and limitations](docs/media/03-evidence-limits-en.png)
+- [Sources and reproduction of the figures](docs/media/SOURCES.md)
 
 ## Read
 
