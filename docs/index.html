@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色共有幾何</title>
+<meta name="description" content="色の生成情報を共有する有限状態の研究体系。実動画、図解、定義と検証資料。">
+<link rel="alternate" hreflang="en" href="index.en.html">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<header>
+<div class="top"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/README.ja.md">GitHub・研究資料</a> <a href="index.en.html">English</a></div>
+<h1>色共有幾何</h1>
+<p class="subtitle">統合基礎体系 v0.2-R ／ 複素因子拡張 v0.3-C6。海・砂・泡の色が異なっていても、それらを変化させる情報は共有できます。色共有幾何は、どの地点が何の生成情報を共有するかを記述する有限状態の研究体系です。</p>
+<nav aria-label="ページ内の案内"><a href="#watch">実動画</a><a href="#diagrams">図解</a><a href="#definitions">定義体系</a><a href="#evidence">検証と限界</a><a href="#reproduce">再現</a></nav>
+</header>
+<main>
+<section id="watch">
+<h2>自作ゲームの実動画</h2>
+<p>太陽高度と雲量を共通入力として、海・砂・泡と空に個別の色応答を与えます。昼から日没後へ変化する実際のGodot映像です。</p>
+<div class="grid">
+
+<article class="card"><h3>通常画角</h3>
+<video controls playsinline preload="metadata" width="1168" height="540" poster="media/watch/coast-normal-preview.jpg" aria-label="通常画角">
+<source src="media/watch/coast-normal-preview.mp4" type="video/mp4">
+<a href="media/watch/coast-normal-preview.mp4">軽量MP4を直接開く</a>
+</video>
+<p class="video-error" hidden>再生できない場合は下のMP4リンクを開いてください。</p>
+<p>濡れた砂や足跡も空の色変化と連動。 24秒・無音・2.78 MB。</p>
+<div class="links"><a href="media/watch/coast-normal-preview.mp4">軽量MP4を開く</a> <a href="https://raw.githubusercontent.com/sejiseji/color-sharing-geometry/b334e23ebb13dddb7d6d185c1673a60816d0a026/examples/kamito-weather/media/coast-normal.mp4">原版MP4（12.65 MB）</a></div>
+</article>
+<article class="card"><h3>水平線</h3>
+<video controls playsinline preload="metadata" width="1168" height="540" poster="media/watch/coast-horizon-preview.jpg" aria-label="水平線">
+<source src="media/watch/coast-horizon-preview.mp4" type="video/mp4">
+<a href="media/watch/coast-horizon-preview.mp4">軽量MP4を直接開く</a>
+</video>
+<p class="video-error" hidden>再生できない場合は下のMP4リンクを開いてください。</p>
+<p>空と遠景の海の色変化を同じ時系列で確認。 24秒・無音・2.73 MB。</p>
+<div class="links"><a href="media/watch/coast-horizon-preview.mp4">軽量MP4を開く</a> <a href="https://raw.githubusercontent.com/sejiseji/color-sharing-geometry/b334e23ebb13dddb7d6d185c1673a60816d0a026/examples/kamito-weather/media/coast-horizon.mp4">原版MP4（12.54 MB）</a></div>
+</article>
+</div>
+<p class="note">軽量版は公開済みの原版映像を再圧縮したもので、解像度・フレーム数・時間・無音を維持しています。共通状態と材質別応答の応用例であり、幾何費用を最適化した数学的成果ではありません。</p>
+<div class="links"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/examples/kamito-weather/README.ja.md">実装と検証の詳細</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/media/watch/README.md">動画の出典と変換方法</a></div>
+</section>
+<section id="diagrams">
+<h2>図解</h2>
+<p>表示色ではなく入力を共有する仕組み、定義の関係、費用と誤差の検証結果を図にまとめています。</p>
+<div class="grid">
+<figure class="card"><h3>共通状態と材質別の色写像</h3><a href="media/01-shared-state-ja.png"><img loading="lazy" decoding="async" src="media/01-shared-state-ja.png" width="1200" height="1600" alt="共通状態と材質別の色写像"></a><figcaption>色見本は概念図。下段はGodot実画面。 <a href="media/01-shared-state-ja.png">拡大画像</a></figcaption></figure>
+<figure class="card"><h3>定義体系の見取り図</h3><a href="media/02-definition-map-ja.png"><img loading="lazy" decoding="async" src="media/02-definition-map-ja.png" width="1200" height="1950" alt="定義体系の見取り図"></a><figcaption>基礎体系と複素因子拡張を区別。 <a href="media/02-definition-map-ja.png">拡大画像</a></figcaption></figure>
+<figure class="card"><h3>費用の実例・検証と限界</h3><a href="media/03-evidence-limits-ja.png"><img loading="lazy" decoding="async" src="media/03-evidence-limits-ja.png" width="1200" height="1950" alt="費用の実例・検証と限界"></a><figcaption>宣言費用、色差、複素と実数ペアの比較。 <a href="media/03-evidence-limits-ja.png">拡大画像</a></figcaption></figure>
+</div><div class="links"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/media/SOURCES.md">図の出典・再生成方法</a></div>
+</section>
+<section id="definitions">
+<h2>定義体系</h2>
+<p>17の研究段階を直接参照できます。版名の略号であり、新しい定理番号ではありません。</p>
+<p><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/TREATISE.ja.md">統合基礎体系（定義・証明・前提）</a></p>
+<h3>基礎体系</h3><ul class="direct">
+<li><strong>F</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/FOUNDATIONS.ja.md">基礎定義：共有因子・支持・色写像</a></li>
+<li><strong>F3D</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/FOUNDATIONS_3D.ja.md">任意次元の幾何：正規化平均幅</a></li>
+<li><strong>FR</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/FOUNDATIONS_RESPONSE.ja.md">色応答による縮約</a></li>
+<li><strong>FO1</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/OPERATIONS.ja.md">独立合成と同期</a></li>
+<li><strong>FO2</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/RESTRICTION.ja.md">制限・分割・復元</a></li>
+<li><strong>FP</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/PARTIAL_SYNC.ja.md">部分同期：共通状態と局所状態</a></li>
+<li><strong>FL</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/LAWS.ja.md">演算法則</a></li>
+<li><strong>FA</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/APPROXIMATION.ja.md">色距離と近似</a></li>
+<li><strong>FOPT</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/OPTIMIZATION.ja.md">共有費用の最適化</a></li>
+<li><strong>FE</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/EVALUATION.ja.md">実測反射率の限定実証</a></li>
+<li><strong>FE1</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/EVALUATION.ja.md#査読補記交換条件と感度">査読補記・感度検査</a></li>
+</ul><h3>複素因子拡張</h3><p class="small">複素数は有限状態の潜在座標で、標準表色系や物理波動とは区別します。</p><ul class="direct">
+<li><strong>C1</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_BASE.ja.md">有限複素状態と旧体系の回収</a></li>
+<li><strong>C2</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_PHASE.ja.md">位相・強度復号・内点追加</a></li>
+<li><strong>C3</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_OPERATIONS.ja.md">合成演算と三参照復元</a></li>
+<li><strong>C4</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_BOUNDS.ja.md">有限位相と誤差上界</a></li>
+<li><strong>C5</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_OPTIMIZATION.ja.md">複数位相因子の有限最適化</a></li>
+<li><strong>C6</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_COMPARISON.ja.md">複素数と実数ペアの比較</a></li>
+</ul></section>
+<section id="evidence">
+<h2>検証と限界</h2>
+<ul>
+<li>同じ結合色出力でも因子分解によって宣言幾何費用は異なります。一般の最小費用ではありません。</li>
+<li>反射率による照明計算36条件中10条件で費用が減少。10条件すべてで平均色差は悪化しました。</li>
+<li>複素形式と実数2成分は6,144色チャンネル計算で丸めの範囲内で一致しました。</li>
+</ul>
+<p class="note">新しい標準表色系、色調和、新規性、一般高速化、物理的な優位は未確立。内部AI査読・有限例の形式検査・指定条件での数値計算であり、外部専門家の査読や一般ATGの形式証明ではありません。</p>
+<div class="links"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/TREATISE.ja.md#6-検証と適用限界">適用範囲の詳細</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/EVALUATION.ja.md">測定反射率の実証</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/REVIEW.ja.md">査読と対応</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/REFERENCES.md">参考文献</a> <a href="https://github.com/sejiseji/color-sharing-geometry/tree/main/results">数値データ</a></div>
+</section>
+<section id="reproduce"><h2>再現方法</h2>
+<p>Python 3.8+ · Lean 4.19.0 · Pythonの最適化オプション -O は不可。</p>
+<pre style="white-space:pre-wrap;background:#edf2ed;padding:12px;border-radius:5px"><code>python3 verify_all.py
+python3 verify_all.py --download</code></pre>
+<p>後者は固定版の公開分光データを取得してSHA-256照合し、感度まで検査します。前者は実測データ検査を省く場合にSKIPを明示します。既存ファイルを変更しない一時コピーで再現。</p>
+<div class="links"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/verify_all.py">検査コード</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/media/generate.swift">図の生成コード</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/README.ja.md">README全体（詳細オプション）</a></div>
+</section>
+</main>
+<footer>再利用ライセンス未指定。第三者の分光生データ、ゲーム素材、私的な計測データは収録していません。</footer>
+</body>
+</html>

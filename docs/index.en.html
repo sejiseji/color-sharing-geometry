@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Color Sharing Geometry</title>
+<meta name="description" content="Finite-state research on shared color-generating inputs. Videos, diagrams, definitions and evidence.">
+<link rel="alternate" hreflang="ja" href="index.html">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<header>
+<div class="top"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/README.md">GitHub · research repository</a> <a href="index.html">日本語</a></div>
+<h1>Color Sharing Geometry</h1>
+<p class="subtitle">Consolidated foundation v0.2-R / Complex-factor extension v0.3-C6. Sea, sand and foam can have different colors while sharing the inputs that make them change. Color Sharing Geometry describes which sites share which color-generating information in a finite-state model.</p>
+<nav aria-label="Page sections"><a href="#watch">Videos</a><a href="#diagrams">Diagrams</a><a href="#definitions">Definitions</a><a href="#evidence">Evidence</a><a href="#reproduce">Reproduction</a></nav>
+</header>
+<main>
+<section id="watch">
+<h2>Original game prototype: actual footage</h2>
+<p>Sun elevation and cloud cover are common inputs. Sea, sand, foam and sky respond separately, shown here in actual Godot footage progressing from day to after sunset.</p>
+<div class="grid">
+
+<article class="card"><h3>Normal gameplay camera</h3>
+<video controls playsinline preload="metadata" width="1168" height="540" poster="media/watch/coast-normal-preview.jpg" aria-label="Normal gameplay camera">
+<source src="media/watch/coast-normal-preview.mp4" type="video/mp4">
+<a href="media/watch/coast-normal-preview.mp4">Open the preview MP4</a>
+</video>
+<p class="video-error" hidden>If playback fails, use the MP4 link below.</p>
+<p>Wet sand and footprints respond to the changing lighting. 24 s · silent · 2.78 MB.</p>
+<div class="links"><a href="media/watch/coast-normal-preview.mp4">Open preview MP4</a> <a href="https://raw.githubusercontent.com/sejiseji/color-sharing-geometry/b334e23ebb13dddb7d6d185c1673a60816d0a026/examples/kamito-weather/media/coast-normal.mp4">Original MP4 (12.65 MB)</a></div>
+</article>
+<article class="card"><h3>Horizon camera</h3>
+<video controls playsinline preload="metadata" width="1168" height="540" poster="media/watch/coast-horizon-preview.jpg" aria-label="Horizon camera">
+<source src="media/watch/coast-horizon-preview.mp4" type="video/mp4">
+<a href="media/watch/coast-horizon-preview.mp4">Open the preview MP4</a>
+</video>
+<p class="video-error" hidden>If playback fails, use the MP4 link below.</p>
+<p>Sky and distant sea colors change on the same timeline. 24 s · silent · 2.73 MB.</p>
+<div class="links"><a href="media/watch/coast-horizon-preview.mp4">Open preview MP4</a> <a href="https://raw.githubusercontent.com/sejiseji/color-sharing-geometry/b334e23ebb13dddb7d6d185c1673a60816d0a026/examples/kamito-weather/media/coast-horizon.mp4">Original MP4 (12.54 MB)</a></div>
+</article>
+</div>
+<p class="note">The lightweight versions re-encode published footage while retaining resolution, frame count, duration and silence. This is an application of shared states and material-specific responses, not a result of optimizing geometric cost.</p>
+<div class="links"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/examples/kamito-weather/README.md">Implementation and checks</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/media/watch/README.md">Video provenance and encoding</a></div>
+</section>
+<section id="diagrams">
+<h2>Visual guide</h2>
+<p>The diagrams summarize shared inputs rather than shared colors, the definition map, and cost–error evidence.</p>
+<div class="grid">
+<figure class="card"><h3>Shared state and material-specific maps</h3><a href="media/01-shared-state-en.png"><img loading="lazy" decoding="async" src="media/01-shared-state-en.png" width="1200" height="1600" alt="Shared state and material-specific maps"></a><figcaption>Illustrative swatches, then an actual Godot frame. <a href="media/01-shared-state-en.png">Full image</a></figcaption></figure>
+<figure class="card"><h3>Map of definitions</h3><a href="media/02-definition-map-en.png"><img loading="lazy" decoding="async" src="media/02-definition-map-en.png" width="1200" height="1950" alt="Map of definitions"></a><figcaption>Foundation and complex-factor extension. <a href="media/02-definition-map-en.png">Full image</a></figcaption></figure>
+<figure class="card"><h3>Cost examples, evidence and limits</h3><a href="media/03-evidence-limits-en.png"><img loading="lazy" decoding="async" src="media/03-evidence-limits-en.png" width="1200" height="1950" alt="Cost examples, evidence and limits"></a><figcaption>Declared cost, color difference, and real-pair comparison. <a href="media/03-evidence-limits-en.png">Full image</a></figcaption></figure>
+</div><div class="links"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/media/SOURCES.md">Figure sources and regeneration</a></div>
+</section>
+<section id="definitions">
+<h2>Definitions</h2>
+<p>Read all 17 research stages directly. The labels are historical version suffixes, not theorem numbers.</p>
+<p><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/TREATISE.md">Consolidated foundation: definitions, proofs, prerequisites</a></p>
+<h3>Foundation</h3><ul class="direct">
+<li><strong>F</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/FOUNDATIONS.md">Foundations: factors, support, color maps</a></li>
+<li><strong>F3D</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/FOUNDATIONS_3D.md">Geometry in arbitrary dimension</a></li>
+<li><strong>FR</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/FOUNDATIONS_RESPONSE.md">Color-response reduction</a></li>
+<li><strong>FO1</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/OPERATIONS.md">Independent composition and synchronization</a></li>
+<li><strong>FO2</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/RESTRICTION.md">Restriction, splitting and recovery</a></li>
+<li><strong>FP</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/PARTIAL_SYNC.md">Partial synchronization</a></li>
+<li><strong>FL</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/LAWS.md">Operation laws</a></li>
+<li><strong>FA</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/APPROXIMATION.md">Color distance and approximation</a></li>
+<li><strong>FOPT</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/OPTIMIZATION.md">Shared-cost optimization</a></li>
+<li><strong>FE</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/EVALUATION.md">Measured-reflectance evaluation</a></li>
+<li><strong>FE1</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/EVALUATION.md#review-trade-offs-and-spectral-sensitivity">Review additions and sensitivity checks</a></li>
+</ul><h3>Complex-factor extension</h3><p class="small">Complex numbers are latent coordinates for finite states, not a standard color space or physical waves.</p><ul class="direct">
+<li><strong>C1</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_INDEX.md#1-base">Finite complex states; recovery of original model (summary)</a> / <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_BASE.ja.md">Full note (Japanese)</a></li>
+<li><strong>C2</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_INDEX.md#2-phase">Phase, intensity decoding, interior sites (summary)</a> / <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_PHASE.ja.md">Full note (Japanese)</a></li>
+<li><strong>C3</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_INDEX.md#3-operations">Composition and three-reference recovery (summary)</a> / <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_OPERATIONS.ja.md">Full note (Japanese)</a></li>
+<li><strong>C4</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_INDEX.md#4-bounds">Finite phase and error bounds (summary)</a> / <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_BOUNDS.ja.md">Full note (Japanese)</a></li>
+<li><strong>C5</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_INDEX.md#5-optimization">Multiple-phase-factor finite optimization (summary)</a> / <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_OPTIMIZATION.ja.md">Full note (Japanese)</a></li>
+<li><strong>C6</strong> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_INDEX.md#6-matched-representation-comparison">Complex and real-pair comparison (summary)</a> / <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/COMPLEX_COMPARISON.ja.md">Full note (Japanese)</a></li>
+</ul></section>
+<section id="evidence">
+<h2>Evidence and limits</h2>
+<ul>
+<li>Equivalent joint color outputs can have different declared factorization costs; neither example proves a global minimum.</li>
+<li>Ten of 36 reflectance-based conditions reduced cost; all ten worsened mean color difference.</li>
+<li>Complex notation and matched real pairs agree up to rounding across 6,144 channel computations.</li>
+</ul>
+<p class="note">A new standard color space, perceptual superiority, scientific priority, general speedups and physical superiority are unestablished. Internal multi-agent audits, finite formal checks and scoped numerical experiments are not external peer review or a formal proof of general ATG.</p>
+<div class="links"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/TREATISE.md#6-verification-and-limits">Verification scope</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/EVALUATION.md">Reflectance evaluation</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/REVIEW.ja.md">Review (Japanese)</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/REFERENCES.md">References</a> <a href="https://github.com/sejiseji/color-sharing-geometry/tree/main/results">Numerical results</a></div>
+</section>
+<section id="reproduce"><h2>Reproduction</h2>
+<p>Python 3.8+ · Lean 4.19.0 · No Python -O.</p>
+<pre style="white-space:pre-wrap;background:#edf2ed;padding:12px;border-radius:5px"><code>python3 verify_all.py
+python3 verify_all.py --download</code></pre>
+<p>The second command retrieves hash-pinned public spectra and checks integration sensitivity. The first reports a skip when measured data are not checked. Verification runs in an isolated copy.</p>
+<div class="links"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/verify_all.py">Verification script</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/media/generate.swift">Figure generator</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/README.md">Full README (additional options)</a></div>
+</section>
+</main>
+<footer>No reusable code/content license has been specified. Raw third-party spectra, game assets and private measurements are not distributed.</footer>
+</body>
+</html>

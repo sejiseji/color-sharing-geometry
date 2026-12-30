@@ -4,6 +4,8 @@ The sea, sand, and foam may have different displayed colors while sharing the in
 
 Consolidated foundation: **v0.2-R** / Complex-factor extension: **v0.3-C6** / [日本語](README.ja.md)
 
+**[Watch videos and view diagrams in your browser](https://sejiseji.github.io/color-sharing-geometry/index.en.html)**
+
 [Overview](#overview) | [Definitions](#definitions) | [Evidence and limits](#evidence-and-limits) | [Game example](#game-example) | [Reproduction](#reproduction)
 
 ## Overview
@@ -69,7 +71,7 @@ A new standard color space, perceptual superiority, scientific priority and gene
 
 An original game prototype changes the color palette of a harbor town from day to dusk. Sun elevation and cloud cover are common inputs; sea, sand and foam respond separately. This is an application example, not an additional mathematical result or geometric-cost optimization.
 
-[Implementation notes and Godot source](examples/kamito-weather/README.md) | [Actual coast video (24s)](examples/kamito-weather/media/coast-normal.mp4) | [Actual horizon video (24s)](examples/kamito-weather/media/coast-horizon.mp4)
+[Play both videos directly](https://sejiseji.github.io/color-sharing-geometry/index.en.html#watch) | [Implementation notes and Godot source](examples/kamito-weather/README.md) | [Actual coast video (24s)](examples/kamito-weather/media/coast-normal.mp4) | [Actual horizon video (24s)](examples/kamito-weather/media/coast-horizon.mp4)
 
 ## Reproduction
 

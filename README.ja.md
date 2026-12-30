@@ -4,6 +4,8 @@
 
 統合基礎体系：**v0.2-R** ／ 複素因子拡張：**v0.3-C6** ／ [English](README.md)
 
+**[動画・図解をブラウザで見る](https://sejiseji.github.io/color-sharing-geometry/)**
+
 [考え方と図解](#考え方と図解) ｜ [定義体系](#定義体系) ｜ [検証と限界](#検証と限界) ｜ [ゲーム実装例](#ゲーム実装例) ｜ [再現方法](#再現方法)
 
 ## 考え方と図解
@@ -69,7 +71,7 @@
 
 自作ゲームの港町で、昼・夕暮れの色調を、太陽高度・雲量という共通入力と海・砂・泡などの材質別応答から変える実装例です。追加の数学的成果や幾何費用の最適化ではありません。
 
-[実装の説明とGodotコード](examples/kamito-weather/README.ja.md) ｜ [通常画角の実動画（24秒）](examples/kamito-weather/media/coast-normal.mp4) ｜ [水平線の実動画（24秒）](examples/kamito-weather/media/coast-horizon.mp4)
+[2本の動画をそのまま再生](https://sejiseji.github.io/color-sharing-geometry/#watch) ｜ [実装の説明とGodotコード](examples/kamito-weather/README.ja.md) ｜ [通常画角の実動画（24秒）](examples/kamito-weather/media/coast-normal.mp4) ｜ [水平線の実動画（24秒）](examples/kamito-weather/media/coast-horizon.mp4)
 
 ## 再現方法
 
