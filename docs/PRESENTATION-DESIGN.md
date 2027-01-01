@@ -10,3 +10,6 @@ Design reference (not scientific evidence): [Nagoya University Center for the St
 資料の構成・視覚表現のみの改訂です。上記手引きの原則をWeb閲覧向けに翻案し、主要な結果のそばに結論・条件・限界を置きます。既存の図表・動画・測定値・原典へのリンクは保存し、概念図と実測を区別します。
 
 `python3 docs/presentation.py` applies the presentation layer to generated pages; where present, `build-site.py` invokes it at the end. The source of the compact overview is `docs/presentation-data.json`.
+
+Representative motion is displayed as a short looping GIF derived from the original published video; the original MP4 stays available on click and in the embedded player. Reduced-motion preferences show the original still poster instead.
+代表動画は原版から作った抜粋GIFで自動ループし、クリック・展開で元MP4を再生できます。

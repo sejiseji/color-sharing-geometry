@@ -57,5 +57,13 @@
     "fixed_evidence": "https://github.com/sejiseji/color-sharing-geometry/blob/196b60d4f0dde722f52e904b6134f17831f16417/docs/EVALUATION.md",
     "visual_source": "https://github.com/sejiseji/color-sharing-geometry/blob/196b60d4f0dde722f52e904b6134f17831f16417/examples/kamito-weather/README.md",
     "comparison_scope": "The clip is a game-rendering example; the illumination measurements are a separate test."
+  },
+  "lead_preview": {
+    "gif": "media/watch/coast-normal-loop.gif",
+    "poster": "media/watch/coast-normal-preview.jpg",
+    "width": 560,
+    "height": 258,
+    "duration_ja": "約4秒",
+    "duration_en": "about 4 seconds"
   }
 }

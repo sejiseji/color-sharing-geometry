@@ -71,3 +71,11 @@ body[data-research] .research-header-links{display:flex;float:right;gap:16px;jus
 body[data-research] .research-context{color:var(--sub);font-size:.96rem;margin-top:12px}
 body[data-research] .comparison-source{font-size:.86rem;color:var(--sub)}
 @media(max-width:700px){body[data-research] header{padding-top:14px;padding-bottom:6px}body[data-research] h1{margin:12px 0 8px}body[data-research] .subtitle,body[data-research] .lead{font-size:1rem;line-height:1.55}body[data-research] .research-toc{margin-top:6px;padding-top:7px}body[data-research] .research-lead{margin-top:12px}body[data-research="sway"] main>header{padding-top:5px;padding-bottom:7px}body[data-research="sway"] .hero{padding-top:11px}body[data-research="sway"] .eyebrow{font-size:.74rem}body[data-research] .research-lead>.card{order:-1}}
+
+/* A gentle looping preview, with the original MP4 still available. */
+body[data-research] .lead-gif{display:block}
+body[data-research] .lead-gif picture,body[data-research] .lead-gif img{display:block;width:100%;height:auto;object-fit:contain}
+body[data-research] .loop-caption{font-size:.87rem;color:var(--sub);margin:7px 0 0}
+body[data-research] .lead-original{margin:9px 0 14px}
+body[data-research] .lead-original summary{cursor:pointer;color:var(--accent);font-size:.91rem;font-weight:600;text-decoration:underline;text-underline-offset:.18em}
+body[data-research] .lead-original video{margin-top:8px}

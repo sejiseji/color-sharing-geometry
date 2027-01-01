@@ -5,7 +5,26 @@ import re,json,html,textwrap,hashlib
 REF='https://web.cshe.nagoya-u.ac.jp/publication/handbook/img/design_fundation.pdf'
 E=html.escape
 
+def add_gif_preview(primary,c,ja):
+    p=c.get('lead_preview')
+    if not p or 'class="lead-gif"' in primary:return primary
+    m=re.search(r'<video\b[^>]*>.*?</video>(?:\s*<p class="video-error"[^>]*>.*?</p>)?',primary,re.S)
+    assert m,c['media']
+    original=m.group();source=re.search(r'<source\b[^>]*src="([^"]+)"',original).group(1);label='元のMP4を開く' if ja else 'Open full MP4';duration=p['duration_ja' if ja else 'duration_en']
+    note=f'{duration}の自動ループ抜粋。クリックで元動画を開く。' if ja else f'Auto-loop preview ({duration}). Click for the original video.'
+    summary='ページ内で元動画を再生' if ja else 'Play the original video here'
+    style=' style="image-rendering:pixelated"' if c['key']=='wave' else ''
+    alt=E(('代表動画の自動ループGIF：' if ja else 'Auto-loop GIF preview: ')+(re.search(r'<h3>(.*?)</h3>',primary,re.S).group(1)))
+    preview=f'<a class="lead-gif" href="{E(source)}" aria-label="{label}"><picture><source media="(prefers-reduced-motion: reduce)" srcset="{E(p["poster"])}"><img src="{E(p["gif"])}" width="{p["width"]}" height="{p["height"]}" alt="{alt}"{style}></picture></a><p class="loop-caption">{E(note)}</p><details class="lead-original"><summary>{summary}</summary>{original}</details>'
+    return primary[:m.start()]+preview+primary[m.end():]
+
+def update_existing(s,c):
+    if not c.get('lead_preview') or 'class="lead-gif"' in s:return s
+    ja=bool(re.search(r'<html\s+lang="ja"',s));m=re.search(r'(<div class="research-lead">)(<(article|figure)\b[^>]*>.*?</\3>)',s,re.S);assert m
+    return s[:m.start(2)]+add_gif_preview(m.group(2),c,ja)+s[m.end(2):]
+
 def intro(c,ja,primary):
+    primary=add_gif_preview(primary,c,ja)
     lang='ja' if ja else 'en'; d=c[lang]
     w=lambda a,b:a if ja else b
     # Keep comparison caption and fixed source next to the original media.
@@ -27,7 +46,7 @@ def flow(c,ja):
     return f'''<div class="research-flow" id="research-model"><h3>{w('計算の見取り図','How the shared computation works')}</h3><ol class="process">{items}</ol><p>{E(d['flow_caption'])} <a href="presentation/overview-{'ja' if ja else 'en'}.svg">{w('図版','Diagram')}</a></p></div>'''
 
 def transform(s,c):
-    if 'data-research=' in s:return s
+    if 'data-research=' in s:return update_existing(s,c)
     ja=bool(re.search(r'<html\s+lang="ja"',s));lang='ja' if ja else 'en';w=lambda a,b:a if ja else b
     s=s.replace('</head>','<link rel="stylesheet" href="presentation.css"></head>',1).replace('<body>',f'<body data-research="{c["key"]}">',1)
     # The original long introduction remains available alongside the detailed
@@ -94,5 +113,6 @@ def restyle_site(D):
     manifest=D/'SITE.sha256'
     if manifest.exists():
         paths={line.split('  ',1)[1] for line in manifest.read_text().splitlines() if '  ' in line};paths.update(['presentation.css','presentation.py','presentation-data.json','presentation/overview-ja.svg','presentation/overview-en.svg','PRESENTATION-DESIGN.md'])
+        if c.get('lead_preview'):paths.add(c['lead_preview']['gif'])
         manifest.write_text(''.join(f'{hashlib.sha256((D/p).read_bytes()).hexdigest()}  {p}\n' for p in sorted(paths) if (D/p).is_file()))
 if __name__=='__main__':restyle_site(Path(__file__).parent)
