@@ -1,0 +1,61 @@
+{
+  "key": "color",
+  "accent": "#5c6845",
+  "tint": "#f1f4eb",
+  "section": "watch",
+  "media": "coast-normal-preview.mp4",
+  "readme_insert": {
+    "ja": "## 考え方と図解",
+    "en": "##"
+  },
+  "ja": {
+    "claim": "色は共有しなくても、色を生む入力は共有できる。",
+    "proof": "照明計算36条件中10条件で宣言費用が低下。ただし10条件すべてで平均色差は悪化した。",
+    "limit": "幾何費用は実行時間・メモリではない。新表色系、一般高速化、物理的優位は未確立。",
+    "evidence": "#evidence",
+    "details": "#definitions",
+    "steps": [
+      [
+        "入力",
+        "太陽高度・雲量などの共通因子"
+      ],
+      [
+        "共有",
+        "因子と、それが届く地点の支持"
+      ],
+      [
+        "復号",
+        "地点・材質の局所色写像"
+      ]
+    ],
+    "flow_caption": "概念図：異なる材質の表示色は個別に復号する。支持と状態数から宣言幾何費用を定める。",
+    "fixed_evidence": "https://github.com/sejiseji/color-sharing-geometry/blob/196b60d4f0dde722f52e904b6134f17831f16417/docs/EVALUATION.ja.md",
+    "visual_source": "https://github.com/sejiseji/color-sharing-geometry/blob/196b60d4f0dde722f52e904b6134f17831f16417/examples/kamito-weather/README.ja.md",
+    "comparison_scope": "映像は自作ゲームの表示例。併記した照明計算は別試験。"
+  },
+  "en": {
+    "claim": "Share the inputs that produce colors, not the colors themselves.",
+    "proof": "Declared cost decreased in 10 of 36 illumination conditions; mean color error worsened in all 10.",
+    "limit": "Geometric cost is not runtime or memory. A new color standard, universal speedup and physical superiority are not established.",
+    "evidence": "#evidence",
+    "details": "#definitions",
+    "steps": [
+      [
+        "Input",
+        "Shared factors such as sun altitude or cloud amount"
+      ],
+      [
+        "Share",
+        "Factors and their spatial supports"
+      ],
+      [
+        "Decode",
+        "Local color maps for each site and material"
+      ]
+    ],
+    "flow_caption": "Concept diagram: decode different materials separately; define declared geometric cost from supports and state counts.",
+    "fixed_evidence": "https://github.com/sejiseji/color-sharing-geometry/blob/196b60d4f0dde722f52e904b6134f17831f16417/docs/EVALUATION.md",
+    "visual_source": "https://github.com/sejiseji/color-sharing-geometry/blob/196b60d4f0dde722f52e904b6134f17831f16417/examples/kamito-weather/README.md",
+    "comparison_scope": "The clip is a game-rendering example; the illumination measurements are a separate test."
+  }
+}

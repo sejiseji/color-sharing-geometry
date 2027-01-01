@@ -14,6 +14,27 @@ Consolidated foundation: **v0.2-R** / Complex-factor extension: **v0.3-C6** / [�
 
 [Overview](#overview) | [Definitions](#definitions) | [Evidence and limits](#evidence-and-limits) | [Game example](#game-example) | [Reproduction](#reproduction)
 
+<!-- research-presentation-summary -->
+
+## Research at a glance
+
+**Share the inputs that produce colors, not the colors themselves.**
+
+| Evidence and scope | Details |
+|---|---|
+| Evidence and conditions | Declared cost decreased in 10 of 36 illumination conditions; mean color error worsened in all 10. [Fixed evidence](https://github.com/sejiseji/color-sharing-geometry/blob/196b60d4f0dde722f52e904b6134f17831f16417/docs/EVALUATION.md) |
+| Scope | Geometric cost is not runtime or memory. A new color standard, universal speedup and physical superiority are not established. |
+
+[![Shared computation concept diagram](docs/presentation/overview-en.svg)](https://sejiseji.github.io/color-sharing-geometry/index.en.html#research-model)
+
+*Concept diagram: decode different materials separately; define declared geometric cost from supports and state counts.*
+
+[Explore the figures and results](https://sejiseji.github.io/color-sharing-geometry/index.en.html#watch) · [Evidence and limitations](https://sejiseji.github.io/color-sharing-geometry/index.en.html#evidence) · [Definitions and structure](https://sejiseji.github.io/color-sharing-geometry/index.en.html#definitions)
+
+[Presentation design reference](docs/PRESENTATION-DESIGN.md)
+
+<!-- /research-presentation-summary -->
+
 ## Overview
 
 A local color map at each site or material converts shared states into displayed colors. The shared inputs, not necessarily the displayed colors, are common.

@@ -14,6 +14,27 @@
 
 [考え方と図解](#考え方と図解) ｜ [定義体系](#定義体系) ｜ [検証と限界](#検証と限界) ｜ [ゲーム実装例](#ゲーム実装例) ｜ [再現方法](#再現方法)
 
+<!-- research-presentation-summary -->
+
+## 研究の要点
+
+**色は共有しなくても、色を生む入力は共有できる。**
+
+| 確認したこと・限界 | 内容 |
+|---|---|
+| 証左・条件 | 照明計算36条件中10条件で宣言費用が低下。ただし10条件すべてで平均色差は悪化した。 [固定版の証左](https://github.com/sejiseji/color-sharing-geometry/blob/196b60d4f0dde722f52e904b6134f17831f16417/docs/EVALUATION.ja.md) |
+| 適用限界 | 幾何費用は実行時間・メモリではない。新表色系、一般高速化、物理的優位は未確立。 |
+
+[![共有計算の概念図](docs/presentation/overview-ja.svg)](https://sejiseji.github.io/color-sharing-geometry/index.html#research-model)
+
+*概念図：異なる材質の表示色は個別に復号する。支持と状態数から宣言幾何費用を定める。*
+
+[図と動画を読む](https://sejiseji.github.io/color-sharing-geometry/index.html#watch) · [検証と限界](https://sejiseji.github.io/color-sharing-geometry/index.html#evidence) · [定義と構成](https://sejiseji.github.io/color-sharing-geometry/index.html#definitions)
+
+[資料設計の方針・参考資料](docs/PRESENTATION-DESIGN.md)
+
+<!-- /research-presentation-summary -->
+
 ## 考え方と図解
 
 共通状態を各地点・材質の局所色写像で表示色に変換します。共有するのは色そのものではなく、色を決める入力です。

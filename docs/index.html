@@ -8,21 +8,18 @@
 <link rel="alternate" hreflang="en" href="index.en.html">
 <link rel="stylesheet" href="site.css">
 <script src="site.js" defer></script>
-</head>
-<body>
+<link rel="stylesheet" href="presentation.css"></head>
+<body data-research="color">
 <header>
 <div class="top"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/README.ja.md">GitHub・研究資料</a> <a href="index.en.html">English</a></div>
 <h1>色共有幾何</h1>
-<p class="subtitle">統合基礎体系 v0.2-R ／ 複素因子拡張 v0.3-C6。海・砂・泡の色が異なっていても、それらを変化させる情報は共有できます。色共有幾何は、どの地点が何の生成情報を共有するかを記述する有限状態の研究体系です。</p>
-<nav aria-label="ページ内の案内"><a href="#watch">実動画</a><a href="#diagrams">図解</a><a href="#definitions">定義体系</a><a href="#evidence">検証と限界</a><a href="#reproduce">再現</a></nav>
+<p class="subtitle">色は共有しなくても、色を生む入力は共有できる。</p>
+<details class="research-toc" open><summary>目次</summary><nav aria-label="ページ内の案内"><a href="#watch">実動画</a><a href="#diagrams">図解</a><a href="#definitions">定義体系</a><a href="#evidence">検証と限界</a><a href="#reproduce">再現</a></nav></details>
 </header>
 <main>
 <section id="watch">
 <h2>自作ゲームの実動画</h2>
-<p>太陽高度と雲量を共通入力として、海・砂・泡と空に個別の色応答を与えます。昼から日没後へ変化する実際のGodot映像です。</p>
-<div class="grid">
-
-<article class="card"><h3>通常画角</h3>
+<div class="research-lead"><article class="card"><h3>通常画角</h3>
 <video controls playsinline preload="metadata" width="1168" height="540" poster="media/watch/coast-normal-preview.jpg" aria-label="通常画角">
 <source src="media/watch/coast-normal-preview.mp4" type="video/mp4">
 <a href="media/watch/coast-normal-preview.mp4">軽量MP4を直接開く</a>
@@ -30,7 +27,15 @@
 <p class="video-error" hidden>再生できない場合は下のMP4リンクを開いてください。</p>
 <p>濡れた砂や足跡も空の色変化と連動。 24秒・無音・2.78 MB。</p>
 <div class="links"><a href="media/watch/coast-normal-preview.mp4">軽量MP4を開く</a> <a href="https://raw.githubusercontent.com/sejiseji/color-sharing-geometry/b334e23ebb13dddb7d6d185c1673a60816d0a026/examples/kamito-weather/media/coast-normal.mp4">原版MP4（12.65 MB）</a></div>
-</article>
+<p class="comparison-source">映像は自作ゲームの表示例。併記した照明計算は別試験。 <a href="https://github.com/sejiseji/color-sharing-geometry/blob/196b60d4f0dde722f52e904b6134f17831f16417/examples/kamito-weather/README.ja.md">固定版の出典</a></p></article>
+<aside class="research-summary" aria-label="研究の要点">
+<p class="lead-claim">色は共有しなくても、色を生む入力は共有できる。</p><dl><dt>主な証左・確認条件</dt><dd>照明計算36条件中10条件で宣言費用が低下。ただし10条件すべてで平均色差は悪化した。 <a href="#evidence">検証を見る</a> · <a href="https://github.com/sejiseji/color-sharing-geometry/blob/196b60d4f0dde722f52e904b6134f17831f16417/docs/EVALUATION.ja.md">固定版</a></dd></dl>
+<p class="lead-limit"><strong>適用限界：</strong>幾何費用は実行時間・メモリではない。新表色系、一般高速化、物理的優位は未確立。</p>
+<div class="links"><a href="#definitions">定義・全体構成</a></div></aside></div><div class="research-flow" id="research-model"><h3>計算の見取り図</h3><ol class="process"><li><strong>入力</strong><span>太陽高度・雲量などの共通因子</span></li><li><strong>共有</strong><span>因子と、それが届く地点の支持</span></li><li><strong>復号</strong><span>地点・材質の局所色写像</span></li></ol><p>概念図：異なる材質の表示色は個別に復号する。支持と状態数から宣言幾何費用を定める。 <a href="presentation/overview-ja.svg">図版</a></p></div><p class="research-context">統合基礎体系 v0.2-R ／ 複素因子拡張 v0.3-C6。海・砂・泡の色が異なっていても、それらを変化させる情報は共有できます。色共有幾何は、どの地点が何の生成情報を共有するかを記述する有限状態の研究体系です。</p>
+<p>太陽高度と雲量を共通入力として、海・砂・泡と空に個別の色応答を与えます。昼から日没後へ変化する実際のGodot映像です。</p>
+<div class="grid">
+
+
 <article class="card"><h3>水平線</h3>
 <video controls playsinline preload="metadata" width="1168" height="540" poster="media/watch/coast-horizon-preview.jpg" aria-label="水平線">
 <source src="media/watch/coast-horizon-preview.mp4" type="video/mp4">
@@ -95,6 +100,6 @@ python3 verify_all.py --download</code></pre>
 <div class="links"><a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/verify_all.py">検査コード</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/docs/media/generate.swift">図の生成コード</a> <a href="https://github.com/sejiseji/color-sharing-geometry/blob/main/README.ja.md">README全体（詳細オプション）</a></div>
 </section>
 </main>
-<footer>再利用ライセンス未指定。第三者の分光生データ、ゲーム素材、私的な計測データは収録していません。</footer>
-</body>
+<footer>再利用ライセンス未指定。第三者の分光生データ、ゲーム素材、私的な計測データは収録していません。<p class="research-design-credit">資料構成・視覚設計の参考：<a href="https://web.cshe.nagoya-u.ac.jp/publication/handbook/img/design_fundation.pdf">名古屋大学高等教育研究センター『研究を視覚に伝える 学術情報デザインの基礎［増補改訂版］』</a>。研究の定義・数値の根拠とは区別しています。</p></footer>
+<script>if(matchMedia("(max-width:700px)").matches){document.querySelector(".research-toc").open=false;}</script></body>
 </html>

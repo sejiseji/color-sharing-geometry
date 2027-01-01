@@ -1,0 +1,73 @@
+/* Research-poster reading layer; original figures, data and interactions remain unchanged. */
+:root{--paper:#fff;--ink:#172b36;--sub:#465962;--muted:#465962;--line:#d4dfe2;--card:#fff;--max:1120px;--accent:#23675e;--teal:var(--accent);--tint:#eef6f3;--focus:#a65d1f}
+body[data-research="color"]{--accent:#5c6845;--tint:#f1f4eb}
+body[data-research="wave"]{--accent:#225e81;--tint:#edf4f8}
+body[data-research="snow"]{--accent:#216774;--tint:#eef7f8}
+body[data-research="tree"]{--accent:#3b6a43;--tint:#eff5ee}
+body[data-research="sway"]{--accent:#365f79;--tint:#eef4f8}
+body[data-research]{background:#fff;color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans",sans-serif;--teal:var(--accent)}
+body[data-research] a{color:var(--accent);text-underline-offset:.19em}
+body[data-research] a:focus-visible,body[data-research] video:focus-visible,body[data-research] button:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+body[data-research] header,body[data-research] main,body[data-research] footer{max-width:var(--max);padding-left:clamp(16px,4.8vw,54px);padding-right:clamp(16px,4.8vw,54px)}
+body[data-research="sway"] main{padding-top:16px}body[data-research="sway"] main>header,body[data-research="sway"] main>footer{padding-left:0;padding-right:0}
+body[data-research] header{padding-top:22px;padding-bottom:12px}
+body[data-research] .top a,body[data-research] nav a{font-weight:550;font-size:.91rem}
+body[data-research] h1{font-size:clamp(2rem,4.6vw,3rem);line-height:1.18;font-weight:740;letter-spacing:0;margin:18px 0 12px;color:var(--ink)}
+body[data-research] .subtitle,body[data-research] .lead{font-size:1.05rem;color:var(--sub);max-width:68ch;line-height:1.75}
+body[data-research] h2{font-size:clamp(1.35rem,2.8vw,1.85rem);line-height:1.35;font-weight:720;margin:0 0 14px;border-left:4px solid var(--accent);padding-left:12px;overflow-wrap:anywhere}
+body[data-research] h3{font-size:1.06rem;line-height:1.5;font-weight:670;margin:0 0 8px;color:var(--ink)}
+body[data-research] section{padding:34px 0;border-top:1px solid var(--line);scroll-margin-top:12px}
+body[data-research] section+section{margin-top:13px}
+body[data-research] p{max-width:78ch;margin:0 0 13px}
+body[data-research] .grid{gap:26px;align-items:start}
+body[data-research] .card{border:0;border-radius:0;background:transparent;padding:0;box-shadow:none;min-width:0}
+body[data-research] .grid>article:not(:has(video)) {border-top:1px solid var(--line);padding-top:12px}
+body[data-research] .grid>figure,body[data-research] .grid>article{margin:0}
+body[data-research] figure{margin:15px 0 22px;border-radius:0;overflow:visible}
+body[data-research] img,body[data-research] video{border-radius:0;max-width:100%;height:auto;object-fit:contain}
+body[data-research] video{aspect-ratio:auto;background:#1e2930}
+body[data-research] figcaption,body[data-research] .card p{color:var(--sub);font-size:.94rem;line-height:1.6;margin-top:8px;padding:0;text-align:left;max-width:76ch}
+body[data-research] .links{gap:8px 18px;margin:8px 0 0;font-size:.88rem}
+body[data-research] .note{margin:18px 0 0;padding:12px 16px;background:var(--tint);border-left:3px solid var(--accent);border-radius:0;max-width:none;color:var(--ink)}
+body[data-research] nav{border-top:1px solid var(--line);gap:8px 18px;padding:12px 0 8px;flex-wrap:wrap}
+body[data-research] nav a{white-space:normal;overflow-wrap:anywhere}
+body[data-research] .hero{border:0;padding:21px 0 4px}
+body[data-research] .tags{gap:6px 16px;margin:12px 0}
+body[data-research] .tag{padding:0;background:none;border-radius:0;border-left:2px solid var(--line);padding-left:9px;color:var(--sub);font-weight:500}
+body[data-research] .button{background:var(--accent);border-radius:0;padding:8px 12px}
+body[data-research] .button.alt{background:transparent;color:var(--accent);border:1px solid var(--line)}
+body[data-research] .stats{gap:18px}
+body[data-research] .metric{padding:12px 0 0;border:none;border-top:2px solid var(--accent);border-radius:0;background:transparent}
+body[data-research] .metric strong{font-size:1.65rem;color:var(--accent)}
+body[data-research] .research-lead{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:clamp(20px,4vw,44px);align-items:start;margin:18px 0 26px}
+body[data-research] .research-lead>.card{margin:0;max-width:none}
+body[data-research] .research-summary{border-top:4px solid var(--accent);padding-top:12px;min-width:0}
+body[data-research] .research-summary .lead-claim{font-size:1.27rem;line-height:1.5;font-weight:720;color:var(--ink);margin-bottom:17px}
+body[data-research] .research-summary dl{margin:0}
+body[data-research] .research-summary dt{font-size:.84rem;font-weight:700;color:var(--accent);margin:14px 0 3px}
+body[data-research] .research-summary dd{margin:0;font-size:.97rem;line-height:1.65}
+body[data-research] .research-summary .lead-limit{border-left:2px solid var(--focus);padding-left:10px;margin-top:14px;font-size:.92rem}
+body[data-research] .research-flow{padding:19px 0 8px;margin:0 0 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+body[data-research] .process{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin:15px 0 10px;padding:0;counter-reset:step}
+body[data-research] .process li{position:relative;counter-increment:step;background:var(--tint);padding:12px 13px;min-width:0;line-height:1.5}
+body[data-research] .process li:not(:last-child)::after{content:"→";position:absolute;right:-23px;top:36%;color:var(--accent);font-size:1.2rem}
+body[data-research] .process strong{display:block;margin-bottom:6px;color:var(--accent);font-size:.83rem}
+body[data-research] .process strong::before{content:counter(step,decimal-leading-zero) "  ";font-variant-numeric:tabular-nums}
+body[data-research] .research-flow p{font-size:.89rem;color:var(--sub);margin:7px 0 14px}
+body[data-research] table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+body[data-research] th,body[data-research] td{border-bottom:1px solid var(--line);text-align:left;padding:9px 10px;vertical-align:top}
+body[data-research] th{background:var(--tint);color:var(--ink)}
+body[data-research] footer{font-size:.86rem;color:var(--sub);line-height:1.65}
+body[data-research] .research-design-credit{padding-top:10px;margin-top:6px;border-top:1px solid var(--line)}
+@media(max-width:700px){body[data-research] header,body[data-research] main,body[data-research] footer{padding-left:16px;padding-right:16px}body[data-research="sway"] main>header,body[data-research="sway"] main>footer{padding-left:0;padding-right:0}body[data-research] h1{font-size:2rem}body[data-research] section{padding:25px 0}body[data-research] .grid{grid-template-columns:1fr;gap:25px}body[data-research] .research-lead{grid-template-columns:1fr;gap:22px}body[data-research] .research-summary{order:0}body[data-research] .research-summary .lead-claim{font-size:1.15rem;margin-bottom:10px}body[data-research] .process{grid-template-columns:1fr;gap:21px}body[data-research] .process li:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-23px}body[data-research] .stats{grid-template-columns:repeat(2,minmax(0,1fr))}body[data-research] nav{gap:7px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Compact the first screen without hiding the source description or links. */
+body[data-research] .research-toc{margin:8px 0 0;border-top:1px solid var(--line);padding:8px 0 0}
+body[data-research] .research-toc summary{font-size:.87rem;font-weight:670;color:var(--accent);cursor:pointer}
+body[data-research] .research-toc nav{border:0;padding:6px 0 0}
+body[data-research="sway"] main>header{display:block}
+body[data-research] .research-header-links{display:flex;float:right;gap:16px;justify-content:flex-end;margin-top:0}
+body[data-research] .research-context{color:var(--sub);font-size:.96rem;margin-top:12px}
+body[data-research] .comparison-source{font-size:.86rem;color:var(--sub)}
+@media(max-width:700px){body[data-research] header{padding-top:14px;padding-bottom:6px}body[data-research] h1{margin:12px 0 8px}body[data-research] .subtitle,body[data-research] .lead{font-size:1rem;line-height:1.55}body[data-research] .research-toc{margin-top:6px;padding-top:7px}body[data-research] .research-lead{margin-top:12px}body[data-research="sway"] main>header{padding-top:5px;padding-bottom:7px}body[data-research="sway"] .hero{padding-top:11px}body[data-research="sway"] .eyebrow{font-size:.74rem}body[data-research] .research-lead>.card{order:-1}}
