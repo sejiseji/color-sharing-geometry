@@ -21,3 +21,5 @@ python3 formal/verification-20270103/audit_formal.py . formal/verification-20270
 [対象一覧](proofs.json) ／ [全結果・SHA256・公理一覧](audit-results.json) ／ [検証コード](audit_formal.py)。個別の有限試験・独立反証・実測条件は各研究資料を参照。
 
 検証器の独立反例試験は正常4件を合格、不正・不一致・未対応29件を拒否。[再現コード](independent-review/review_audit.py)・[結果](independent-review/review-results.json)。
+
+[共有幾何6系列の横断研究マップ・証左と適用限界](https://github.com/sejiseji/color-sharing-geometry/blob/d8f07028a3574200e894e5760b9d1fa417727a78/research-cross-series-20270103/README.ja.md)。

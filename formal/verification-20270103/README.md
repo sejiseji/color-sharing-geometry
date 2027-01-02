@@ -21,3 +21,5 @@ The script compiles the curated sources in a temporary directory in dependency o
 [Proof list](proofs.json) · [Full results, SHA256 and axiom lists](audit-results.json) · [Verifier](audit_formal.py). Individual finite checks, independent falsification and measured conditions are in the linked research reports.
 
 Independent verifier fixture tests: four valid fixtures accepted and 29 malformed, mismatched or unsupported fixtures rejected. [Portable test script](independent-review/review_audit.py) · [Results](independent-review/review-results.json).
+
+[Cross-series research map, verified evidence and scope](https://github.com/sejiseji/color-sharing-geometry/blob/d8f07028a3574200e894e5760b9d1fa417727a78/research-cross-series-20270103/README.md).
