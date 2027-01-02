@@ -45,8 +45,31 @@ def flow(c,ja):
     items=''.join(f'<li><strong>{E(a)}</strong><span>{E(b)}</span></li>' for a,b in d['steps'])
     return f'''<div class="research-flow" id="research-model"><h3>{w('計算の見取り図','How the shared computation works')}</h3><ol class="process">{items}</ol><p>{E(d['flow_caption'])} <a href="presentation/overview-{'ja' if ja else 'en'}.svg">{w('図版','Diagram')}</a></p></div>'''
 
+def supplement_links(s,c):
+    """Append fixed evidence links to existing link groups, not research claims."""
+    lang='ja' if re.search(r'<html\s+lang="ja"',s) else 'en'
+    additions=c.get('supplements',[])
+    for link in additions:
+        target=link['target']
+        if target=='summary':
+            pat=r'(<aside class="research-summary"[^>]*>.*?<div class="links">)(.*?)(</div>.*?</aside>)'
+            sep=''
+        elif target=='soft-tissue':
+            pat=r'(<section id="soft-tissue">.*?<p><a class="button"[^>]*>)(.*?)(</p>.*?</section>)'
+            sep=' · '
+        else:raise ValueError('unknown supplement target: '+target)
+        m=re.search(pat,s,re.S)
+        if not m:raise ValueError('missing supplement target: '+target)
+        anchor=f'<a href="{E(link["href"],quote=True)}">{E(link[lang])}</a>'
+        if anchor in m.group(2):continue
+        if f'href="{E(link["href"],quote=True)}"' in m.group(2):
+            raise ValueError('supplement link exists with different label')
+        s=s[:m.end(2)]+sep+anchor+s[m.end(2):]
+    return s
+
+
 def transform(s,c):
-    if 'data-research=' in s:return update_existing(s,c)
+    if 'data-research=' in s:return supplement_links(update_existing(s,c),c)
     ja=bool(re.search(r'<html\s+lang="ja"',s));lang='ja' if ja else 'en';w=lambda a,b:a if ja else b
     s=s.replace('</head>','<link rel="stylesheet" href="presentation.css"></head>',1).replace('<body>',f'<body data-research="{c["key"]}">',1)
     # The original long introduction remains available alongside the detailed
@@ -89,7 +112,7 @@ def transform(s,c):
     new=new[:h.end()]+'\n'+intro(c,ja,primary)+flow(c,ja)+''.join(context)+new[h.end():]
     s=s[:m.start()]+new+s[m.end():]
     credit=f'''<p class="research-design-credit">{w('資料構成・視覚設計の参考：','Presentation-design reference: ')}<a href="{REF}">{w('名古屋大学高等教育研究センター『研究を視覚に伝える 学術情報デザインの基礎［増補改訂版］』','Nagoya University Center for the Studies of Higher Education, Fundamentals of Academic Information Design (revised edition)')}</a>{w('。研究の定義・数値の根拠とは区別しています。',' (a presentation reference, not evidence for the research claims).')}</p>'''
-    s=s.replace('</footer>',credit+'</footer>',1);return s
+    s=s.replace('</footer>',credit+'</footer>',1);return supplement_links(s,c)
 
 def diagram(c,ja):
     d=c['ja' if ja else 'en'];a=c['accent'];t=c['tint'];title='計算の見取り図（概念図）' if ja else 'Shared computation (concept diagram)'
