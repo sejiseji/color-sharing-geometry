@@ -33,6 +33,8 @@
 
 [資料設計の方針・参考資料](docs/PRESENTATION-DESIGN.md)
 
+**形式検証の補強（2027-01-03）：** [整数色コードの距離閾値認証（Lean10定理・独立検査・速度の反例）](formal/certified-threshold-20270103/REPORT.ja.md)。既存代表選択の正しさを補強し、今回の方式は高速化には不採用。
+
 <!-- /research-presentation-summary -->
 
 ## 考え方と図解

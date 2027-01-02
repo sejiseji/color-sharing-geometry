@@ -33,6 +33,8 @@ Consolidated foundation: **v0.2-R** / Complex-factor extension: **v0.3-C6** / [æ
 
 [Presentation design reference](docs/PRESENTATION-DESIGN.md)
 
+**Formal reinforcement (2027-01-03):** [certified integer color-code thresholds (10 Lean theorems, independent checks and negative performance result)](formal/certified-threshold-20270103/REPORT.md). No optimizer replacement.
+
 <!-- /research-presentation-summary -->
 
 ## Overview

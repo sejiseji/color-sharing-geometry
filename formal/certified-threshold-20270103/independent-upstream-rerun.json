@@ -1,0 +1,78 @@
+{
+  "seed": [
+    20270103,
+    731,
+    55
+  ],
+  "one_channel_exhaustive": 393216,
+  "rgb": {
+    "decisions": 89999,
+    "naive_wrong": 22006,
+    "accept": 21174,
+    "reject": 22017,
+    "fallback": 46808
+  },
+  "cover_feasibility_cases": 400,
+  "perf": {
+    "queries": 35000,
+    "fallback": 3370,
+    "median_ms": {
+      "direct": 10.144666011910886,
+      "exact_pair_cache": 2.0703329937532544,
+      "certified_bucket_cache": 20.057833986356854
+    },
+    "cache": {
+      "exact_pair_cache": {
+        "hits": 33976,
+        "misses": 1024,
+        "maxsize": null,
+        "currsize": 1024
+      },
+      "certified_bucket_cache": {
+        "hits": 33976,
+        "misses": 1024,
+        "maxsize": null,
+        "currsize": 1024
+      }
+    }
+  },
+  "examples": {
+    "false_accept": {
+      "a": [
+        0,
+        0,
+        0
+      ],
+      "b": [
+        7,
+        7,
+        7
+      ],
+      "k": 8,
+      "threshold2": 0,
+      "exact2": 147,
+      "bucket2": 0
+    },
+    "ranking_not_certified": {
+      "a": [
+        1,
+        0,
+        0
+      ],
+      "candidates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "threshold2": 1,
+      "note": "both feasible; threshold does not choose tie order"
+    }
+  }
+}

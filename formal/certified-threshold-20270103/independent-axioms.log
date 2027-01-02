@@ -1,0 +1,16 @@
+'SharingColorCertifiedThreshold.channel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharingColorCertifiedThreshold.rgb_box_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharingColorCertifiedThreshold.rgb_certified_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharingColorCertifiedThreshold.all_sites_same' does not depend on any axioms
+'SharingColorCertifiedThreshold.floor_rgb_certified_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+"CERTIFIED_THRESHOLD_OK"
+'SharingColorCertifiedThreshold.channel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharingColorCertifiedThreshold.square_monotone' does not depend on any axioms
+'SharingColorCertifiedThreshold.rgb_box_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharingColorCertifiedThreshold.certified_same' depends on axioms: [propext, Quot.sound]
+'SharingColorCertifiedThreshold.rgb_certified_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharingColorCertifiedThreshold.floor_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharingColorCertifiedThreshold.actual_bucket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharingColorCertifiedThreshold.floor_rgb_certified_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharingColorCertifiedThreshold.all_sites_same' does not depend on any axioms
+'SharingColorCertifiedThreshold.same_bucket_false_accept' does not depend on any axioms

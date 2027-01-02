@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "seed": 970137,
+  "bin_widths": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    17,
+    31,
+    63,
+    127,
+    128,
+    255,
+    256,
+    257,
+    1024
+  ],
+  "independent_box_pairs": 92091,
+  "partial_last_bin_pairs": 311,
+  "looser_partial_bin_pairs": 311,
+  "rgb_pairs": 22470,
+  "threshold_decisions": 243336,
+  "branch_counts": {
+    "accept": 71730,
+    "reject": 33616,
+    "fallback": 137990,
+    "false_accept": 0,
+    "false_reject": 0
+  },
+  "naive_wrong": 40854,
+  "independent_cover_cases": 2100,
+  "ranking_reversal": {
+    "query": [
+      7,
+      0,
+      0
+    ],
+    "candidates": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0
+      ]
+    ],
+    "true_distances2": [
+      36,
+      1
+    ],
+    "bin_distances2": [
+      0,
+      64
+    ],
+    "threshold2": 36
+  },
+  "scope": "Finite exact RGB code distance, no perceptual distance or rank equivalence; partial bin bound conservative; valid positive widths only"
+}
