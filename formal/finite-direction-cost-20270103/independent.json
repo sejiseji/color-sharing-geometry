@@ -1,0 +1,6 @@
+{
+  "interval_pairs": 3969,
+  "insertions": 43659,
+  "weighted_sample_cases": 5000,
+  "scope": "exact integer finite cells; no continuum or runtime claim"
+}

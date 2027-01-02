@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "seed": 930179,
+  "counts": {
+    "interval_pairs": 16129,
+    "intersecting": 14197,
+    "disjoint": 1932,
+    "point_increments": 2159,
+    "direction_lists": 2500,
+    "direction_values": 16064,
+    "merge_raises": 215,
+    "merge_lowers": 2061,
+    "merge_equal": 224,
+    "sampled_zero": 765,
+    "sampled_positive": 1735,
+    "convex_combinations": 16029
+  },
+  "negatives": {
+    "axis_strip_false_convex_membership": true,
+    "mixed_direction_merge_delta": [
+      -2,
+      0,
+      1
+    ],
+    "zero_weight_hides_external_point": true,
+    "disjoint_singletons_width": [
+      0,
+      0,
+      5
+    ],
+    "overlap_without_same_site": true
+  }
+}

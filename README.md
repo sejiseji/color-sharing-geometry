@@ -1,5 +1,7 @@
 # Color Sharing Geometry
 
+**Common finite-direction cost supplement:** [Exact gap–overlap decomposition, 15 Lean theorems, sampled-strip counterexample](formal/finite-direction-cost-20270103/README.md).
+
 The sea, sand, and foam may have different displayed colors while sharing the information that makes them change. Color Sharing Geometry is a finite-state representation of **which sites share which color-generating inputs**. It uses an ATG-inspired normalized mean width to define a geometric cost of declared sharing structures.
 
 Consolidated foundation: **v0.2-R** / Complex-factor extension: **v0.3-C6** / [日本語](README.ja.md)
