@@ -65,3 +65,5 @@
 [クリーンGit取得物による一括再検証結果](clean-final-results.json)・[独立査読](independent-review.md)。
 
 **487宣言のスナップショット後の補足：** [閉厳密整数バッチの途中幅認証・並べ替え不採用結果](https://github.com/sejiseji/sound-sharing-geometry/tree/c045e4bede79196733376f2205380a0e648275c6/formal/closed-batch-prefix-20270103)と[追加8定理の音共有監査](https://github.com/sejiseji/sound-sharing-geometry/tree/7f5109850a87ba00d0331a8d65f311d75d2f0cbc/formal/verification-20270103)。元のスナップショット件数・source-checkは変更しない。
+
+**追加の長期実行証左：** [L26・L30・L31の有限長期履歴と退役・再送・packet境界](https://github.com/sejiseji/sound-sharing-geometry/tree/7ac8c4c393d065cffb459367e34f23418c07d8c3/evidence/sustained-20270103)、[保持IDと連続watermarkの条件](https://github.com/sejiseji/sound-sharing-geometry/tree/48aed9e444475ad663909e13beafc05fbb8eb22e/formal/retained-identity-20270103)。[更新版音共有監査](https://github.com/sejiseji/sound-sharing-geometry/tree/d9354e0418f2922244748677c4461cc7d8982c63/formal/verification-20270103)は227明示宣言、6系列合計28ファイル・508明示定理宣言（補助・反例含む）。原487宣言のスナップショットはそのまま保持。
