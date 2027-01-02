@@ -63,3 +63,5 @@
 このマップは既存の定義・結果への索引であり、新しい定理やランタイムの変更を加えない。
 
 [クリーンGit取得物による一括再検証結果](clean-final-results.json)・[独立査読](independent-review.md)。
+
+**487宣言のスナップショット後の補足：** [閉厳密整数バッチの途中幅認証・並べ替え不採用結果](https://github.com/sejiseji/sound-sharing-geometry/tree/c045e4bede79196733376f2205380a0e648275c6/formal/closed-batch-prefix-20270103)と[追加8定理の音共有監査](https://github.com/sejiseji/sound-sharing-geometry/tree/7f5109850a87ba00d0331a8d65f311d75d2f0cbc/formal/verification-20270103)。元のスナップショット件数・source-checkは変更しない。

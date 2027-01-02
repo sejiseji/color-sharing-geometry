@@ -63,3 +63,5 @@ This snapshot counts **487 named theorem declarations across 26 supplementary Le
 This map indexes existing definitions and results; it adds no theorem or runtime change.
 
 [Clean tracked-source reproduction summary](clean-final-results.json) · [Independent review](independent-review.md).
+
+**Later supplement (after this 487-declaration snapshot):** [closed exact integer-batch prefix-width certificate and negative order-selection experiment](https://github.com/sejiseji/sound-sharing-geometry/tree/c045e4bede79196733376f2205380a0e648275c6/formal/closed-batch-prefix-20270103), with [8 additional theorem declarations in updated sound audit](https://github.com/sejiseji/sound-sharing-geometry/tree/7f5109850a87ba00d0331a8d65f311d75d2f0cbc/formal/verification-20270103). The snapshot counts and original source-check remain unchanged.
