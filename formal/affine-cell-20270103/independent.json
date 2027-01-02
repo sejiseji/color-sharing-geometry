@@ -1,0 +1,10 @@
+{
+  "scalar_cases": 26754,
+  "certified": 16602,
+  "cross_cell_disagreements": 6558,
+  "cross_cell_accidental_equal": 3594,
+  "matrix_rows": 9000,
+  "matrix_certified": 6006,
+  "floor_cases": 6336,
+  "binary64_same_gamma_branch_difference": 0.07333179192602893
+}

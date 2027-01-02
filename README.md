@@ -1,5 +1,7 @@
 # Color Sharing Geometry
 
+**Affine color-cell supplement:** [26 Lean theorem declarations for exact mixing, clamp certificates and nonlinear gamma/quantization counterexamples](formal/affine-cell-20270103/REPORT.en.md).
+
 **Common finite-direction cost supplement:** [Exact gap–overlap decomposition, 15 Lean theorems, sampled-strip counterexample](formal/finite-direction-cost-20270103/README.md).
 
 The sea, sand, and foam may have different displayed colors while sharing the information that makes them change. Color Sharing Geometry is a finite-state representation of **which sites share which color-generating inputs**. It uses an ATG-inspired normalized mean width to define a geometric cost of declared sharing structures.

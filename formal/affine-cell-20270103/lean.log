@@ -1,0 +1,8 @@
+'ColorCell.affine_mix' depends on axioms: [propext, Quot.sound]
+'ColorCell.rgb_affine_row' depends on axioms: [propext, Quot.sound]
+'ColorCell.rgb_row_clip' depends on axioms: [propext, Quot.sound]
+'ColorCell.clamp_cell_certificate' depends on axioms: [propext, Quot.sound]
+'ColorCell.clamp_active_cell_certificate' depends on axioms: [propext, Quot.sound]
+'ColorCell.half_open_bin' depends on axioms: [propext, Quot.sound]
+'ColorCell.signed_extrapolation_failure' does not depend on any axioms
+'ColorCell.quantization_order_failure' does not depend on any axioms
