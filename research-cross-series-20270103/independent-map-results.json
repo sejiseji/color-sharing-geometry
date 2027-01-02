@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "proofs": 26,
+  "theorems": 487,
+  "by_repo": {
+    "color": 51,
+    "wave": 32,
+    "tree": 45,
+    "snow": 38,
+    "sway": 115,
+    "sound": 206
+  },
+  "unique_pinned_blobs": 51,
+  "per_language_links": {
+    "README.md": 29,
+    "README.ja.md": 29
+  },
+  "prior_work_hashes": 2,
+  "svg_xml": 2
+}

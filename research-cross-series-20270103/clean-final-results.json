@@ -1,0 +1,44 @@
+[
+  {
+    "repo": "color",
+    "commit": "f837d60e728cf0e30cbad5f89181906f5fa9d8ec",
+    "source_files": 3,
+    "explicit_theorems": 51,
+    "status": "PASS"
+  },
+  {
+    "repo": "wave",
+    "commit": "eb22904b1911b4daba2e2e1c113c7d4117ae36b2",
+    "source_files": 3,
+    "explicit_theorems": 32,
+    "status": "PASS"
+  },
+  {
+    "repo": "tree",
+    "commit": "70eb553cdb24be0f0ff65c4e78b705bc99a89b04",
+    "source_files": 4,
+    "explicit_theorems": 45,
+    "status": "PASS"
+  },
+  {
+    "repo": "snow",
+    "commit": "615f0f7f16a216ef079d3ea7d3ae53333109459d",
+    "source_files": 3,
+    "explicit_theorems": 38,
+    "status": "PASS"
+  },
+  {
+    "repo": "sway",
+    "commit": "e52c00d01944401b965a16421760017e34e723fb",
+    "source_files": 5,
+    "explicit_theorems": 115,
+    "status": "PASS"
+  },
+  {
+    "repo": "sound",
+    "commit": "cdf6328427f1caa89e6fe1938eeb4bb7e925253f",
+    "source_files": 8,
+    "explicit_theorems": 206,
+    "status": "PASS"
+  }
+]

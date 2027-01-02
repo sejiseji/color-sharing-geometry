@@ -1,0 +1,431 @@
+{
+  "snapshot": "2027-01-03T02:21:00+09:00",
+  "method": "Pinned object lookup and proof SHA256 comparison against the independent cross-series Lean audit; this is not a new Lean rerun or remote check. Main revisions were verified on publication separately.",
+  "bilingual_source_count": {
+    "README.md": 27,
+    "README.ja.md": 27
+  },
+  "pinned_source_blobs_checked": 51,
+  "proof_files": 26,
+  "named_theorems": 487,
+  "repositories": [
+    {
+      "repository": "sejiseji/color-sharing-geometry",
+      "commit": "be91c81ce7e3704f6de8d116aa4b9b30f2ae8164",
+      "proof_files": 3,
+      "named_theorems": 51,
+      "proof_hashes_match_audit": true
+    },
+    {
+      "repository": "sejiseji/wave-sharing-geometry",
+      "commit": "00d91b2215f1b0ef6cf6b14d33811c15548cd0af",
+      "proof_files": 3,
+      "named_theorems": 32,
+      "proof_hashes_match_audit": true
+    },
+    {
+      "repository": "sejiseji/tree-sharing-geometry",
+      "commit": "c979b2db166e8aa55a555110353554fc0bede464",
+      "proof_files": 4,
+      "named_theorems": 45,
+      "proof_hashes_match_audit": true
+    },
+    {
+      "repository": "sejiseji/snow-crystal-sharing-geometry",
+      "commit": "326fe5b7b1637c74861c450003fc905811ee457c",
+      "proof_files": 3,
+      "named_theorems": 38,
+      "proof_hashes_match_audit": true
+    },
+    {
+      "repository": "sejiseji/sway-sharing-geometry",
+      "commit": "1c11680900f518798ef1b373ce99fecd04e7ae3a",
+      "proof_files": 5,
+      "named_theorems": 115,
+      "proof_hashes_match_audit": true
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "795d2f41b0bbb51a6aa32c387f42e234fcaffd33",
+      "proof_files": 8,
+      "named_theorems": 206,
+      "proof_hashes_match_audit": true
+    }
+  ],
+  "sources": [
+    {
+      "repository": "sejiseji/color-sharing-geometry",
+      "commit": "9f44ba81459d647a077eee55ca456593f1af0d5f",
+      "path": "formal/finite-direction-cost-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "51a7d35f94c8daafdcfe6f760b30bfcb7ce99cc32e4157b6f5dc95da198225cf"
+    },
+    {
+      "repository": "sejiseji/color-sharing-geometry",
+      "commit": "9f44ba81459d647a077eee55ca456593f1af0d5f",
+      "path": "formal/finite-direction-cost-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "1c94945f535b3ae10662e9c3492ed98bbc497f82141444c47188b747cc9d5eae"
+    },
+    {
+      "repository": "sejiseji/color-sharing-geometry",
+      "commit": "be91c81ce7e3704f6de8d116aa4b9b30f2ae8164",
+      "path": "formal/affine-cell-20270103/REPORT.en.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "b533ed38216d54356e84918c28dda368c0ebcc30e4838d86943fc5db8c996872"
+    },
+    {
+      "repository": "sejiseji/color-sharing-geometry",
+      "commit": "be91c81ce7e3704f6de8d116aa4b9b30f2ae8164",
+      "path": "formal/affine-cell-20270103/REPORT.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "8a65d7404116de43b4d01bceb51f66dd442a26f54fbd1112104d4c1653bffe8b"
+    },
+    {
+      "repository": "sejiseji/color-sharing-geometry",
+      "commit": "cea5e5563e41d6ef305711d09d725bc59fb206d3",
+      "path": "docs/OPERATIONS.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "c1a866cd535ceaa90b54e1c0a7adf18cf8cc2bd7dcfe2c0b9d25573d4a182366"
+    },
+    {
+      "repository": "sejiseji/color-sharing-geometry",
+      "commit": "cea5e5563e41d6ef305711d09d725bc59fb206d3",
+      "path": "formal/certified-threshold-20270103/REPORT.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "988107be9f5c90e1d328ad21ad05f81be837273cccc8a8df6aa962783677c6fe"
+    },
+    {
+      "repository": "sejiseji/color-sharing-geometry",
+      "commit": "cea5e5563e41d6ef305711d09d725bc59fb206d3",
+      "path": "formal/certified-threshold-20270103/REPORT.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "06e48a8d858e5d06b37c545fa170acb1472df1cdb6c70e2b391e6e7ba10bfd02"
+    },
+    {
+      "repository": "sejiseji/snow-crystal-sharing-geometry",
+      "commit": "326fe5b7b1637c74861c450003fc905811ee457c",
+      "path": "formal/refinement-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "18ecaf49b6de6d07eab9623f53c8d620a88fa4805af2a074221693a395f3e6b3"
+    },
+    {
+      "repository": "sejiseji/snow-crystal-sharing-geometry",
+      "commit": "326fe5b7b1637c74861c450003fc905811ee457c",
+      "path": "formal/refinement-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "458ef55ca80717fe490e79128168b7ca8a1d4ae8476f77ad51df2a09d4dfaa3d"
+    },
+    {
+      "repository": "sejiseji/snow-crystal-sharing-geometry",
+      "commit": "7b0699a1dbe8a7e1e1cd34d047c9f2ec91450054",
+      "path": "research-v2.2-equitable/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "cf3e65e8c0e368e8ef2c02b9b3460096ee30edd18e25d1b7bfd1fd482d7cfb5b"
+    },
+    {
+      "repository": "sejiseji/snow-crystal-sharing-geometry",
+      "commit": "7b0699a1dbe8a7e1e1cd34d047c9f2ec91450054",
+      "path": "research-v2.2-equitable/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "3b1040a358cdcba2fa16133082efd1e0171e2d2f0352f3ee6ba85df61fbddd28"
+    },
+    {
+      "repository": "sejiseji/snow-crystal-sharing-geometry",
+      "commit": "97a55e1306456c095778ffa70d6e26df6d061876",
+      "path": "research-v2.1-subgroups/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "4f5c52aa509d980ac941d648a99ae5f798f55b84380748dd07bebf0d833f77e9"
+    },
+    {
+      "repository": "sejiseji/snow-crystal-sharing-geometry",
+      "commit": "97a55e1306456c095778ffa70d6e26df6d061876",
+      "path": "research-v2.1-subgroups/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "6ccc71b22d58821c57a5b0a5f2f351a00a60354993762f3c1f06026333a8227b"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "398036761167afb45976aa47da7dc78bfa31f3e8",
+      "path": "formal/modal-state-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "fe0b23909256f3948dd74a2dc9be115f6a2f83c603f23823cb07390ad42c2d65"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "398036761167afb45976aa47da7dc78bfa31f3e8",
+      "path": "formal/modal-state-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "fb47ae7ef775bff9adcbc71823ad430815c0ac1fe0d9909083abf0a62b62b75c"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "62203718839f38aac93fbdfeb52acbe1ca68c92e",
+      "path": "formal/stochastic-finite-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "354580c610a6660cff3ad8143ef58af7c2b1d653d2c36c7342282968f1aed151"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "62203718839f38aac93fbdfeb52acbe1ca68c92e",
+      "path": "formal/stochastic-finite-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "2e0a1689aba1183055a0b9697b761050f3a54967d3be28ef1fb0b2f752516cc7"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "6e74116bd53d38c101674fbbfbfe79331ee9689f",
+      "path": "formal/causal-bounds-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "a0409dc89bd82db989078a1b5dd3ac15152385f9ca07ea2a2be15263946e5b3a"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "6e74116bd53d38c101674fbbfbfe79331ee9689f",
+      "path": "formal/causal-bounds-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "e84aabbc498cf83b0a225100746d2917f23dadfd71cbd278f98362695ef123b8"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "795d2f41b0bbb51a6aa32c387f42e234fcaffd33",
+      "path": "formal/residual-events-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "ba5cd925c6798349085feceaae0efab24f4fd9cab656b02e5e8b3c50d5166e2c"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "795d2f41b0bbb51a6aa32c387f42e234fcaffd33",
+      "path": "formal/residual-events-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "cc5a5c1ac3d3a855f0c65bcfd37a782de76c7af6a364d3265813f82848b8be9a"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "989d89227a900ab13b1889f141005d467d346994",
+      "path": "formal/cost-delay-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "c677fa383087fef988ab3d9aa704aea59012e5f10ff81cb0f6e8bbc6c810b834"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "989d89227a900ab13b1889f141005d467d346994",
+      "path": "formal/cost-delay-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "27d1149f66f3e7a03f2b4aac7fb3785599c1d6327a2fd51f60aaa1a9718fa39a"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "baeb3db0715067d68b110e6294c43eedb70f92d5",
+      "path": "formal/encounter-prefix-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "78392ee8e18553903c615465142b4363cbad1ca319c48a0b674ba2e4ca80c4be"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "baeb3db0715067d68b110e6294c43eedb70f92d5",
+      "path": "formal/encounter-prefix-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "68234206a96ba2c5181f96bf7a2118c247b49ff3001e2fde92685c18c5086b85"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "be0905fc59033b230d7c123729db394ea9a6ffc4",
+      "path": "formal/finite-sharing-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "8d2c4d2f6120d061b8fb89ffb118d59e2e91e021ae1c24ab09b9d7717387ddcc"
+    },
+    {
+      "repository": "sejiseji/sound-sharing-geometry",
+      "commit": "be0905fc59033b230d7c123729db394ea9a6ffc4",
+      "path": "formal/finite-sharing-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "ef1fbbbfb6dcdb28c00a71011a065a5e57338645def1c794eb758199f22cefdd"
+    },
+    {
+      "repository": "sejiseji/sway-sharing-geometry",
+      "commit": "1471ff69099d4c1313317b017dbc9356ce5d4a56",
+      "path": "formal/soft-tissue-20270103/REPORT.en.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "02dbc9a72c76c7eda95cd4495401c4589319fff3a27cec2b1763a806ddd26cdc"
+    },
+    {
+      "repository": "sejiseji/sway-sharing-geometry",
+      "commit": "1471ff69099d4c1313317b017dbc9356ce5d4a56",
+      "path": "formal/soft-tissue-20270103/REPORT.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "05a2ffd19b7fb500c9d9cefa9fa6025eef1b4711ff3d8623beaa8332bc8e1b75"
+    },
+    {
+      "repository": "sejiseji/sway-sharing-geometry",
+      "commit": "14cccdb3e5dc04c030daad6952ac99a897a5de6d",
+      "path": "formal/affine-separation-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "d0c75c7eb59c6a6a33fa7515cc843e3902672545d7bfe2a5bfd05efd42819641"
+    },
+    {
+      "repository": "sejiseji/sway-sharing-geometry",
+      "commit": "14cccdb3e5dc04c030daad6952ac99a897a5de6d",
+      "path": "formal/affine-separation-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "6d7579bce3b29cab5bbb89181be045c829834d8a3f7eaee70ac584c648437b1e"
+    },
+    {
+      "repository": "sejiseji/sway-sharing-geometry",
+      "commit": "1c11680900f518798ef1b373ce99fecd04e7ae3a",
+      "path": "formal/transfer-balance-20270103/REPORT.en.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "fae8700736f7f50dde6274b7c70c737aa5550c58801f3b982e1135b9ba73ed27"
+    },
+    {
+      "repository": "sejiseji/sway-sharing-geometry",
+      "commit": "1c11680900f518798ef1b373ce99fecd04e7ae3a",
+      "path": "formal/transfer-balance-20270103/REPORT.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "ceef6819a1acf6307ab3b0befe3978ac0d13d3ce1b7da560412aaa7cf35d7736"
+    },
+    {
+      "repository": "sejiseji/sway-sharing-geometry",
+      "commit": "28bf664ffe9c8a6d4a5579f5ac27f2c020aaeed2",
+      "path": "formal/core-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "21790e781ff7d0eae408c886354327ad7dcd30f535800ab75cdbff287786d417"
+    },
+    {
+      "repository": "sejiseji/sway-sharing-geometry",
+      "commit": "28bf664ffe9c8a6d4a5579f5ac27f2c020aaeed2",
+      "path": "formal/core-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "b4bfcb681d38b0a621d2e8997485d065c4f2d1702b933d7c1ba53933b8067d58"
+    },
+    {
+      "repository": "sejiseji/sway-sharing-geometry",
+      "commit": "af390d4b1ba3821b098cf18abdab44cb38161f79",
+      "path": "formal/preview-chord-20270103/REPORT.en.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "c0097e1e1d5456e4e07576a944f666e1ca9ca222f386ec71ed5838b470c3742b"
+    },
+    {
+      "repository": "sejiseji/sway-sharing-geometry",
+      "commit": "af390d4b1ba3821b098cf18abdab44cb38161f79",
+      "path": "formal/preview-chord-20270103/REPORT.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "c0cd6373bbc00908cec0eb5cc1aee052b919e0ce1536e1bc0a8cc072bacc468a"
+    },
+    {
+      "repository": "sejiseji/tree-sharing-geometry",
+      "commit": "2387300969c626abe24fba1832898b977eac2ad0",
+      "path": "formal/switching-cost-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "810c04695061d2eb798fc8d565c10cfbc4bb5f57a1809deb6edc54c21bc37a57"
+    },
+    {
+      "repository": "sejiseji/tree-sharing-geometry",
+      "commit": "2387300969c626abe24fba1832898b977eac2ad0",
+      "path": "formal/switching-cost-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "8d954b889620ae63ffcc9dc274642b6af085717fb14a8b32db1920f1f5324d46"
+    },
+    {
+      "repository": "sejiseji/tree-sharing-geometry",
+      "commit": "a09fecddb373ae04d0c81fd878b5b4332ae74a67",
+      "path": "research-g09-cost-decomposition/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "1d9bd004a458f1ea84b8f691886e655f6a313cb7607bf1989e1b380319e760f7"
+    },
+    {
+      "repository": "sejiseji/tree-sharing-geometry",
+      "commit": "a09fecddb373ae04d0c81fd878b5b4332ae74a67",
+      "path": "research-g09-cost-decomposition/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "87433e3f0f417cd29ef44cc42d7bf1920eee30a566e225fee307af9ca43418c7"
+    },
+    {
+      "repository": "sejiseji/tree-sharing-geometry",
+      "commit": "a6439b1d8dd7ef1be4b4de69a23dd5d7c6f3a251",
+      "path": "research-g09-dependency-reuse/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "06f9f5197566413084ff0e85a0069bf84b099ef45f45c2522c74db884b72442c"
+    },
+    {
+      "repository": "sejiseji/tree-sharing-geometry",
+      "commit": "a6439b1d8dd7ef1be4b4de69a23dd5d7c6f3a251",
+      "path": "research-g09-dependency-reuse/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "ff894081b80690bc7fd9ea2d353b13587bd527096c9f24f0807ec1be45330ddd"
+    },
+    {
+      "repository": "sejiseji/tree-sharing-geometry",
+      "commit": "c979b2db166e8aa55a555110353554fc0bede464",
+      "path": "research-g09-localized-owner-update/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "ace606aa2c9c40bfffc126aa92b79beac45de22deefbbc68529f563e5553356b"
+    },
+    {
+      "repository": "sejiseji/tree-sharing-geometry",
+      "commit": "c979b2db166e8aa55a555110353554fc0bede464",
+      "path": "research-g09-localized-owner-update/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "10e9657efd51f2b1cd1e4e6076db662b87f8e31afd53b938ff01037a29f18bd6"
+    },
+    {
+      "repository": "sejiseji/wave-sharing-geometry",
+      "commit": "0a2acbc8c496064626d331a827d2abfa64117f3d",
+      "path": "formal/correlated-observation-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "4eaaecd9eeb3698a0956f51d1832cd1eac091522d8c6cd45a48cb09e37b355fa"
+    },
+    {
+      "repository": "sejiseji/wave-sharing-geometry",
+      "commit": "0a2acbc8c496064626d331a827d2abfa64117f3d",
+      "path": "formal/correlated-observation-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "c41722dbceaabe51bec65e08638e9f71fdffbd8a5e6a7cc800e5ad11c3b42b87"
+    },
+    {
+      "repository": "sejiseji/wave-sharing-geometry",
+      "commit": "19cb4402034e3ac030bdfd7f2c883ba78306d5aa",
+      "path": "formal/quotient-closure-20270103/README.ja.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "980eb121c9d0ae265bc8ddfde4594fc232b8663f480596a709efb534464d5074"
+    },
+    {
+      "repository": "sejiseji/wave-sharing-geometry",
+      "commit": "19cb4402034e3ac030bdfd7f2c883ba78306d5aa",
+      "path": "formal/quotient-closure-20270103/README.md",
+      "scope": "main snapshot ancestry",
+      "sha256": "021fafe64f5b8ac5d30c3a8adbf58c8f3235b805b2cbb936730d439e06e34ff1"
+    },
+    {
+      "repository": "sejiseji/wave-sharing-geometry",
+      "commit": "d76c1a3d2d80ead1d705f8df81592ab9be6f580b",
+      "path": "overnight-v1.1/orbit-state/README.ja.md",
+      "scope": "fixed v2.0-research tag, separate branch",
+      "sha256": "d94af14b64fb580930d0f3e7ecdc15a5156d615376f8ba70d670898a1ad5ce9d"
+    },
+    {
+      "repository": "sejiseji/wave-sharing-geometry",
+      "commit": "d76c1a3d2d80ead1d705f8df81592ab9be6f580b",
+      "path": "research-v2.0/theory/historical/ObservationQuotient.lean",
+      "scope": "fixed v2.0-research tag, separate branch",
+      "sha256": "06ea011364f64f0395e2799c3d714b33d239b517a5f5aaf515de5e7016988b94"
+    }
+  ],
+  "prior_work_archive": [
+    {
+      "repository": "openai/math",
+      "commit": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+      "source": "Euclidean geometry in the asymptotic spectrum of tensors: original TeX subsection The cost of sharing a label on a Euclidean flat",
+      "sha256": "c32803ed338b4a1a98aba982eda5dae4b71bdda5f6789868d7734c342da64c3c"
+    },
+    {
+      "repository": "openai/math",
+      "commit": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+      "source": "lean/docs/325.md",
+      "sha256": "e44548f4f54b1e408506529aac102b3a2bfcf930ddb5145afb4b193a97dee54b"
+    }
+  ],
+  "svg_xml": "passed",
+  "svg_visual": "reviewed both complete rendered previews",
+  "status": "PASS"
+}

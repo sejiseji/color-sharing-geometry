@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="794" viewBox="0 0 920 794" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Sharing Geometry: common design principle</title>
+<desc id="desc">Six series + the soft-tissue lab; not a new universal theorem. Declare, choose a preservation contract, certify eligibility, compare execution cost, revalidate.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7896a6"/></marker></defs>
+<rect width="920" height="794" fill="#fcfdfd"/>
+<g font-family="system-ui, -apple-system, Hiragino Sans, Noto Sans CJK JP, sans-serif">
+<text x="460" y="39" font-size="29" font-weight="700" fill="#172b36" text-anchor="middle">Sharing Geometry: common design principle</text>
+<text x="460" y="67" font-size="16" font-weight="400" fill="#546772" text-anchor="middle">Six series + the soft-tissue lab; not a new universal theorem</text>
+<rect x="120" y="90" width="680" height="80" rx="11" fill="#dfeaf0" stroke="#94adba" stroke-width="1.5"/>
+<text x="460" y="119" font-size="23" font-weight="700" fill="#172b36" text-anchor="middle">Declare state, input, observation, history / version</text>
+<text x="460" y="148" font-size="18" font-weight="400" fill="#172b36" text-anchor="middle">Decide what must be preserved first</text>
+<path d="M460 170 V187" stroke="#7896a6" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="42" y="187" width="836" height="247" rx="11" fill="#fcfdfd" stroke="#c1d2da" stroke-width="1.5"/>
+<rect x="62" y="204" width="368" height="101" rx="11" fill="#f0f5f7" stroke="#c1d2da" stroke-width="1.5"/>
+<text x="246" y="233" font-size="20" font-weight="700" fill="#172b36" text-anchor="middle">Exact state and history</text>
+<text x="246" y="260" font-size="16" font-weight="400" fill="#344d5a" text-anchor="middle">Initial state, input, compatible updates</text>
+<text x="246" y="285" font-size="15" font-weight="400" fill="#546d79" text-anchor="middle">Wave quotient; typed snow neighbors</text>
+<rect x="490" y="204" width="368" height="101" rx="11" fill="#f0f5f7" stroke="#c1d2da" stroke-width="1.5"/>
+<text x="674" y="233" font-size="20" font-weight="700" fill="#172b36" text-anchor="middle">Exact named observation</text>
+<text x="674" y="260" font-size="16" font-weight="400" fill="#344d5a" text-anchor="middle">Recover the declared outputs</text>
+<text x="674" y="285" font-size="15" font-weight="400" fill="#546d79" text-anchor="middle">Sway response; emission-time atoms</text>
+<rect x="62" y="322" width="368" height="101" rx="11" fill="#f0f5f7" stroke="#c1d2da" stroke-width="1.5"/>
+<text x="246" y="351" font-size="20" font-weight="700" fill="#172b36" text-anchor="middle">Certified error or decision</text>
+<text x="246" y="378" font-size="16" font-weight="400" fill="#344d5a" text-anchor="middle">Local bound; reference on ambiguity</text>
+<text x="246" y="403" font-size="15" font-weight="400" fill="#546d79" text-anchor="middle">Color threshold; local audio residual</text>
+<rect x="490" y="322" width="368" height="101" rx="11" fill="#f0f5f7" stroke="#c1d2da" stroke-width="1.5"/>
+<text x="674" y="351" font-size="20" font-weight="700" fill="#172b36" text-anchor="middle">Equivalent finite law</text>
+<text x="674" y="378" font-size="16" font-weight="400" fill="#344d5a" text-anchor="middle">Conditional joint law / transitions</text>
+<text x="674" y="403" font-size="15" font-weight="400" fill="#546d79" text-anchor="middle">Audio selection and random history</text>
+<path d="M460 434 V452" stroke="#7896a6" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="62" y="452" width="796" height="84" rx="11" fill="#d8e7e7" stroke="#96b5b4" stroke-width="1.5"/>
+<text x="460" y="480" font-size="21" font-weight="700" fill="#172b36" text-anchor="middle">Certify eligibility: compare only methods meeting the contract</text>
+<text x="460" y="508" font-size="17" font-weight="400" fill="#172b36" text-anchor="middle">Failure or unresolved → split, rebuild or use reference</text>
+<path d="M460 536 V552" stroke="#7896a6" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="62" y="552" width="796" height="98" rx="11" fill="#f3f2e9" stroke="#c3bea0" stroke-width="1.5"/>
+<text x="460" y="580" font-size="21" font-weight="700" fill="#172b36" text-anchor="middle">Cost choice: geometric price ≠ logical work ≠ execution cost</text>
+<text x="460" y="606" font-size="16" font-weight="400" fill="#172b36" text-anchor="middle">Compare with direct, including certification, setup, switching and decode</text>
+<text x="460" y="631" font-size="16" font-weight="400" fill="#546772" text-anchor="middle">Use sharing if beneficial; otherwise retain direct</text>
+<path d="M460 650 V666" stroke="#7896a6" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="120" y="666" width="680" height="63" rx="11" fill="#dfeaf0" stroke="#94adba" stroke-width="1.5"/>
+<text x="460" y="691" font-size="21" font-weight="700" fill="#172b36" text-anchor="middle">Execute and observe → detect changes, revalidate</text>
+<text x="460" y="714" font-size="15" font-weight="400" fill="#172b36" text-anchor="middle">Changed state, version, clock or dependency returns to the contract</text>
+<path d="M120 697 H20 V130 H120" stroke="#7896a6" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="460" y="767" font-size="16" font-weight="700" fill="#314d5c" text-anchor="middle">Evidence: scoped proofs + independent replay + counterexamples + matched measurements</text>
+</g></svg>

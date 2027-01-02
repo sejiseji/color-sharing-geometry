@@ -38,6 +38,8 @@ Consolidated foundation: **v0.2-R** / Complex-factor extension: **v0.3-C6** / [æ
 
 ## January 3, 2027 formal and finite research supplements
 
+[Cross-series research map: exact sharing, observations, error certificates, dynamic change and costs](research-cross-series-20270103/README.md).
+
 [Reproduce the entire selected Lean proof set, hashes and axiom checks](formal/verification-20270103/README.md).
 
 **Affine color-cell supplement:** [26 Lean theorem declarations for exact mixing, clamp certificates and nonlinear gamma/quantization counterexamples](formal/affine-cell-20270103/REPORT.en.md).

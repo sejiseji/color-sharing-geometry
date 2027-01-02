@@ -38,6 +38,8 @@
 
 ## 2027-01-03 形式・有限検証の研究補足
 
+[共有幾何6系列の横断研究マップ（同値・観測・近似・費用・変更）](research-cross-series-20270103/README.ja.md)。
+
 [選択済みLean資料の一括再現・ソースハッシュ・公理監査](formal/verification-20270103/README.ja.md)。
 
 **アフィン色セルの形式補足：** [Lean 26定理宣言・混合とクリップ条件・非線形変換の反例](formal/affine-cell-20270103/REPORT.ja.md)。

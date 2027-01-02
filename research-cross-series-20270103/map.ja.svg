@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="794" viewBox="0 0 920 794" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">共有幾何：共通の設計原則</title>
+<desc id="desc">6系列＋軟部組織ラボの横断整理・新しい一般定理ではない. 宣言、保証の選択、適格性、実行費用、再認証。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7896a6"/></marker></defs>
+<rect width="920" height="794" fill="#fcfdfd"/>
+<g font-family="system-ui, -apple-system, Hiragino Sans, Noto Sans CJK JP, sans-serif">
+<text x="460" y="39" font-size="29" font-weight="700" fill="#172b36" text-anchor="middle">共有幾何：共通の設計原則</text>
+<text x="460" y="67" font-size="16" font-weight="400" fill="#546772" text-anchor="middle">6系列＋軟部組織ラボの横断整理・新しい一般定理ではない</text>
+<rect x="120" y="90" width="680" height="80" rx="11" fill="#dfeaf0" stroke="#94adba" stroke-width="1.5"/>
+<text x="460" y="119" font-size="23" font-weight="700" fill="#172b36" text-anchor="middle">宣言：有限状態・入力・観測・履歴／版</text>
+<text x="460" y="148" font-size="18" font-weight="400" fill="#172b36" text-anchor="middle">何を保つか、先に決める</text>
+<path d="M460 170 V187" stroke="#7896a6" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="42" y="187" width="836" height="247" rx="11" fill="#fcfdfd" stroke="#c1d2da" stroke-width="1.5"/>
+<rect x="62" y="204" width="368" height="101" rx="11" fill="#f0f5f7" stroke="#c1d2da" stroke-width="1.5"/>
+<text x="246" y="233" font-size="20" font-weight="700" fill="#172b36" text-anchor="middle">状態・履歴の厳密一致</text>
+<text x="246" y="260" font-size="16" font-weight="400" fill="#344d5a" text-anchor="middle">初期・入力・更新の整合</text>
+<text x="246" y="285" font-size="15" font-weight="400" fill="#546d79" text-anchor="middle">例：波の商、雪の方向別近傍</text>
+<rect x="490" y="204" width="368" height="101" rx="11" fill="#f0f5f7" stroke="#c1d2da" stroke-width="1.5"/>
+<text x="674" y="233" font-size="20" font-weight="700" fill="#172b36" text-anchor="middle">指定観測の厳密一致</text>
+<text x="674" y="260" font-size="16" font-weight="400" fill="#344d5a" text-anchor="middle">宣言した観測出力を復元</text>
+<text x="674" y="285" font-size="15" font-weight="400" fill="#546d79" text-anchor="middle">例：揺れ応答、発音時基底</text>
+<rect x="62" y="322" width="368" height="101" rx="11" fill="#f0f5f7" stroke="#c1d2da" stroke-width="1.5"/>
+<text x="246" y="351" font-size="20" font-weight="700" fill="#172b36" text-anchor="middle">条件付き誤差・判定の認証</text>
+<text x="246" y="378" font-size="16" font-weight="400" fill="#344d5a" text-anchor="middle">局所上界・曖昧時の原計算</text>
+<text x="246" y="403" font-size="15" font-weight="400" fill="#546d79" text-anchor="middle">例：色閾値、音局所残差</text>
+<rect x="490" y="322" width="368" height="101" rx="11" fill="#f0f5f7" stroke="#c1d2da" stroke-width="1.5"/>
+<text x="674" y="351" font-size="20" font-weight="700" fill="#172b36" text-anchor="middle">有限確率法則の一致</text>
+<text x="674" y="378" font-size="16" font-weight="400" fill="#344d5a" text-anchor="middle">条件付き同時分布・遷移</text>
+<text x="674" y="403" font-size="15" font-weight="400" fill="#546d79" text-anchor="middle">例：音の選択・確率履歴</text>
+<path d="M460 434 V452" stroke="#7896a6" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="62" y="452" width="796" height="84" rx="11" fill="#d8e7e7" stroke="#96b5b4" stroke-width="1.5"/>
+<text x="460" y="480" font-size="21" font-weight="700" fill="#172b36" text-anchor="middle">適格性を認証：同じ契約を満たす方式だけが候補</text>
+<text x="460" y="508" font-size="17" font-weight="400" fill="#172b36" text-anchor="middle">不成立・未判定 → 分割／再構築／参照計算</text>
+<path d="M460 536 V552" stroke="#7896a6" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="62" y="552" width="796" height="98" rx="11" fill="#f3f2e9" stroke="#c3bea0" stroke-width="1.5"/>
+<text x="460" y="580" font-size="21" font-weight="700" fill="#172b36" text-anchor="middle">費用選択：宣言幾何費用 ≠ 論理仕事量 ≠ 実行費用</text>
+<text x="460" y="606" font-size="16" font-weight="400" fill="#172b36" text-anchor="middle">認証・初期化・切替・復元を含め、同一契約で直接法と比較</text>
+<text x="460" y="631" font-size="16" font-weight="400" fill="#546772" text-anchor="middle">安ければ共有、そうでなければ直接法</text>
+<path d="M460 650 V666" stroke="#7896a6" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="120" y="666" width="680" height="63" rx="11" fill="#dfeaf0" stroke="#94adba" stroke-width="1.5"/>
+<text x="460" y="691" font-size="21" font-weight="700" fill="#172b36" text-anchor="middle">実行・観測 → 変更を検知して再認証</text>
+<text x="460" y="714" font-size="15" font-weight="400" fill="#172b36" text-anchor="middle">状態・版・時刻・依存条件が変われば最初の契約に戻る</text>
+<path d="M120 697 H20 V130 H120" stroke="#7896a6" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="460" y="767" font-size="16" font-weight="700" fill="#314d5c" text-anchor="middle">証左：個別の形式証明 ＋ 独立再計算 ＋ 負例 ＋ 同条件実測</text>
+</g></svg>
