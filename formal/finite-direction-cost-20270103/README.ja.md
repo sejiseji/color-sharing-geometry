@@ -3,7 +3,7 @@
 **結論：同一の有限ラベルを統合できる場合に、固定した有限方向での宣言幅費用の増減を、重なりの総量と間隔の総量の比較で厳密に判定できる。** 増分ゼロの判定も各射影区間の包含判定に帰着する。ただし、有限方向の判定は凸包内点判定ではない。
 
 ## 位置づけ・既存成果
-原典 OpenAI math #379 ([固定 a2bbc6f...](https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026), ew.tex “Copying a common label”, “Mean width of a shared label”) はスペクトル空間への等長埋込みなどの条件下のテンソル価格を扱う。R1.ja.md は正規化平均幅・内点増分・交差支持劣モジュラ性を既に整理済み。色共有幾何 [Operations.lean](https://github.com/sejiseji/color-sharing-geometry/blob/cea5e5563e41d6ef305711d09d725bc59fb206d3/Operations.lean) と [OPERATIONS.md](https://github.com/sejiseji/color-sharing-geometry/blob/cea5e5563e41d6ef305711d09d725bc59fb206d3/docs/OPERATIONS.md) は整数射影端点での交差支持不等式、連続幅への解析的説明、分離支持の反例を既に持つ。
+原典 OpenAI math #379 ([固定 a2bbc6f...](https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026), ew.tex “Copying a common label”, “Mean width of a shared label”) はスペクトル空間への等長埋込みなどの条件下のテンソル価格を扱う。先行の内部文献調査では正規化平均幅・内点増分・交差支持劣モジュラ性を既に整理済み。色共有幾何 [Operations.lean](https://github.com/sejiseji/color-sharing-geometry/blob/cea5e5563e41d6ef305711d09d725bc59fb206d3/Operations.lean) と [OPERATIONS.md](https://github.com/sejiseji/color-sharing-geometry/blob/cea5e5563e41d6ef305711d09d725bc59fb206d3/docs/OPERATIONS.md) は整数射影端点での交差支持不等式、連続幅への解析的説明、分離支持の反例を既に持つ。
 
 ここでは重複する定理を新規成果とせず、その不等式を含む等式・全方向の符号判定・有限方向の内点判定の限界を明確にした。既知の区間算術による補強であり数学的独創性は主張しない。
 
