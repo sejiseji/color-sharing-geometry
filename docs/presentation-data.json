@@ -78,6 +78,18 @@
       "href": "https://github.com/sejiseji/color-sharing-geometry/tree/9f44ba81459d647a077eee55ca456593f1af0d5f/formal/finite-direction-cost-20270103",
       "ja": "有限方向の共有費用・標本の限界",
       "en": "Finite-direction cost and sampled-strip limits"
+    },
+    {
+      "target": "summary",
+      "href": "https://github.com/sejiseji/color-sharing-geometry/tree/be91c81ce7e3704f6de8d116aa4b9b30f2ae8164/formal/affine-cell-20270103",
+      "ja": "混色・分岐の条件",
+      "en": "Affine color and clamp conditions"
+    },
+    {
+      "target": "summary",
+      "href": "https://github.com/sejiseji/color-sharing-geometry/tree/a79c3bbb5e293cc7922ac75aacfbfa96ef6c1689/formal/verification-20270103",
+      "ja": "Lean一括再検証（対象・全公理一覧）",
+      "en": "Reproduce selected Lean proof audit"
     }
   ]
 }
