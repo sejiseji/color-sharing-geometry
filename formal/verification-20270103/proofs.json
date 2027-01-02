@@ -1,0 +1,5 @@
+[
+  "formal/affine-cell-20270103/AffineCell.lean",
+  "formal/certified-threshold-20270103/CertifiedThreshold.lean",
+  "formal/finite-direction-cost-20270103/CrossCost.lean"
+]

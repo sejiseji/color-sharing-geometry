@@ -1,9 +1,5 @@
 # Color Sharing Geometry
 
-**Affine color-cell supplement:** [26 Lean theorem declarations for exact mixing, clamp certificates and nonlinear gamma/quantization counterexamples](formal/affine-cell-20270103/REPORT.en.md).
-
-**Common finite-direction cost supplement:** [Exact gap–overlap decomposition, 15 Lean theorems, sampled-strip counterexample](formal/finite-direction-cost-20270103/README.md).
-
 The sea, sand, and foam may have different displayed colors while sharing the information that makes them change. Color Sharing Geometry is a finite-state representation of **which sites share which color-generating inputs**. It uses an ATG-inspired normalized mean width to define a geometric cost of declared sharing structures.
 
 Consolidated foundation: **v0.2-R** / Complex-factor extension: **v0.3-C6** / [日本語](README.ja.md)
@@ -37,9 +33,18 @@ Consolidated foundation: **v0.2-R** / Complex-factor extension: **v0.3-C6** / [�
 
 [Presentation design reference](docs/PRESENTATION-DESIGN.md)
 
-**Formal reinforcement (2027-01-03):** [certified integer color-code thresholds (10 Lean theorems, independent checks and negative performance result)](formal/certified-threshold-20270103/REPORT.md). No optimizer replacement.
 
 <!-- /research-presentation-summary -->
+
+## January 3, 2027 formal and finite research supplements
+
+[Reproduce the entire selected Lean proof set, hashes and axiom checks](formal/verification-20270103/README.md).
+
+**Affine color-cell supplement:** [26 Lean theorem declarations for exact mixing, clamp certificates and nonlinear gamma/quantization counterexamples](formal/affine-cell-20270103/REPORT.en.md).
+
+**Common finite-direction cost supplement:** [Exact gap–overlap decomposition, 15 Lean theorems, sampled-strip counterexample](formal/finite-direction-cost-20270103/README.md).
+
+**Formal reinforcement (2027-01-03):** [certified integer color-code thresholds (10 Lean theorems, independent checks and negative performance result)](formal/certified-threshold-20270103/REPORT.md). No optimizer replacement.
 
 ## Overview
 

@@ -1,0 +1,160 @@
+{
+  "audit_sha256": "c9dc3352c5d61e582a20c8a62aa29dd77fc382f912c7fcbbe0013d26537b5e75",
+  "lean_version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "source_fixture_count": 24,
+  "evidence_fixture_count": 9,
+  "accepted": 4,
+  "rejected": 29,
+  "cases": {
+    "ordinary": {
+      "audit_accepted": true,
+      "theorems": 1,
+      "names": [
+        "good"
+      ],
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "sorry": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": true
+    },
+    "admit": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": true
+    },
+    "custom_axiom": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "custom_private_axiom_used": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "custom_private_axiom_unused": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "private_theorem_unused_axiom": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "hidden_nested_indent": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "warning_unused_variable": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": true
+    },
+    "warning_sorry_in_private": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": true
+    },
+    "same_namespace_named_section": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "nested_dotted_namespace": {
+      "audit_accepted": true,
+      "theorems": 1,
+      "names": [
+        "A.B.first"
+      ],
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "anonymous_theorem_line": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "comment_declaration": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "trailing_namespace_comment": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "duplicate_basename": {
+      "audit_accepted": false
+    },
+    "duplicate_same_file": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "outside_repo": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "unresolved_import": {
+      "audit_accepted": false,
+      "plain_lean_accepted": false,
+      "plain_lean_warning": false
+    },
+    "resolved_reverse_order": {
+      "audit_accepted": true,
+      "theorems": 2,
+      "names": [
+        "good",
+        "other"
+      ]
+    },
+    "cycle": {
+      "audit_accepted": false
+    },
+    "multiple_imports_single_line": {
+      "audit_accepted": false
+    },
+    "empty_manifest": {
+      "audit_accepted": false
+    },
+    "zero_theorems": {
+      "audit_accepted": false,
+      "plain_lean_accepted": true,
+      "plain_lean_warning": false
+    },
+    "expected_exact": {
+      "audit_accepted": true
+    },
+    "expected_bad_version": {
+      "audit_accepted": false
+    },
+    "expected_bad_file_total": {
+      "audit_accepted": false
+    },
+    "expected_bad_theorem_total": {
+      "audit_accepted": false
+    },
+    "expected_bad_source_sha": {
+      "audit_accepted": false
+    },
+    "expected_missing_declaration": {
+      "audit_accepted": false
+    },
+    "expected_bad_axioms": {
+      "audit_accepted": false
+    },
+    "expected_duplicate_path": {
+      "audit_accepted": false
+    },
+    "expected_source_changed": {
+      "audit_accepted": false
+    }
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "proof_files": 3,
+  "theorems": 51,
+  "proofs": [
+    {
+      "path": "formal/affine-cell-20270103/AffineCell.lean",
+      "sha256": "4e8cad590d95eb9ab5224dab7636c8d0cf64537f963c55e5451ed9f1d499e73a",
+      "theorems": 26,
+      "axioms_by_theorem": {
+        "ColorCell.den_map": [
+          "propext"
+        ],
+        "ColorCell.den_nonnegative": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.affine_mix": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.mix_congr": [
+          "propext"
+        ],
+        "ColorCell.mix_id": [
+          "propext"
+        ],
+        "ColorCell.constant_mix": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.mix_lower": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.mix_upper": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.clamp_low": [
+          "propext"
+        ],
+        "ColorCell.clamp_inside": [
+          "propext"
+        ],
+        "ColorCell.clamp_high": [
+          "propext"
+        ],
+        "ColorCell.clamp_cell_low": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.clamp_cell_inside": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.clamp_cell_high": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.clamp_cell_certificate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.half_open_bin": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.active_den": [
+          "propext"
+        ],
+        "ColorCell.active_mix": [
+          "propext"
+        ],
+        "ColorCell.active_map": [
+          "propext"
+        ],
+        "ColorCell.clamp_active_cell_certificate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.rgb_affine_row": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.rgb_row_clip": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ColorCell.cross_cell_failure": [],
+        "ColorCell.crossing_accidental_equality": [],
+        "ColorCell.signed_extrapolation_failure": [],
+        "ColorCell.quantization_order_failure": []
+      }
+    },
+    {
+      "path": "formal/certified-threshold-20270103/CertifiedThreshold.lean",
+      "sha256": "535830b24986b9e03a8df6c2f92175b9292ca1540904368cbd39e5c627f777d8",
+      "theorems": 10,
+      "axioms_by_theorem": {
+        "SharingColorCertifiedThreshold.channel_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SharingColorCertifiedThreshold.square_monotone": [],
+        "SharingColorCertifiedThreshold.rgb_box_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SharingColorCertifiedThreshold.certified_same": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SharingColorCertifiedThreshold.rgb_certified_same": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SharingColorCertifiedThreshold.floor_bin": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SharingColorCertifiedThreshold.actual_bucket": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SharingColorCertifiedThreshold.floor_rgb_certified_same": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SharingColorCertifiedThreshold.all_sites_same": [],
+        "SharingColorCertifiedThreshold.same_bucket_false_accept": []
+      }
+    },
+    {
+      "path": "formal/finite-direction-cost-20270103/CrossCost.lean",
+      "sha256": "242a5550660c708edc0a767c401be2913b6ed9655a10c8766bf9f81a6eacaa71",
+      "theorems": 15,
+      "axioms_by_theorem": {
+        "CrossCost.interval_split": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossCost.overlap_gap_nonneg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossCost.overlap_gap_exclusive": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossCost.shared_point_zero_gap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossCost.overlap_shared_sites": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossCost.increment_split": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossCost.increment_nonneg": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossCost.increment_zero_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossCost.segment_interior": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossCost.total_split": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossCost.merge_budget_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossCost.shared_point_directional_total": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossCost.sampled_nonneg": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossCost.sampled_zero_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossCost.disjoint_singletons": []
+      }
+    }
+  ]
+}

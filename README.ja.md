@@ -1,9 +1,5 @@
 # 色共有幾何（Color Sharing Geometry）
 
-**アフィン色セルの形式補足：** [Lean 26定理宣言・混合とクリップ条件・非線形変換の反例](formal/affine-cell-20270103/REPORT.ja.md)。
-
-**共有費用の横断補足：** [有限方向の間隔・重なりの厳密分解、Lean 15定理、標本化の反例](formal/finite-direction-cost-20270103/README.ja.md)。
-
 海・砂・泡などの表示色は異なっていても、それらを変化させる情報を共有できます。色共有幾何は、**どの地点が何の生成情報を共有しているか**を記述する有限状態の研究体系です。ATGに由来する正規化平均幅を用いて、宣言した共有構造の幾何費用を定義します。
 
 統合基礎体系：**v0.2-R** ／ 複素因子拡張：**v0.3-C6** ／ [English](README.md)
@@ -37,9 +33,18 @@
 
 [資料設計の方針・参考資料](docs/PRESENTATION-DESIGN.md)
 
-**形式検証の補強（2027-01-03）：** [整数色コードの距離閾値認証（Lean10定理・独立検査・速度の反例）](formal/certified-threshold-20270103/REPORT.ja.md)。既存代表選択の正しさを補強し、今回の方式は高速化には不採用。
 
 <!-- /research-presentation-summary -->
+
+## 2027-01-03 形式・有限検証の研究補足
+
+[選択済みLean資料の一括再現・ソースハッシュ・公理監査](formal/verification-20270103/README.ja.md)。
+
+**アフィン色セルの形式補足：** [Lean 26定理宣言・混合とクリップ条件・非線形変換の反例](formal/affine-cell-20270103/REPORT.ja.md)。
+
+**共有費用の横断補足：** [有限方向の間隔・重なりの厳密分解、Lean 15定理、標本化の反例](formal/finite-direction-cost-20270103/README.ja.md)。
+
+**形式検証の補強（2027-01-03）：** [整数色コードの距離閾値認証（Lean10定理・独立検査・速度の反例）](formal/certified-threshold-20270103/REPORT.ja.md)。既存代表選択の正しさを補強し、今回の方式は高速化には不採用。
 
 ## 考え方と図解
 
